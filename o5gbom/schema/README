@@ -1,0 +1,2 @@
+CycloneDX 1.6 JSON schema files (Apache-2.0, OWASP CycloneDX / Ecma TC54),
+copied from cyclonedx-python-lib for offline validation; $ref file names de-SNAPSHOTed.
