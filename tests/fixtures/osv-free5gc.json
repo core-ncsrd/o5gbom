@@ -1,0 +1,245 @@
+[
+ {
+  "schema_version": "1.6.0",
+  "id": "GO-2025-4164",
+  "modified": "2026-01-01T00:00:00Z",
+  "published": "2025-12-02T19:46:53Z",
+  "aliases": [
+   "CVE-2025-60632",
+   "GHSA-vgq7-9r5r-j9v3"
+  ],
+  "summary": "Free5GC is vulnerable to DoS through its Npcf_BDTPolicyControl POST API in github.com/free5gc/pcf",
+  "details": "Free5GC is vulnerable to DoS through its Npcf_BDTPolicyControl POST API in github.com/free5gc/pcf",
+  "affected": [
+   {
+    "package": {
+     "ecosystem": "Go",
+     "name": "github.com/free5gc/pcf",
+     "purl": "pkg:golang/github.com/free5gc/pcf"
+    },
+    "ranges": [
+     {
+      "type": "SEMVER",
+      "events": [
+       {
+        "introduced": "0"
+       },
+       {
+        "fixed": "1.4.0"
+       }
+      ]
+     }
+    ],
+    "ecosystem_specific": {}
+   }
+  ],
+  "references": [
+   {
+    "type": "WEB",
+    "url": "https://github.com/free5gc/free5gc/issues/705"
+   }
+  ],
+  "database_specific": {
+   "severity": "MODERATE"
+  }
+ },
+ {
+  "schema_version": "1.6.0",
+  "id": "GO-TEST-F001",
+  "modified": "2026-01-01T00:00:00Z",
+  "published": "2025-12-02T19:46:53Z",
+  "aliases": [
+   "O5GBOM-TEST-F001"
+  ],
+  "summary": "Synthetic: SMF PFCP session handler panics on a malformed Session Report Request in github.com/free5gc/smf",
+  "details": "Synthetic: SMF PFCP session handler panics on a malformed Session Report Request in github.com/free5gc/smf",
+  "affected": [
+   {
+    "package": {
+     "ecosystem": "Go",
+     "name": "github.com/free5gc/smf",
+     "purl": "pkg:golang/github.com/free5gc/smf"
+    },
+    "ranges": [
+     {
+      "type": "SEMVER",
+      "events": [
+       {
+        "introduced": "0"
+       },
+       {
+        "fixed": "1.4.4"
+       }
+      ]
+     }
+    ],
+    "ecosystem_specific": {
+     "imports": [
+      {
+       "path": "github.com/free5gc/smf",
+       "symbols": [
+        "pfcp.HandlePfcpSessionReportRequest"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "references": [
+   {
+    "type": "WEB",
+    "url": "https://github.com/free5gc/free5gc/issues/705"
+   }
+  ],
+  "database_specific": {
+   "severity": "HIGH"
+  }
+ },
+ {
+  "schema_version": "1.6.0",
+  "id": "GO-TEST-F002",
+  "modified": "2026-01-01T00:00:00Z",
+  "published": "2025-12-02T19:46:53Z",
+  "aliases": [
+   "O5GBOM-TEST-F002"
+  ],
+  "summary": "Synthetic: SBI JSON decoding of a crafted ProblemDetails body panics in github.com/free5gc/openapi",
+  "details": "Synthetic: SBI JSON decoding of a crafted ProblemDetails body panics in github.com/free5gc/openapi",
+  "affected": [
+   {
+    "package": {
+     "ecosystem": "Go",
+     "name": "github.com/free5gc/openapi",
+     "purl": "pkg:golang/github.com/free5gc/openapi"
+    },
+    "ranges": [
+     {
+      "type": "SEMVER",
+      "events": [
+       {
+        "introduced": "1.0.0"
+       },
+       {
+        "fixed": "1.2.5-0.20260527003827-02dc71b4d94f"
+       }
+      ]
+     }
+    ],
+    "ecosystem_specific": {
+     "imports": [
+      {
+       "path": "github.com/free5gc/openapi",
+       "symbols": [
+        "openapi.Deserialize"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "references": [
+   {
+    "type": "WEB",
+    "url": "https://github.com/free5gc/free5gc/issues/705"
+   }
+  ],
+  "database_specific": {
+   "severity": "MODERATE"
+  }
+ },
+ {
+  "schema_version": "1.6.0",
+  "id": "GO-TEST-F004",
+  "modified": "2026-01-01T00:00:00Z",
+  "published": "2025-12-02T19:46:53Z",
+  "aliases": [
+   "O5GBOM-TEST-F004"
+  ],
+  "summary": "Synthetic: net/http server excessive memory use with crafted HTTP/2 headers (Go standard library)",
+  "details": "Synthetic: net/http server excessive memory use with crafted HTTP/2 headers (Go standard library)",
+  "affected": [
+   {
+    "package": {
+     "ecosystem": "Go",
+     "name": "stdlib",
+     "purl": "pkg:golang/stdlib"
+    },
+    "ranges": [
+     {
+      "type": "SEMVER",
+      "events": [
+       {
+        "introduced": "1.24.0"
+       },
+       {
+        "fixed": "1.24.9"
+       }
+      ]
+     }
+    ],
+    "ecosystem_specific": {
+     "imports": [
+      {
+       "path": "stdlib",
+       "symbols": [
+        "http.Server.Serve"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "references": [
+   {
+    "type": "WEB",
+    "url": "https://github.com/free5gc/free5gc/issues/705"
+   }
+  ],
+  "database_specific": {
+   "severity": "MODERATE"
+  }
+ },
+ {
+  "schema_version": "1.6.0",
+  "id": "GO-TEST-F005",
+  "modified": "2026-01-01T00:00:00Z",
+  "published": "2025-12-02T19:46:53Z",
+  "aliases": [
+   "O5GBOM-TEST-F005"
+  ],
+  "summary": "Synthetic: gin context mishandles a crafted multipart form in github.com/gin-gonic/gin",
+  "details": "Synthetic: gin context mishandles a crafted multipart form in github.com/gin-gonic/gin",
+  "affected": [
+   {
+    "package": {
+     "ecosystem": "Go",
+     "name": "github.com/gin-gonic/gin",
+     "purl": "pkg:golang/github.com/gin-gonic/gin"
+    },
+    "ranges": [
+     {
+      "type": "SEMVER",
+      "events": [
+       {
+        "introduced": "0"
+       },
+       {
+        "fixed": "1.10.1"
+       }
+      ]
+     }
+    ],
+    "ecosystem_specific": {}
+   }
+  ],
+  "references": [
+   {
+    "type": "WEB",
+    "url": "https://github.com/free5gc/free5gc/issues/705"
+   }
+  ],
+  "database_specific": {
+   "severity": "LOW"
+  }
+ }
+]

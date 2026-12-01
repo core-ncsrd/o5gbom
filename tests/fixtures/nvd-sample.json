@@ -1,0 +1,648 @@
+{
+ "resultsPerPage": 13,
+ "startIndex": 0,
+ "totalResults": 13,
+ "format": "NVD_CVE",
+ "version": "2.0",
+ "timestamp": "2026-12-01T10:00:00.000",
+ "vulnerabilities": [
+  {
+   "cve": {
+    "id": "CVE-2025-8804",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-08-10T12:00:00.000",
+    "lastModified": "2026-01-15T10:00:00.000",
+    "vulnStatus": "Analyzed",
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "A vulnerability has been found in Open5GS up to 2.7.5 and classified as problematic. Affected by this vulnerability is the function ngap_build_downlink_nas_transport of the component AMF. The manipulation leads to reachable assertion. The attack can be launched remotely. Upgrading to version 2.7.6 is able to address this issue."
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "baseScore": 7.5,
+        "baseSeverity": "HIGH"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "cna@vuldb.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-617"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "matchCriteriaId": "00000000-0000-0000-0000-000000000000",
+          "criteria": "cpe:2.3:a:open5gs:open5gs:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "2.7.6"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://github.com/open5gs/open5gs/commit/bca0a7b6e01d254f4223b83831162566d4626428",
+      "source": "cna@vuldb.com",
+      "tags": [
+       "Patch"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2025-14954",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-08-10T12:00:00.000",
+    "lastModified": "2026-01-15T10:00:00.000",
+    "vulnStatus": "Awaiting Analysis",
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "A vulnerability has been found in Open5GS up to 2.7.5. Affected is the function ogs_pfcp_pdr_find_or_add/ogs_pfcp_far_find_or_add/ogs_pfcp_urr_find_or_add/ogs_pfcp_qer_find_or_add in the library lib/pfcp/context.c of the component QER/FAR/URR/PDR. The manipulation leads to reachable assertion. It is possible to initiate the attack remotely."
+     }
+    ],
+    "metrics": {},
+    "weaknesses": [
+     {
+      "source": "cna@vuldb.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-617"
+       }
+      ]
+     }
+    ],
+    "configurations": [],
+    "references": []
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2025-15529",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-08-10T12:00:00.000",
+    "lastModified": "2026-01-15T10:00:00.000",
+    "vulnStatus": "Awaiting Analysis",
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "A weakness has been identified in Open5GS up to 2.7.6. Affected by this issue is the function sgwc_s5c_handle_create_session_response of the file src/sgwc/s5c-handler.c. Performing a manipulation results in denial of service. Remote exploitation of the attack is possible."
+     }
+    ],
+    "metrics": {},
+    "weaknesses": [
+     {
+      "source": "cna@vuldb.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-404"
+       }
+      ]
+     }
+    ],
+    "configurations": [],
+    "references": []
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-4988",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-08-10T12:00:00.000",
+    "lastModified": "2026-01-15T10:00:00.000",
+    "vulnStatus": "Awaiting Analysis",
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "A vulnerability was determined in Open5GS up to 2.7.6. This issue affects the function smf_gx_cca_cb/smf_gy_cca_cb/smf_s6b of the component CCA Message Handler. The manipulation results in denial of service. The attack may be launched remotely. Attacks of this nature are highly complex."
+     }
+    ],
+    "metrics": {},
+    "weaknesses": [
+     {
+      "source": "cna@vuldb.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-404"
+       }
+      ]
+     }
+    ],
+    "configurations": [],
+    "references": []
+   }
+  },
+  {
+   "cve": {
+    "id": "O5GBOM-TEST-0001",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-08-10T12:00:00.000",
+    "lastModified": "2026-01-15T10:00:00.000",
+    "vulnStatus": "Analyzed",
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Synthetic test record: reachable assertion in Open5GS up to 2.8.0 in the function gmm_state_registered of src/amf/gmm-sm.c (NGAP/NAS from the RAN)."
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "baseScore": 7.5,
+        "baseSeverity": "HIGH"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "cna@vuldb.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-617"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "matchCriteriaId": "00000000-0000-0000-0000-000000000000",
+          "criteria": "cpe:2.3:a:open5gs:open5gs:*:*:*:*:*:*:*:*",
+          "versionEndIncluding": "2.8.0"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": []
+   }
+  },
+  {
+   "cve": {
+    "id": "O5GBOM-TEST-0002",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-08-10T12:00:00.000",
+    "lastModified": "2026-01-15T10:00:00.000",
+    "vulnStatus": "Analyzed",
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Synthetic test record: Open5GS through 2.8.0 crashes in lib/sbi/server.c when an HTTP/2 SBI request has a malformed header."
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "baseScore": 6.5,
+        "baseSeverity": "MEDIUM"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "cna@vuldb.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-476"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "matchCriteriaId": "00000000-0000-0000-0000-000000000000",
+          "criteria": "cpe:2.3:a:open5gs:open5gs:*:*:*:*:*:*:*:*",
+          "versionStartIncluding": "2.7.0",
+          "versionEndIncluding": "2.8.0"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": []
+   }
+  },
+  {
+   "cve": {
+    "id": "O5GBOM-TEST-0003",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-08-10T12:00:00.000",
+    "lastModified": "2026-01-15T10:00:00.000",
+    "vulnStatus": "Awaiting Analysis",
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Synthetic test record: Open5GS before 2.9.0 mishandles a GTPv2-C Create Session Request in src/mme/mme-s11-handler.c."
+     }
+    ],
+    "metrics": {},
+    "weaknesses": [
+     {
+      "source": "cna@vuldb.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-125"
+       }
+      ]
+     }
+    ],
+    "configurations": [],
+    "references": []
+   }
+  },
+  {
+   "cve": {
+    "id": "O5GBOM-TEST-0004",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-08-10T12:00:00.000",
+    "lastModified": "2026-01-15T10:00:00.000",
+    "vulnStatus": "Awaiting Analysis",
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Synthetic test record: Open5GS before 2.9.0 has a reachable assertion in the Gy CCA handler smf_gy_handle_cca of src/smf/gy-handler.c (Diameter)."
+     }
+    ],
+    "metrics": {},
+    "weaknesses": [
+     {
+      "source": "cna@vuldb.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-617"
+       }
+      ]
+     }
+    ],
+    "configurations": [],
+    "references": []
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2023-44487",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-08-10T12:00:00.000",
+    "lastModified": "2026-01-15T10:00:00.000",
+    "vulnStatus": "Analyzed",
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "The HTTP/2 protocol allows a denial of service (server resource consumption) because request cancellation can reset many streams quickly, as exploited in the wild in August through October 2023."
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "baseScore": 7.5,
+        "baseSeverity": "HIGH"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "cna@vuldb.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-400"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "matchCriteriaId": "00000000-0000-0000-0000-000000000000",
+          "criteria": "cpe:2.3:a:nghttp2:nghttp2:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "1.57.0"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": []
+   }
+  },
+  {
+   "cve": {
+    "id": "O5GBOM-TEST-0101",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-08-10T12:00:00.000",
+    "lastModified": "2026-01-15T10:00:00.000",
+    "vulnStatus": "Analyzed",
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Synthetic test record: nghttp2 through 1.60.0 mishandles a crafted frame in nghttp2_session_mem_recv."
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "baseScore": 5.3,
+        "baseSeverity": "MEDIUM"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "cna@vuldb.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-400"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "matchCriteriaId": "00000000-0000-0000-0000-000000000000",
+          "criteria": "cpe:2.3:a:nghttp2:nghttp2:*:*:*:*:*:*:*:*",
+          "versionEndIncluding": "1.60.0"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": []
+   }
+  },
+  {
+   "cve": {
+    "id": "O5GBOM-TEST-0102",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-08-10T12:00:00.000",
+    "lastModified": "2026-01-15T10:00:00.000",
+    "vulnStatus": "Analyzed",
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Synthetic test record: libmicrohttpd before 1.0.2 has an out-of-bounds read in MHD_post_process."
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "baseScore": 5.3,
+        "baseSeverity": "MEDIUM"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "cna@vuldb.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-125"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "matchCriteriaId": "00000000-0000-0000-0000-000000000000",
+          "criteria": "cpe:2.3:a:gnu:libmicrohttpd:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "1.0.2"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": []
+   }
+  },
+  {
+   "cve": {
+    "id": "O5GBOM-TEST-0103",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-08-10T12:00:00.000",
+    "lastModified": "2026-01-15T10:00:00.000",
+    "vulnStatus": "Analyzed",
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Synthetic test record: cJSON 1.7.15 has a NULL dereference in cJSON_SetValuestring."
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "baseScore": 5.3,
+        "baseSeverity": "MEDIUM"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "cna@vuldb.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-476"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "matchCriteriaId": "00000000-0000-0000-0000-000000000000",
+          "criteria": "cpe:2.3:a:cjson_project:cjson:1.7.15:*:*:*:*:*:*:*"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": []
+   }
+  },
+  {
+   "cve": {
+    "id": "O5GBOM-TEST-0104",
+    "sourceIdentifier": "cna@vuldb.com",
+    "published": "2025-08-10T12:00:00.000",
+    "lastModified": "2026-01-15T10:00:00.000",
+    "vulnStatus": "Analyzed",
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Synthetic test record: libtins before 4.6 mishandles an ARP packet."
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "baseScore": 5.3,
+        "baseSeverity": "MEDIUM"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "cna@vuldb.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-125"
+       }
+      ]
+     }
+    ],
+    "configurations": [
+     {
+      "nodes": [
+       {
+        "operator": "OR",
+        "negate": false,
+        "cpeMatch": [
+         {
+          "vulnerable": true,
+          "matchCriteriaId": "00000000-0000-0000-0000-000000000000",
+          "criteria": "cpe:2.3:a:libtins_project:libtins:*:*:*:*:*:*:*:*",
+          "versionEndExcluding": "4.6"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "references": []
+   }
+  }
+ ]
+}
