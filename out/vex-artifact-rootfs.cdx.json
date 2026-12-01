@@ -1,0 +1,1778 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:369292ac-df85-50be-9c34-c368c56aa09b",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-01T12:30:28Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "o5gbom",
+          "version": "0.2.0",
+          "description": "Open5GS linked BOM / VEX generator"
+        }
+      ]
+    },
+    "lifecycles": [
+      {
+        "phase": "operations"
+      }
+    ],
+    "component": {
+      "type": "platform",
+      "bom-ref": "vex:subject",
+      "name": "/Users/yiannis/GitHub/o5gbom/free5gc",
+      "version": "unknown",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1",
+          "comment": "artifact BOM this VEX applies to"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "o5g:layer",
+        "value": "vex-artifact"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "bom-ref": "vex:CVE-2022-38871:1",
+      "id": "CVE-2022-38871",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-38871"
+      },
+      "references": [
+        {
+          "id": "GHSA-m74x-fxjh-3qh9",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-m74x-fxjh-3qh9"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "source": {
+            "name": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        400
+      ],
+      "description": "In Free5gc v3.0.5, the AMF breaks due to malformed NAS messages.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/issues/198"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/issues/198"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-38871"
+        }
+      ],
+      "published": "2022-11-18T23:15:20Z",
+      "updated": "2026-06-17T04:57:16Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) amf, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2025-60633:2",
+      "id": "CVE-2025-60633",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-60633"
+      },
+      "references": [
+        {
+          "id": "GHSA-3j9f-7w24-pcqg",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-3j9f-7w24-pcqg"
+          }
+        },
+        {
+          "id": "GO-2025-4162",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2025-4162"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+          },
+          "method": "CVSSv31",
+          "score": 6.5,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        1287
+      ],
+      "description": "An issue was discovered in Free5GC v4.0.0 and v4.0.1 allowing an attacker to cause a denial of service via the Nudm_SubscriberDataManagement API.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/issues/700"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/issues/701"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/issues/702"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/issues/703"
+        },
+        {
+          "url": "https://github.com/advisories/GHSA-3j9f-7w24-pcqg"
+        }
+      ],
+      "published": "2025-11-24T16:15:50Z",
+      "updated": "2026-11-05T13:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) udm, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-134658:3",
+      "id": "CVE-2026-134658",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134658"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "disclosure@vulncheck.com"
+          },
+          "method": "CVSSv4",
+          "score": 2.3,
+          "severity": "low",
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "source": {
+            "name": "disclosure@vulncheck.com"
+          },
+          "method": "CVSSv31",
+          "score": 3.1,
+          "severity": "low",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L"
+        }
+      ],
+      "cwes": [
+        772
+      ],
+      "description": "free5GC SMF through 1.4.6 contains a missing resource release vulnerability in HandlePDUSessionSMContextCreate that leaves CHF charging sessions open when PCF session rule application fails. Attackers can repeatedly trigger failed PDU session establishments to accumulate orphaned charging sessions on the CHF and degrade its availability.",
+      "published": "2026-11-22T02:17:01Z",
+      "updated": "2026-11-23T17:17:45Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) chf, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-137745:4",
+      "id": "CVE-2026-137745",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137745"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "cna@vuldb.com"
+          },
+          "method": "CVSSv4",
+          "score": 5.5,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "source": {
+            "name": "cna@vuldb.com"
+          },
+          "method": "CVSSv31",
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "source": {
+            "name": "cna@vuldb.com"
+          },
+          "method": "CVSSv2",
+          "score": 5.0,
+          "severity": "medium",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P"
+        }
+      ],
+      "cwes": [
+        287,
+        290
+      ],
+      "description": "A vulnerability was detected in Free5GC 4.3.0. This affects the function handleAssociationSetupRequest of the file internal/pfcp/association.go of the component SMF. The manipulation results in authentication bypass by spoofing. The attack can be launched remotely. The exploit is now public and may be used. The patch is identified as aab44f6f90f89d8b60c34ee5d1e8af887fd5ddab. It is advisable to implement a patch to correct this issue.",
+      "published": "2026-11-27T13:17:24Z",
+      "updated": "2026-11-30T18:18:39Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) smf, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-137746:5",
+      "id": "CVE-2026-137746",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137746"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "cna@vuldb.com"
+          },
+          "method": "CVSSv4",
+          "score": 7.7,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "source": {
+            "name": "cna@vuldb.com"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "source": {
+            "name": "cna@vuldb.com"
+          },
+          "method": "CVSSv2",
+          "score": 7.8,
+          "severity": "high",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C"
+        }
+      ],
+      "cwes": [
+        400,
+        404
+      ],
+      "description": "A flaw has been found in Free5GC 4.3.0. This vulnerability affects unknown code of the component SMF. This manipulation causes resource consumption. The attack may be initiated remotely. The exploit has been published and may be used. The pull request to fix this issue awaits acceptance.",
+      "published": "2026-11-27T13:17:24Z",
+      "updated": "2026-11-27T17:17:57Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) smf, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-138036:6",
+      "id": "CVE-2026-138036",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138036"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "cna@vuldb.com"
+          },
+          "method": "CVSSv4",
+          "score": 5.5,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "source": {
+            "name": "cna@vuldb.com"
+          },
+          "method": "CVSSv31",
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "source": {
+            "name": "cna@vuldb.com"
+          },
+          "method": "CVSSv2",
+          "score": 5.0,
+          "severity": "medium",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P"
+        }
+      ],
+      "cwes": [
+        459
+      ],
+      "description": "A vulnerability was detected in Free5GC up to 4.3.0. The impacted element is the function PostPoliciesProcedure of the file internal/sbi/processor/ampolicy.go of the component PCF. Performing a manipulation of the argument supi results in incomplete cleanup. The attack is possible to be carried out remotely. The exploit is now public and may be used. The patch is named eba1c481300df4e7ac8000c99d0cc36dd73b941e. Applying a patch is the recommended action to fix this issue.",
+      "published": "2026-11-28T10:17:00Z",
+      "updated": "2026-11-30T16:17:18Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) pcf, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-40245:7",
+      "id": "CVE-2026-40245",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40245"
+      },
+      "references": [
+        {
+          "id": "GHSA-wrwh-rpq4-87hf",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-wrwh-rpq4-87hf"
+          }
+        },
+        {
+          "id": "GO-2026-5722",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5722"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        200,
+        202,
+        209
+      ],
+      "description": "Free5GC is an open-source Linux Foundation project for 5th generation (5G) mobile core networks. Versions 4.2.1 and below contain an information disclosure vulnerability in the UDR (Unified Data Repository) service. The handler for GET /nudr-dr/v2/application-data/influenceData/subs-to-notify sends an HTTP 400 error response when required query parameters are missing but does not return afterward. Execution continues into the processor function, which queries the data repository and appends the full list of Traffic Influence Subscriptions, including SUPI/IMSI values, to the response body. An unauthenticated attacker with network access to the 5G Service Based Interface can retrieve stored subscriber identifiers with a single parameterless HTTP GET request. The SUPI is the most sensitive subscriber identifier in 5G networks, and its exposure undermines the privacy guarantees of the 3GPP SUCI concealment mechanism at the core network level. A similar bypass exists when sending a malformed snssai parameter due to the same missing return pattern.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-wrwh-rpq4-87hf"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-wrwh-rpq4-87hf"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40245"
+        }
+      ],
+      "published": "2026-04-16T00:16:29Z",
+      "updated": "2026-06-17T10:44:54Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) udr, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-40246:8",
+      "id": "CVE-2026-40246",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40246"
+      },
+      "references": [
+        {
+          "id": "GHSA-g9cw-qwhf-24jp",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-g9cw-qwhf-24jp"
+          }
+        },
+        {
+          "id": "GO-2026-5396",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5396"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv4",
+          "score": 8.7,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+        }
+      ],
+      "cwes": [
+        285
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. In versions 1.4.2 and below of the UDR service, the handler for deleting Traffic Influence Subscriptions checks whether the influenceId path segment equals subs-to-notify, but does not return after sending the HTTP 404 response when validation fails. Execution continues and the subscription is deleted regardless. An unauthenticated attacker with access to the 5G Service Based Interface can delete arbitrary Traffic Influence Subscriptions by supplying any value for the influenceId path segment, while the API misleadingly returns a 404 Not Found response. A patched version was not available at the time of publication.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-g9cw-qwhf-24jp"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40246"
+        }
+      ],
+      "published": "2026-04-16T22:16:38Z",
+      "updated": "2026-10-20T16:13:56Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) udr, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-40247:9",
+      "id": "CVE-2026-40247",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40247"
+      },
+      "references": [
+        {
+          "id": "GHSA-x5r2-r74c-3w28",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-x5r2-r74c-3w28"
+          }
+        },
+        {
+          "id": "GO-2026-5741",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5741"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv4",
+          "score": 8.7,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        285,
+        636
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. In versions 4.2.1 and below of the UDR service, the handler for reading Traffic Influence Subscriptions checks whether the influenceId path segment equals subs-to-notify, but does not return after sending the HTTP 404 response when validation fails. Execution continues and the subscription data is returned alongside the 404 response. An unauthenticated attacker with access to the 5G Service Based Interface can read arbitrary Traffic Influence Subscriptions, including SUPIs/IMSIs, DNNs, S-NSSAIs, and callback URIs, by supplying any value for the influenceId path segment. A patched version was not available at the time of publication.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-x5r2-r74c-3w28"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40247"
+        }
+      ],
+      "published": "2026-04-16T22:16:38Z",
+      "updated": "2026-06-17T10:44:54Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) udr, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-40248:10",
+      "id": "CVE-2026-40248",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40248"
+      },
+      "references": [
+        {
+          "id": "GHSA-jgq2-qv8v-5cmj",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-jgq2-qv8v-5cmj"
+          }
+        },
+        {
+          "id": "GO-2026-5470",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5470"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv4",
+          "score": 8.7,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+        }
+      ],
+      "cwes": [
+        285,
+        636
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. In versions 4.2.1 and below of the UDR service, the handler for creating or updating Traffic Influence Subscriptions checks whether the influenceId path segment equals subs-to-notify, but does not return after sending the HTTP 404 response when validation fails. Execution continues and the subscription is created or overwritten regardless. An unauthenticated attacker with access to the 5G Service Based Interface can create or overwrite arbitrary Traffic Influence Subscriptions, including injecting attacker-controlled notificationUri values and arbitrary SUPIs, by supplying any value for the influenceId path segment. A patched version was not available at the time of publication.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-jgq2-qv8v-5cmj"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-jgq2-qv8v-5cmj"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40248"
+        }
+      ],
+      "published": "2026-04-16T22:16:38Z",
+      "updated": "2026-06-17T10:44:54Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) udr, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-40249:11",
+      "id": "CVE-2026-40249",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40249"
+      },
+      "references": [
+        {
+          "id": "GHSA-gx38-8h33-pmxr",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-gx38-8h33-pmxr"
+          }
+        },
+        {
+          "id": "GO-2026-5407",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5407"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv4",
+          "score": 6.9,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        636,
+        754
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. In versions 4.2.1 and below of the UDR service, the PUT handler for updating Policy Data notification subscriptions at /nudr-dr/v2/policy-data/subs-to-notify/{subsId} does not return after request body retrieval or deserialization errors. Although HTTP 500 or 400 error responses are sent, execution continues and the processor is invoked with a potentially uninitialized or partially initialized PolicyDataSubscription object. This fail-open behavior may allow unintended modification of existing Policy Data notification subscriptions with invalid or empty input, depending on downstream processor and storage behavior. A patched version was not available at the time of publication.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-gx38-8h33-pmxr"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40249"
+        }
+      ],
+      "published": "2026-04-16T22:16:38Z",
+      "updated": "2026-06-17T10:44:54Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) udr, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-40343:12",
+      "id": "CVE-2026-40343",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40343"
+      },
+      "references": [
+        {
+          "id": "GHSA-jwch-w7wh-gqjm",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-jwch-w7wh-gqjm"
+          }
+        },
+        {
+          "id": "GO-2026-5482",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5482"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv4",
+          "score": 6.9,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 5.8,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        754
+      ],
+      "description": "free5GC UDR is the user data repository (UDR) for free5GC, an an open-source project for 5th generation (5G) mobile core networks. In versions up to and including 1.4.2, a fail-open request handling flaw in the UDR service causes the `/nudr-dr/v2/policy-data/subs-to-notify` POST handler to continue processing requests even after request body retrieval or deserialization errors. This may allow unintended creation of Policy Data notification subscriptions with invalid, empty, or partially processed input, depending on downstream processor behavior. As of time of publication, a patched version is not available.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-jwch-w7wh-gqjm"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40343"
+        }
+      ],
+      "published": "2026-04-22T00:16:27Z",
+      "updated": "2026-10-26T22:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) udr, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-41136:13",
+      "id": "CVE-2026-41136",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41136"
+      },
+      "references": [
+        {
+          "id": "GHSA-r99v-75p9-xqm5",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-r99v-75p9-xqm5"
+          }
+        },
+        {
+          "id": "GO-2026-5613",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5613"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv4",
+          "score": 5.5,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      ],
+      "cwes": [
+        440
+      ],
+      "description": "free5GC AMF provides Access & Mobility Management Function (AMF) for free5GC, an an open-source project for 5th generation (5G) mobile core networks. Prior to version 1.4.3, the `HTTPUEContextTransfer` handler in `internal/sbi/api_communication.go` does not include a `default` case in the `Content-Type` switch statement. When a request arrives with an unsupported `Content-Type`, the deserialization step is silently skipped, `err` remains `nil`, and the processor is invoked with a completely uninitialized `UeContextTransferRequest` object. Version 1.4.3 contains a fix.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-r99v-75p9-xqm5"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-r99v-75p9-xqm5"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41136"
+        }
+      ],
+      "published": "2026-04-22T00:16:29Z",
+      "updated": "2026-10-26T22:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) amf, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-42081:14",
+      "id": "CVE-2026-42081",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42081"
+      },
+      "references": [
+        {
+          "id": "GHSA-77x9-rf64-92gv",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-77x9-rf64-92gv"
+          }
+        },
+        {
+          "id": "GO-2026-5209",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5209"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv31",
+          "score": 6.1,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:L"
+        },
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.1,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H"
+        }
+      ],
+      "cwes": [
+        358
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. Prior to 4.2.2, the AMF in Free5GC does not verify the UE Security Capabilities received in NGAP PathSwitchRequest messages against its locally stored values, as mandated by 3GPP TS 33.501 §6.7.3.1. A malicious gNB can overwrite the AMF's stored UE security capabilities with arbitrary values, which are then propagated in PathSwitchRequest Acknowledge messages and subsequent Handover Request messages. This leads to persistent handover denial-of-service for affected UEs. This vulnerability is fixed in 4.2.2.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-77x9-rf64-92gv"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-77x9-rf64-92gv"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42081"
+        }
+      ],
+      "published": "2026-05-27T17:16:34Z",
+      "updated": "2026-10-14T20:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) amf, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-42082:15",
+      "id": "CVE-2026-42082",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42082"
+      },
+      "references": [
+        {
+          "id": "GHSA-vrrx-58h3-prmh",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-vrrx-58h3-prmh"
+          }
+        },
+        {
+          "id": "GO-2026-5673",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5673"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv31",
+          "score": 3.7,
+          "severity": "low",
+          "vector": "CVSS:3.1/AV:A/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L"
+        },
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 5.4,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+        }
+      ],
+      "cwes": [
+        358
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. Prior to 4.2.2, the AMF in Free5GC does not enforce the concurrent security procedure rules defined in 3GPP TS 33.501 §6.9.5.1. The AMF does not check for ongoing N2 handover procedures before initiating a NAS Security Mode Command, and vice versa. This can lead to mismatches between NAS and AS security contexts in the network and the UE. This vulnerability is fixed in 4.2.2.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-vrrx-58h3-prmh"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-vrrx-58h3-prmh"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42082"
+        }
+      ],
+      "published": "2026-05-27T17:16:35Z",
+      "updated": "2026-10-14T20:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) amf, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-42459:16",
+      "id": "CVE-2026-42459",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42459"
+      },
+      "references": [
+        {
+          "id": "GHSA-585v-hcgf-jhfr",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-585v-hcgf-jhfr"
+          }
+        },
+        {
+          "id": "GO-2026-5138",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5138"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv4",
+          "score": 7.7,
+          "severity": "high",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "cwes": [
+        20,
+        209
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. Prior to 4.2.2, the free5GC UDM component fails to validate the supi path parameter in six GET handlers of the nudm-sdm (Subscriber Data Management) service. An unauthenticated attacker can inject control characters into the SUPI parameter, causing UDM to forward a malformed request to UDR and return a 500 Internal Server Error response that exposes internal infrastructure details. This vulnerability is fixed in 4.2.2.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-585v-hcgf-jhfr"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-585v-hcgf-jhfr"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42459"
+        }
+      ],
+      "published": "2026-05-27T17:16:35Z",
+      "updated": "2026-10-14T20:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) udm, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-44315:17",
+      "id": "CVE-2026-44315",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44315"
+      },
+      "references": [
+        {
+          "id": "GHSA-5f62-53r8-qrqf",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-5f62-53r8-qrqf"
+          }
+        },
+        {
+          "id": "GO-2026-5142",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5142"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv31",
+          "score": 9.4,
+          "severity": "critical",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H"
+        }
+      ],
+      "cwes": [
+        862
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. Prior to 4.2.2, free5GC's NEF mounts the 3gpp-pfd-management API without inbound OAuth2/bearer-token authorization. A network attacker who can reach NEF on the SBI can create, read, and delete PFD-management transaction state with a forged or arbitrary bearer token (e.g. Authorization: Bearer not-a-real-token). The route group is also reachable even when the running config's ServiceList does not declare it, so operators who think they disabled the service via config are still exposed. This vulnerability is fixed in 4.2.2.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/issues/858"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-5f62-53r8-qrqf"
+        },
+        {
+          "url": "https://github.com/free5gc/nef/pull/23"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-5f62-53r8-qrqf"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44315"
+        }
+      ],
+      "published": "2026-05-27T17:16:36Z",
+      "updated": "2026-10-14T20:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) nef, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-44320:18",
+      "id": "CVE-2026-44320",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44320"
+      },
+      "references": [
+        {
+          "id": "GHSA-wqfh-gq79-j8mf",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-wqfh-gq79-j8mf"
+          }
+        },
+        {
+          "id": "GO-2026-5717",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5717"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv31",
+          "score": 7.3,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+        }
+      ],
+      "cwes": [
+        306,
+        862
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. Prior to 4.2.2, free5GC's NEF mounts the nnef-callback route group without inbound OAuth2/bearer-token authorization. A forged or arbitrary bearer token (e.g. Authorization: Bearer not-a-real-token) is enough to reach the SMF-callback handler -- the callback body is parsed and dispatched into NEF business logic instead of being rejected at the auth boundary. Same root cause as the other NEF SBI findings: the route group is mounted without any inbound auth middleware. NEF does not authenticate the producer NF identity before processing callback content; if an attacker can guess or obtain a valid NotifId, this missing auth boundary lets forged callbacks act on real subscription state. The route group is also reachable even when the runtime ServiceList does not declare it (it lists only nnef-pfdmanagement and nnef-oam). This vulnerability is fixed in 4.2.2.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/issues/860"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-wqfh-gq79-j8mf"
+        },
+        {
+          "url": "https://github.com/free5gc/nef/pull/24"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-wqfh-gq79-j8mf"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44320"
+        }
+      ],
+      "published": "2026-05-27T17:16:37Z",
+      "updated": "2026-10-14T20:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) nef, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-44321:19",
+      "id": "CVE-2026-44321",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44321"
+      },
+      "references": [
+        {
+          "id": "GHSA-44qj-cghf-9p97",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-44qj-cghf-9p97"
+          }
+        },
+        {
+          "id": "GO-2026-5109",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5109"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        306,
+        617,
+        862
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. Prior to 4.2.2, free5GC's SMF mounts the UPI management route group without inbound OAuth2 middleware. The POST /upi/v1/upNodesLinks create-or-update handler accepts attacker-controlled JSON and passes it directly into UpNodesFromConfiguration(), which calls logger.InitLog.Fatalf(...) on several validation failures. One confirmed path is the UE-IP-pool overlap check: a single unauthenticated POST that adds a new UPF whose pool overlaps an existing UPF terminates the entire SMF process (docker ps shows Exited (1)), not just the goroutine. This vulnerability is fixed in 4.2.2.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/issues/906"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-44qj-cghf-9p97"
+        },
+        {
+          "url": "https://github.com/free5gc/smf/commit/e0974e07ddab44a67d36a563cca383b2449e33e5"
+        },
+        {
+          "url": "https://github.com/free5gc/smf/pull/203"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-44qj-cghf-9p97"
+        }
+      ],
+      "published": "2026-05-27T17:16:37Z",
+      "updated": "2026-10-14T20:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) smf, webconsole, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-44326:20",
+      "id": "CVE-2026-44326",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44326"
+      },
+      "references": [
+        {
+          "id": "GHSA-3p28-73q7-45xp",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-3p28-73q7-45xp"
+          }
+        },
+        {
+          "id": "GO-2026-5093",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5093"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv31",
+          "score": 9.4,
+          "severity": "critical",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H"
+        }
+      ],
+      "cwes": [
+        862
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. Prior to 4.2.2, free5GC's NEF mounts the 3gpp-traffic-influence API without inbound OAuth2/bearer-token authorization. A network attacker who can reach NEF on the SBI can create, read, patch, and delete traffic-influence subscriptions either with no Authorization header at all, or with a forged bearer token (e.g. Authorization: Bearer not-a-real-token). This includes creating AnyUeInd=true subscriptions intended to affect group / any-UE traffic steering. The route group is also reachable even when the running config's ServiceList does not declare it, so operators who think they disabled the service via config are still exposed. This vulnerability is fixed in 4.2.2.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/issues/859"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-3p28-73q7-45xp"
+        },
+        {
+          "url": "https://github.com/free5gc/nef/pull/23"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-3p28-73q7-45xp"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44326"
+        }
+      ],
+      "published": "2026-05-27T17:16:38Z",
+      "updated": "2026-10-14T20:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) nef, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-44327:21",
+      "id": "CVE-2026-44327",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44327"
+      },
+      "references": [
+        {
+          "id": "GHSA-cmpj-2x3g-m7g3",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-cmpj-2x3g-m7g3"
+          }
+        },
+        {
+          "id": "GO-2026-5326",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5326"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv31",
+          "score": 10.0,
+          "severity": "critical",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H"
+        }
+      ],
+      "cwes": [
+        306,
+        862
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. Prior to 4.2.2, free5GC's NEF mounts the nnef-oam route group without inbound OAuth2/bearer-token authorization. A network attacker who can reach NEF on the SBI can hit the OAM route with no Authorization header at all and the handler returns 200 OK. The current OAM handler is a stub that returns null, but the structural defect is route-group-scoped: the entire OAM route group has no inbound auth middleware, so every future OAM operation added to this group inherits the missing auth boundary by default. This vulnerability is fixed in 4.2.2.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/issues/861"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-cmpj-2x3g-m7g3"
+        },
+        {
+          "url": "https://github.com/free5gc/nef/pull/23"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-cmpj-2x3g-m7g3"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44327"
+        }
+      ],
+      "published": "2026-05-27T17:16:38Z",
+      "updated": "2026-10-14T20:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) nef, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-44330:22",
+      "id": "CVE-2026-44330",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44330"
+      },
+      "references": [
+        {
+          "id": "GHSA-rwww-x45w-p52w",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-rwww-x45w-p52w"
+          }
+        },
+        {
+          "id": "GO-2026-5642",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5642"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv31",
+          "score": 10.0,
+          "severity": "critical",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H"
+        }
+      ],
+      "cwes": [
+        863
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. Prior to 4.2.2, free5GC's NEF mounts the nnef-pfdmanagement route group without inbound OAuth2/bearer-token authorization. A network attacker who can reach NEF on the SBI can use a forged or arbitrary bearer token (e.g. Authorization: Bearer not-a-real-token) to read PFD application data via GET /applications and GET /applications/{appID}, and to create or delete PFD change-notification subscriptions via POST /subscriptions and DELETE /subscriptions/{subID}. Same root cause as the other NEF SBI findings: the route group is mounted without any inbound auth middleware. Unlike the OAM and traffic-influence groups, nnef-pfdmanagement IS declared in the runtime ServiceList, so this is the production-intended path that operators expect to be protected by OAuth2 setting receive from NRF: true -- and it is not. This vulnerability is fixed in 4.2.2.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-rwww-x45w-p52w"
+        },
+        {
+          "url": "https://github.com/free5gc/free5gc/security/advisories/GHSA-rwww-x45w-p52w"
+        },
+        {
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44330"
+        }
+      ],
+      "published": "2026-05-27T17:16:38Z",
+      "updated": "2026-10-14T20:10:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) nef, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-47780:23",
+      "id": "CVE-2026-47780",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47780"
+      },
+      "references": [
+        {
+          "id": "GHSA-6gxq-gpr8-xgjp",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-6gxq-gpr8-xgjp"
+          }
+        },
+        {
+          "id": "GO-2026-5178",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-5178"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv4",
+          "score": 6.9,
+          "severity": "medium",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "cwes": [
+        20
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. In 4.2.3 and earlier, HandleCreateEeSubscriptions and HandleQueryeesubscriptions in free5gc/udr internal/sbi/api_datarepository.go validate the ueId path value with a regular expression whose final .+ alternative accepts every non-empty string instead of restricting identifiers to supported SUPI and GPSI formats. An actor with network reachability to the UDR SBI can submit a non-3GPP identifier to /nudr-dr/v2/subscription-data/{ueId}/context-data/ee-subscriptions, causing the identifier to pass validation and enter the normal create or query flow. The advisory does not independently establish whether authentication is required. Invalid identifiers can be persisted and retrieved as subscription records, enabling unauthorized data creation, UDR namespace pollution, persistent subscriber-metadata corruption, and interference with downstream components that trust stored identifiers to use valid 3GPP formats. The exposure is most relevant in lab, test, or loosely segmented service-based-interface deployments where direct UDR access is possible.",
+      "published": "2026-09-15T15:17:15Z",
+      "updated": "2026-09-30T17:51:56Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) udr, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-55784:24",
+      "id": "CVE-2026-55784",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55784"
+      },
+      "references": [
+        {
+          "id": "GHSA-334q-h5g3-fpxv",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-334q-h5g3-fpxv"
+          }
+        },
+        {
+          "id": "GO-2026-6326",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2026-6326"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "security-advisories@github.com"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        362
+      ],
+      "description": "free5GC is an open-source implementation of the 5G core network. In version 1.4.4 and earlier, the AUSF component stores per-subscriber authentication state in a global sync.Map named AUSFContext.UePool in internal/context/context.go, keyed only by SUPI. Every request handled by internal/sbi/processor/ue_authentication.go creates an AusfUeContext, and AddAusfUeContextToPool executes ausfContext.UePool.Store(ausfUeContext.Supi, ausfUeContext), unconditionally replacing the active context for that SUPI. An attacker with access to the AUSF SBI/N12 interface can send concurrent POST /nausf-auth/v1/ue-authentications requests for the same target SUPI, causing all attempts to share one logical authentication context URL while K_aut, XRES, and EapID are repeatedly overwritten. A valid EAP-AKA' response for an earlier challenge is then checked against the latest context, causing AT_MAC verification to fail and denying authentication to the selected subscriber while the request flood continues. No fixed version is available as of this review.",
+      "published": "2026-08-28T23:17:07Z",
+      "updated": "2026-10-20T16:13:56Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Affected at source level for NF(s) ausf, but none of the affected binaries/modules are present in this artifact..",
+        "firstIssued": "2026-12-01T12:30:28Z",
+        "lastUpdated": "2026-12-01T12:30:28Z",
+        "justification": "code_not_present"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1#o5g:artifact",
+          "versions": [
+            {
+              "version": "unknown",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

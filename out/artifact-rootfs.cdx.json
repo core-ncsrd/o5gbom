@@ -1,0 +1,68 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-01T12:29:54Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "o5gbom",
+          "version": "0.2.0",
+          "description": "Open5GS linked BOM / VEX generator"
+        }
+      ]
+    },
+    "lifecycles": [
+      {
+        "phase": "operations"
+      }
+    ],
+    "component": {
+      "type": "platform",
+      "bom-ref": "o5g:artifact",
+      "name": "/Users/yiannis/GitHub/o5gbom/free5gc",
+      "version": "unknown",
+      "description": "Root filesystem with free5GC installed",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1",
+          "comment": "free5GC source SBOM"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:artifact-kind",
+          "value": "rootfs"
+        },
+        {
+          "name": "o5g:product",
+          "value": "free5gc"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "o5g:layer",
+        "value": "artifact"
+      },
+      {
+        "name": "o5g:artifact-kind",
+        "value": "rootfs"
+      },
+      {
+        "name": "o5g:product",
+        "value": "free5gc"
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "ref": "o5g:artifact"
+    }
+  ]
+}

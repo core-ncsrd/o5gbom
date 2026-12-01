@@ -1,0 +1,62 @@
+{
+  "generator": "o5gbom 0.2.0",
+  "generated": "2026-12-01T12:30:28Z",
+  "boms": [
+    {
+      "file": "webui.cdx.json",
+      "layer": "webui",
+      "serialNumber": "urn:uuid:21435c06-65bc-546e-b33d-396857ee19ce",
+      "version": 1,
+      "bomLink": "urn:cdx:21435c06-65bc-546e-b33d-396857ee19ce/1",
+      "subject": "free5gc-webconsole-frontend"
+    },
+    {
+      "file": "source.cdx.json",
+      "layer": "source",
+      "serialNumber": "urn:uuid:156eadce-332b-5e37-ad9d-30d32acc6b7f",
+      "version": 1,
+      "bomLink": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1",
+      "subject": "free5gc"
+    },
+    {
+      "file": "artifact-rootfs.cdx.json",
+      "layer": "artifact",
+      "serialNumber": "urn:uuid:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0",
+      "version": 1,
+      "bomLink": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1",
+      "subject": "/Users/yiannis/GitHub/o5gbom/free5gc"
+    },
+    {
+      "file": "deployment.cdx.json",
+      "layer": "deployment",
+      "serialNumber": "urn:uuid:552ab480-f614-5247-93ac-6bd7c3685220",
+      "version": 1,
+      "bomLink": "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1",
+      "subject": "lab-free5gc"
+    },
+    {
+      "file": "vex-product.cdx.json",
+      "layer": "vex-source",
+      "serialNumber": "urn:uuid:acbc734e-8792-5bb9-a57c-b8c77a7640d8",
+      "version": 1,
+      "bomLink": "urn:cdx:acbc734e-8792-5bb9-a57c-b8c77a7640d8/1",
+      "subject": "free5gc"
+    },
+    {
+      "file": "vex-artifact-rootfs.cdx.json",
+      "layer": "vex-artifact",
+      "serialNumber": "urn:uuid:369292ac-df85-50be-9c34-c368c56aa09b",
+      "version": 1,
+      "bomLink": "urn:cdx:369292ac-df85-50be-9c34-c368c56aa09b/1",
+      "subject": "/Users/yiannis/GitHub/o5gbom/free5gc"
+    },
+    {
+      "file": "vex-deployment.cdx.json",
+      "layer": "vex-deployment",
+      "serialNumber": "urn:uuid:6b1c01de-b48b-50e0-9ad3-08289ff13b90",
+      "version": 1,
+      "bomLink": "urn:cdx:6b1c01de-b48b-50e0-9ad3-08289ff13b90/1",
+      "subject": "lab-free5gc"
+    }
+  ]
+}

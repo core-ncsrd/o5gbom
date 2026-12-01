@@ -1,0 +1,1264 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:552ab480-f614-5247-93ac-6bd7c3685220",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-01T12:29:54Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "o5gbom",
+          "version": "0.2.0",
+          "description": "Open5GS linked BOM / VEX generator"
+        }
+      ]
+    },
+    "lifecycles": [
+      {
+        "phase": "operations"
+      }
+    ],
+    "component": {
+      "type": "platform",
+      "bom-ref": "o5g:deployment",
+      "name": "lab-free5gc",
+      "version": "4.3.0",
+      "description": "free5GC deployment (services view)",
+      "properties": [
+        {
+          "name": "o5g:product",
+          "value": "free5gc"
+        },
+        {
+          "name": "o5g:protected-zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:untrusted-zone",
+          "value": "data-network"
+        },
+        {
+          "name": "o5g:untrusted-zone",
+          "value": "inter-plmn"
+        },
+        {
+          "name": "o5g:untrusted-zone",
+          "value": "non3gpp-access"
+        },
+        {
+          "name": "o5g:untrusted-zone",
+          "value": "ran"
+        },
+        {
+          "name": "o5g:untrusted-zone",
+          "value": "user-plane"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:9c881cb1-2db5-5eb3-9cc7-6dbcbdafa8f0/1",
+          "comment": "artifact SBOM: /Users/yiannis/GitHub/o5gbom/free5gc"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1",
+          "comment": "source SBOM"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "o5g:layer",
+        "value": "deployment"
+      },
+      {
+        "name": "o5g:product",
+        "value": "free5gc"
+      }
+    ]
+  },
+  "services": [
+    {
+      "bom-ref": "svc:amf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "free5gc",
+      "name": "amf",
+      "version": "4.3.0",
+      "description": "free5GC AMF - Access and Mobility Management Function",
+      "endpoints": [
+        "http://127.0.0.18:8000",
+        "sctp://127.0.0.18:38412"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": true,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "free5gc/config/amfcfg.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:note",
+          "value": "SBI requires OAuth2 access tokens issued by the NRF (nrf sbi.oauth: true)"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.18:8000 zone=host-local tls=false auth=true"
+        },
+        {
+          "name": "o5g:endpoint:ngap",
+          "value": "sctp://127.0.0.18:38412 zone=host-local tls=false auth=false"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> nrf",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:amf"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:nrf"
+          ]
+        },
+        {
+          "flow": "inbound",
+          "classification": "confidential",
+          "name": "ngap from Radio Access Network",
+          "description": "NGAP + NAS-5GS signalling (UE identities, mobility, session management)",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:ext:ran"
+          ],
+          "destination": [
+            "sctp://127.0.0.18:38412"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1#o5g:nf:amf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:ausf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "free5gc",
+      "name": "ausf",
+      "version": "4.3.0",
+      "description": "free5GC AUSF - Authentication Server Function",
+      "endpoints": [
+        "http://127.0.0.9:8000"
+      ],
+      "authenticated": true,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "free5gc/config/ausfcfg.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:note",
+          "value": "SBI requires OAuth2 access tokens issued by the NRF (nrf sbi.oauth: true)"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.9:8000 zone=host-local tls=false auth=true"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> nrf",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:ausf"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:nrf"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1#o5g:nf:ausf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:bsf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "free5gc",
+      "name": "bsf",
+      "version": "4.3.0",
+      "description": "free5GC BSF - Binding Support Function",
+      "endpoints": [
+        "http://127.0.0.15:8000"
+      ],
+      "authenticated": true,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "free5gc/config/bsfcfg.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:note",
+          "value": "SBI requires OAuth2 access tokens issued by the NRF (nrf sbi.oauth: true)"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.15:8000 zone=host-local tls=false auth=true"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> nrf",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:bsf"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:nrf"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "db -> mongodb",
+          "description": "subscriber records incl. long-term keys (K, OPc) and SQN",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:bsf"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:ext:mongodb"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1#o5g:nf:bsf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:chf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "free5gc",
+      "name": "chf",
+      "version": "4.3.0",
+      "description": "free5GC CHF - Charging Function",
+      "endpoints": [
+        "diameter://127.0.0.113:3868",
+        "diameter://127.0.0.113:3869",
+        "http://127.0.0.113:8000"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "free5gc/config/chfcfg.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:note",
+          "value": "SBI requires OAuth2 access tokens issued by the NRF (nrf sbi.oauth: true)"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.113:8000 zone=host-local tls=false auth=true"
+        },
+        {
+          "name": "o5g:endpoint:diameter",
+          "value": "diameter://127.0.0.113:3868 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:endpoint:diameter",
+          "value": "diameter://127.0.0.113:3869 zone=host-local tls=false auth=false"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> nrf",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:chf"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:nrf"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "db -> mongodb",
+          "description": "subscriber records incl. long-term keys (K, OPc) and SQN",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:chf"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:ext:mongodb"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "ftp -> cgf",
+          "description": "charging data records (CDRs)",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:chf"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:webconsole"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1#o5g:nf:chf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:nef",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "free5gc",
+      "name": "nef",
+      "version": "4.3.0",
+      "description": "free5GC NEF - Network Exposure Function",
+      "endpoints": [
+        "http://127.0.0.5:8000"
+      ],
+      "authenticated": true,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "free5gc/config/nefcfg.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:note",
+          "value": "SBI requires OAuth2 access tokens issued by the NRF (nrf sbi.oauth: true)"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.5:8000 zone=host-local tls=false auth=true"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> nrf",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:nef"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:nrf"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1#o5g:nf:nef",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:nrf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "free5gc",
+      "name": "nrf",
+      "version": "4.3.0",
+      "description": "free5GC NRF - NF Repository Function (incl. OAuth2 token issuer)",
+      "endpoints": [
+        "http://127.0.0.10:8000"
+      ],
+      "authenticated": true,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "free5gc/config/nrfcfg.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:note",
+          "value": "SBI requires OAuth2 access tokens issued by the NRF (nrf sbi.oauth: true)"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.10:8000 zone=host-local tls=false auth=true"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "db -> mongodb",
+          "description": "subscriber records incl. long-term keys (K, OPc) and SQN",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:nrf"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:ext:mongodb"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1#o5g:nf:nrf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:nssf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "free5gc",
+      "name": "nssf",
+      "version": "4.3.0",
+      "description": "free5GC NSSF - Network Slice Selection Function",
+      "endpoints": [
+        "http://127.0.0.31:8000"
+      ],
+      "authenticated": true,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "free5gc/config/nssfcfg.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:note",
+          "value": "SBI requires OAuth2 access tokens issued by the NRF (nrf sbi.oauth: true)"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.31:8000 zone=host-local tls=false auth=true"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> nrf",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:nssf"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:nrf"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1#o5g:nf:nssf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:pcf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "free5gc",
+      "name": "pcf",
+      "version": "4.3.0",
+      "description": "free5GC PCF - Policy Control Function",
+      "endpoints": [
+        "http://127.0.0.7:8000"
+      ],
+      "authenticated": true,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "free5gc/config/pcfcfg.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:note",
+          "value": "SBI requires OAuth2 access tokens issued by the NRF (nrf sbi.oauth: true)"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.7:8000 zone=host-local tls=false auth=true"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> nrf",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:pcf"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:nrf"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "db -> mongodb",
+          "description": "subscriber records incl. long-term keys (K, OPc) and SQN",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:pcf"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:ext:mongodb"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1#o5g:nf:pcf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:smf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "free5gc",
+      "name": "smf",
+      "version": "4.3.0",
+      "description": "free5GC SMF - Session Management Function",
+      "endpoints": [
+        "http://127.0.0.2:8000",
+        "udp://127.0.0.1:8805"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "free5gc/config/smfcfg.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:note",
+          "value": "SBI requires OAuth2 access tokens issued by the NRF (nrf sbi.oauth: true)"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.2:8000 zone=host-local tls=false auth=true"
+        },
+        {
+          "name": "o5g:endpoint:pfcp",
+          "value": "udp://127.0.0.1:8805 zone=host-local tls=false auth=false"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> nrf",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:smf"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:nrf"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "internal",
+          "name": "pfcp -> upf:UPF",
+          "description": "PFCP session rules (PDR/FAR/QER/URR), UE IP addresses, TEIDs",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:smf"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:upf"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1#o5g:nf:smf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:udm",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "free5gc",
+      "name": "udm",
+      "version": "4.3.0",
+      "description": "free5GC UDM - Unified Data Management",
+      "endpoints": [
+        "http://127.0.0.3:8000"
+      ],
+      "authenticated": true,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "free5gc/config/udmcfg.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:note",
+          "value": "SBI requires OAuth2 access tokens issued by the NRF (nrf sbi.oauth: true)"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.3:8000 zone=host-local tls=false auth=true"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> nrf",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:udm"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:nrf"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1#o5g:nf:udm",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:udr",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "free5gc",
+      "name": "udr",
+      "version": "4.3.0",
+      "description": "free5GC UDR - Unified Data Repository",
+      "endpoints": [
+        "http://127.0.0.4:8000"
+      ],
+      "authenticated": true,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "free5gc/config/udrcfg.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:note",
+          "value": "SBI requires OAuth2 access tokens issued by the NRF (nrf sbi.oauth: true)"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.4:8000 zone=host-local tls=false auth=true"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> nrf",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:udr"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:nrf"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "db -> mongodb",
+          "description": "subscriber records incl. long-term keys (K, OPc) and SQN",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:udr"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:ext:mongodb"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1#o5g:nf:udr",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:upf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "free5gc",
+      "name": "upf",
+      "version": "4.3.0",
+      "description": "free5GC UPF - User Plane Function (go-upf + gtp5g)",
+      "endpoints": [
+        "udp://127.0.0.8:2152",
+        "udp://127.0.0.8:8805"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": true,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "free5gc/config/upfcfg.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:note",
+          "value": "GTP-U N3 on 127.0.0.8 (forwarder gtp5g)"
+        },
+        {
+          "name": "o5g:endpoint:pfcp",
+          "value": "udp://127.0.0.8:8805 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:endpoint:gtpu",
+          "value": "udp://127.0.0.8:2152 zone=host-local tls=false auth=false"
+        }
+      ],
+      "data": [
+        {
+          "flow": "inbound",
+          "classification": "confidential",
+          "name": "gtpu from Radio Access Network",
+          "description": "subscriber user-plane traffic (GTP-U)",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:ext:ran"
+          ],
+          "destination": [
+            "udp://127.0.0.8:2152"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "confidential",
+          "name": "N6/SGi user traffic",
+          "description": "decapsulated subscriber traffic to/from the data network",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:upf"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:ext:dn"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1#o5g:nf:upf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:webconsole",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "free5gc",
+      "name": "webconsole",
+      "version": "4.3.0",
+      "description": "free5GC WEBCONSOLE - WebConsole (subscriber provisioning)",
+      "endpoints": [
+        "ftp://127.0.0.1:2121",
+        "http://0.0.0.0:5000"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": false,
+      "trustZone": "oam",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "free5gc/config/webuicfg.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "oam"
+        },
+        {
+          "name": "o5g:note",
+          "value": "web console requires an application login (JWT); default credentials must be changed"
+        },
+        {
+          "name": "o5g:endpoint:webui",
+          "value": "http://0.0.0.0:5000 zone=oam tls=false auth=true binds-all-interfaces"
+        },
+        {
+          "name": "o5g:endpoint:ftp",
+          "value": "ftp://127.0.0.1:2121 zone=host-local tls=false auth=false"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> nrf",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:webconsole"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:nrf"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "db -> mongodb",
+          "description": "subscriber records incl. long-term keys (K, OPc) and SQN",
+          "source": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:webconsole"
+          ],
+          "destination": [
+            "urn:cdx:552ab480-f614-5247-93ac-6bd7c3685220/1#svc:ext:mongodb"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:156eadce-332b-5e37-ad9d-30d32acc6b7f/1#o5g:nf:webconsole",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:ext:dn",
+      "name": "Data Network (N6 / SGi)",
+      "description": "Packet data network behind the UPF",
+      "trustZone": "data-network",
+      "x-trust-boundary": true,
+      "endpoints": [],
+      "properties": [
+        {
+          "name": "o5g:external",
+          "value": "true"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "gtpu"
+        }
+      ],
+      "authenticated": false
+    },
+    {
+      "bom-ref": "svc:ext:mongodb",
+      "name": "MongoDB",
+      "description": "Subscriber database (external to Open5GS)",
+      "trustZone": "host-local",
+      "x-trust-boundary": false,
+      "endpoints": [
+        "mongodb://127.0.0.1:27017",
+        "mongodb://localhost:27017"
+      ],
+      "properties": [
+        {
+          "name": "o5g:external",
+          "value": "true"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "db"
+        }
+      ],
+      "authenticated": false
+    },
+    {
+      "bom-ref": "svc:ext:ran",
+      "name": "Radio Access Network (gNB / eNB)",
+      "description": "Base stations; reachable by anyone able to attach a base station or inject SCTP / GTP-U",
+      "trustZone": "ran",
+      "x-trust-boundary": true,
+      "endpoints": [],
+      "properties": [
+        {
+          "name": "o5g:external",
+          "value": "true"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "ngap"
+        }
+      ],
+      "authenticated": false
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "svc:amf",
+      "dependsOn": [
+        "svc:nrf"
+      ]
+    },
+    {
+      "ref": "svc:ausf",
+      "dependsOn": [
+        "svc:nrf"
+      ]
+    },
+    {
+      "ref": "svc:bsf",
+      "dependsOn": [
+        "svc:ext:mongodb",
+        "svc:nrf"
+      ]
+    },
+    {
+      "ref": "svc:chf",
+      "dependsOn": [
+        "svc:ext:mongodb",
+        "svc:nrf",
+        "svc:webconsole"
+      ]
+    },
+    {
+      "ref": "svc:nef",
+      "dependsOn": [
+        "svc:nrf"
+      ]
+    },
+    {
+      "ref": "svc:nrf",
+      "dependsOn": [
+        "svc:ext:mongodb"
+      ]
+    },
+    {
+      "ref": "svc:nssf",
+      "dependsOn": [
+        "svc:nrf"
+      ]
+    },
+    {
+      "ref": "svc:pcf",
+      "dependsOn": [
+        "svc:ext:mongodb",
+        "svc:nrf"
+      ]
+    },
+    {
+      "ref": "svc:smf",
+      "dependsOn": [
+        "svc:nrf",
+        "svc:upf"
+      ]
+    },
+    {
+      "ref": "svc:udm",
+      "dependsOn": [
+        "svc:nrf"
+      ]
+    },
+    {
+      "ref": "svc:udr",
+      "dependsOn": [
+        "svc:ext:mongodb",
+        "svc:nrf"
+      ]
+    },
+    {
+      "ref": "svc:upf",
+      "dependsOn": [
+        "svc:ext:dn"
+      ]
+    },
+    {
+      "ref": "svc:webconsole",
+      "dependsOn": [
+        "svc:ext:mongodb",
+        "svc:nrf"
+      ]
+    },
+    {
+      "ref": "o5g:deployment",
+      "dependsOn": [
+        "svc:amf",
+        "svc:ausf",
+        "svc:bsf",
+        "svc:chf",
+        "svc:nef",
+        "svc:nrf",
+        "svc:nssf",
+        "svc:pcf",
+        "svc:smf",
+        "svc:udm",
+        "svc:udr",
+        "svc:upf",
+        "svc:webconsole"
+      ]
+    }
+  ]
+}
