@@ -1,0 +1,11 @@
+# free5GC deployment / trust policy (see policy.yaml for all keys)
+site: lab-free5gc
+operator: Example Operator
+zones:
+  ran:      [10.10.0.0/16]     # N2 (AMF NGAP) and N3 (UPF GTP-U) towards gNBs
+  core-sbi: [10.20.0.0/24]
+  core-n4:  [10.20.1.0/24]
+  oam:      [10.99.0.0/24]     # web console, metrics
+protected_zones: [host-local]
+untrusted_zones: [ran, user-plane, inter-plmn, data-network, non3gpp-access]
+exclude: [n3iwf, tngf]          # installed but not running in this site

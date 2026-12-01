@@ -1,0 +1,610 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:d8687d68-4604-5e5e-b2c3-93829a162416",
+  "version": 2,
+  "metadata": {
+    "timestamp": "2026-12-01T12:17:50Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "o5gbom",
+          "version": "0.2.0",
+          "description": "Open5GS linked BOM / VEX generator"
+        }
+      ]
+    },
+    "lifecycles": [
+      {
+        "phase": "operations"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "vex:subject",
+      "name": "open5gs",
+      "version": "2.8.0",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2",
+          "comment": "source BOM this VEX applies to"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "o5g:layer",
+        "value": "vex-source"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "bom-ref": "vex:CVE-2025-14954:1",
+      "id": "CVE-2025-14954",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-14954"
+      },
+      "cwes": [
+        617
+      ],
+      "description": "A vulnerability has been found in Open5GS up to 2.7.5. Affected is the function ogs_pfcp_pdr_find_or_add/ogs_pfcp_far_find_or_add/ogs_pfcp_urr_find_or_add/ogs_pfcp_qer_find_or_add in the library lib/pfcp/context.c of the component QER/FAR/URR/PDR. The manipulation leads to reachable assertion. It is possible to initiate the attack remotely.",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "resolved",
+        "detail": "Open5GS 2.8.0 is outside the affected range. Version basis: description text (no NVD CPE data) (vers:generic/<=2.7.5). Scope: sgwc, sgwu, smf, upf; evidence: path lib/pfcp/context.c. Interfaces: pfcp",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:lib:ogspfcp",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:sgwc",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:sgwu",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:smf",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:upf",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2025-15529:2",
+      "id": "CVE-2025-15529",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15529"
+      },
+      "cwes": [
+        404
+      ],
+      "description": "A weakness has been identified in Open5GS up to 2.7.6. Affected by this issue is the function sgwc_s5c_handle_create_session_response of the file src/sgwc/s5c-handler.c. Performing a manipulation results in denial of service. Remote exploitation of the attack is possible.",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "resolved",
+        "detail": "Open5GS 2.8.0 is outside the affected range. Version basis: description text (no NVD CPE data) (vers:generic/<=2.7.6). Scope: sgwc; evidence: path src/sgwc/s5c-handler.c. Interfaces: gtpc",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:sgwc",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2025-8804:3",
+      "id": "CVE-2025-8804",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8804"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        617
+      ],
+      "description": "A vulnerability has been found in Open5GS up to 2.7.5 and classified as problematic. Affected by this vulnerability is the function ngap_build_downlink_nas_transport of the component AMF. The manipulation leads to reachable assertion. The attack can be launched remotely. Upgrading to version 2.7.6 is able to address this issue.",
+      "advisories": [
+        {
+          "url": "https://github.com/open5gs/open5gs/commit/bca0a7b6e01d254f4223b83831162566d4626428"
+        }
+      ],
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "resolved",
+        "detail": "Open5GS 2.8.0 is outside the affected range. Version basis: NVD CPE configuration (vers:generic/<2.7.6). Scope: amf; evidence: function hint -> amf. Interfaces: ngap",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:amf",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2026-4988:4",
+      "id": "CVE-2026-4988",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-4988"
+      },
+      "cwes": [
+        404
+      ],
+      "description": "A vulnerability was determined in Open5GS up to 2.7.6. This issue affects the function smf_gx_cca_cb/smf_gy_cca_cb/smf_s6b of the component CCA Message Handler. The manipulation results in denial of service. The attack may be launched remotely. Attacks of this nature are highly complex.",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "resolved",
+        "detail": "Open5GS 2.8.0 is outside the affected range. Version basis: description text (no NVD CPE data) (vers:generic/<=2.7.6). Scope: smf; evidence: function smf_gx_cca_cb. Interfaces: diameter",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:smf",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-0001:5",
+      "id": "O5GBOM-TEST-0001",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-0001"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        617
+      ],
+      "description": "Synthetic test record: reachable assertion in Open5GS up to 2.8.0 in the function gmm_state_registered of src/amf/gmm-sm.c (NGAP/NAS from the RAN).",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Version basis: NVD CPE configuration (vers:generic/<=2.8.0). Scope: amf; evidence: path src/amf/gmm-sm.c. Interfaces: ngap",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:amf",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-0002:6",
+      "id": "O5GBOM-TEST-0002",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-0002"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 6.5,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        476
+      ],
+      "description": "Synthetic test record: Open5GS through 2.8.0 crashes in lib/sbi/server.c when an HTTP/2 SBI request has a malformed header.",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Version basis: NVD CPE configuration (vers:generic/>=2.7.0|<=2.8.0). Scope: amf, ausf, bsf, eir, mme, nrf, nssf, pcf, scp, sepp, smf, udm, udr; evidence: path lib/sbi/server.c. Interfaces: http, sbi",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:lib:ogssbi",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/>=2.7.0|<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:amf",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/>=2.7.0|<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:ausf",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/>=2.7.0|<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:bsf",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/>=2.7.0|<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:eir",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/>=2.7.0|<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:mme",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/>=2.7.0|<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:nrf",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/>=2.7.0|<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:nssf",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/>=2.7.0|<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:pcf",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/>=2.7.0|<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:scp",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/>=2.7.0|<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:sepp",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/>=2.7.0|<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:smf",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/>=2.7.0|<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:udm",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/>=2.7.0|<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:udr",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/>=2.7.0|<=2.8.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-0003:7",
+      "id": "O5GBOM-TEST-0003",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-0003"
+      },
+      "cwes": [
+        125
+      ],
+      "description": "Synthetic test record: Open5GS before 2.9.0 mishandles a GTPv2-C Create Session Request in src/mme/mme-s11-handler.c.",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "recommendation": "Upgrade Open5GS to 2.9.0 or later.",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Version basis: description text (no NVD CPE data) (vers:generic/<2.9.0). Scope: mme; evidence: path src/mme/mme-s11-handler.c. Interfaces: gtpc",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z",
+        "response": [
+          "update"
+        ]
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:mme",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/<2.9.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-0004:8",
+      "id": "O5GBOM-TEST-0004",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-0004"
+      },
+      "cwes": [
+        617
+      ],
+      "description": "Synthetic test record: Open5GS before 2.9.0 has a reachable assertion in the Gy CCA handler smf_gy_handle_cca of src/smf/gy-handler.c (Diameter).",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "recommendation": "Upgrade Open5GS to 2.9.0 or later.",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Version basis: description text (no NVD CPE data) (vers:generic/<2.9.0). Scope: smf; evidence: path src/smf/gy-handler.c. Interfaces: diameter",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z",
+        "response": [
+          "update"
+        ]
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:smf",
+          "versions": [
+            {
+              "version": "2.8.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/<2.9.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-0103:9",
+      "id": "O5GBOM-TEST-0103",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-0103"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        476
+      ],
+      "description": "Synthetic test record: cJSON 1.7.15 has a NULL dereference in cJSON_SetValuestring.",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "cJSON 1.7.15 (upstream 1.7.15) in vers:generic/1.7.15 for cjson_project:cjson.",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z",
+        "response": [
+          "update"
+        ]
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:vendored:lib/third-party/cjson:cJSON",
+          "versions": [
+            {
+              "version": "1.7.15",
+              "status": "affected"
+            },
+            {
+              "range": "vers:generic/1.7.15",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

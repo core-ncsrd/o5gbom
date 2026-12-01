@@ -1,0 +1,54 @@
+global:
+  max:
+    ue: 1024
+logger:
+  file:
+    path: /var/log/open5gs/smf.log
+smf:
+  default:
+    tls:
+      client:
+        cacert: /etc/open5gs/tls/ca.crt
+        client_cert: /etc/open5gs/tls/smf.crt
+        scheme: https
+      server:
+        cert: /etc/open5gs/tls/smf.crt
+        private_key: /etc/open5gs/tls/smf.key
+        scheme: https
+        verify_client: true
+  dns:
+  - 8.8.8.8
+  - 8.8.4.4
+  - 2001:4860:4860::8888
+  - 2001:4860:4860::8844
+  freeDiameter: /etc/freeDiameter/smf.conf
+  gtpc:
+    server:
+    - address: 127.0.0.4
+  gtpu:
+    server:
+    - address: 127.0.0.4
+  metrics:
+    server:
+    - address: 127.0.0.4
+      port: 9090
+  mtu: 1400
+  pfcp:
+    client:
+      upf:
+      - address: 10.20.1.7
+    server:
+    - address: 127.0.0.4
+  sbi:
+    client:
+      scp:
+      - uri: http://127.0.0.200:7777
+    server:
+    - address: 10.20.0.4
+      port: 7777
+      scheme: https
+  session:
+  - gateway: 10.45.0.1
+    subnet: 10.45.0.0/16
+  - gateway: 2001:db8:cafe::1
+    subnet: 2001:db8:cafe::/48

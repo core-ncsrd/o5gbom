@@ -1,0 +1,34 @@
+# o5gbom deployment / trust policy (all keys optional; unspecified keys keep the defaults)
+site: lab-5gc-athens
+operator: Example Operator
+
+# CIDR -> zone. First match wins. Loopback addresses are always "host-local".
+zones:
+  ran:          [10.10.0.0/16]          # N2 / N3 towards gNBs
+  core-sbi:     [10.20.0.0/24]
+  core-n4:      [10.20.1.0/24]
+  oam:          [10.99.0.0/24]          # metrics
+  core-db:      [10.20.5.0/24]
+
+# Zone used when an address matches no CIDR (hostnames, 0.0.0.0, ...)
+interface_zones:
+  sbi: core-sbi
+  ngap: ran
+  s1ap: ran
+  pfcp: core-n4
+  gtpc: core-gtpc
+  gtpu: user-plane
+  diameter: core-diameter
+  metrics: oam
+  n32: inter-plmn
+  db: core-db
+
+# Zones you attest an attacker cannot reach. VEX uses this to emit
+# not_affected / protected_at_perimeter at the deployment layer, so keep it honest.
+protected_zones: [host-local, oam]
+
+# Zones whose traffic crosses a trust boundary (sets x-trust-boundary on services)
+untrusted_zones: [ran, user-plane, inter-plmn, data-network]
+
+# Instances (config file stem) or NF names that are installed but not running
+exclude: [sepp2]

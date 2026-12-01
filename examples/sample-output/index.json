@@ -1,0 +1,78 @@
+{
+  "generator": "o5gbom 0.2.0",
+  "generated": "2026-12-01T12:17:52Z",
+  "boms": [
+    {
+      "file": "webui.cdx.json",
+      "layer": "webui",
+      "serialNumber": "urn:uuid:78619962-e1a3-5488-914e-18c1209aa998",
+      "version": 2,
+      "bomLink": "urn:cdx:78619962-e1a3-5488-914e-18c1209aa998/2",
+      "subject": "open5gs"
+    },
+    {
+      "file": "source.cdx.json",
+      "layer": "source",
+      "serialNumber": "urn:uuid:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249",
+      "version": 2,
+      "bomLink": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2",
+      "subject": "open5gs"
+    },
+    {
+      "file": "artifact-debs.cdx.json",
+      "layer": "artifact",
+      "serialNumber": "urn:uuid:3bd350bf-3bd3-5bf8-905f-027879164cc2",
+      "version": 2,
+      "bomLink": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2",
+      "subject": "open5gs-debs"
+    },
+    {
+      "file": "artifact-image-registry.example_open5gs-sa_2.8.0.cdx.json",
+      "layer": "artifact",
+      "serialNumber": "urn:uuid:a5f1e61e-5f82-5e0f-8427-6ee8d56abdff",
+      "version": 2,
+      "bomLink": "urn:cdx:a5f1e61e-5f82-5e0f-8427-6ee8d56abdff/2",
+      "subject": "registry.example/open5gs-sa:2.8.0"
+    },
+    {
+      "file": "deployment.cdx.json",
+      "layer": "deployment",
+      "serialNumber": "urn:uuid:d1280a26-9b81-5d9b-ae24-8ae272657760",
+      "version": 2,
+      "bomLink": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2",
+      "subject": "lab-5gc-athens"
+    },
+    {
+      "file": "vex-product.cdx.json",
+      "layer": "vex-source",
+      "serialNumber": "urn:uuid:d8687d68-4604-5e5e-b2c3-93829a162416",
+      "version": 2,
+      "bomLink": "urn:cdx:d8687d68-4604-5e5e-b2c3-93829a162416/2",
+      "subject": "open5gs"
+    },
+    {
+      "file": "vex-artifact-debs.cdx.json",
+      "layer": "vex-artifact",
+      "serialNumber": "urn:uuid:d397d92b-9722-5665-a47f-eeb3588661f5",
+      "version": 2,
+      "bomLink": "urn:cdx:d397d92b-9722-5665-a47f-eeb3588661f5/2",
+      "subject": "open5gs-debs"
+    },
+    {
+      "file": "vex-artifact-image-registry.example_open5gs-sa_2.8.0.cdx.json",
+      "layer": "vex-artifact",
+      "serialNumber": "urn:uuid:f0bdd97a-f0b7-5e88-b0bf-3537bad5a3cd",
+      "version": 2,
+      "bomLink": "urn:cdx:f0bdd97a-f0b7-5e88-b0bf-3537bad5a3cd/2",
+      "subject": "registry.example/open5gs-sa:2.8.0"
+    },
+    {
+      "file": "vex-deployment.cdx.json",
+      "layer": "vex-deployment",
+      "serialNumber": "urn:uuid:e26b26cf-f6d7-512d-b7e5-327ba0ec7d4d",
+      "version": 2,
+      "bomLink": "urn:cdx:e26b26cf-f6d7-512d-b7e5-327ba0ec7d4d/2",
+      "subject": "lab-5gc-athens"
+    }
+  ]
+}

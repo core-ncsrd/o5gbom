@@ -1,0 +1,3057 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:f4cacef0-6a37-53ca-a4e8-ad805eb68076",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-01T12:16:38Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "o5gbom",
+          "version": "0.1.0",
+          "description": "Open5GS linked BOM / VEX generator"
+        }
+      ]
+    },
+    "lifecycles": [
+      {
+        "phase": "operations"
+      }
+    ],
+    "component": {
+      "type": "platform",
+      "bom-ref": "o5g:artifact",
+      "name": "free5gc-host",
+      "version": "4.2.3",
+      "description": "Root filesystem with free5GC installed",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1",
+          "comment": "free5GC source SBOM"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:artifact-kind",
+          "value": "rootfs"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "4.2.3"
+        },
+        {
+          "name": "o5g:free5gc-describe",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:product",
+          "value": "free5gc"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "o5g:layer",
+        "value": "artifact"
+      },
+      {
+        "name": "o5g:artifact-kind",
+        "value": "rootfs"
+      },
+      {
+        "name": "o5g:product",
+        "value": "free5gc"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/free5gc/aper@v1.1.1",
+      "name": "github.com/free5gc/aper",
+      "version": "v1.1.1",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/free5gc/aper@v1.1.1",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/aper"
+        },
+        {
+          "name": "o5g:first-party",
+          "value": "true"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:TzJcvYTNLHVDSsB1QoJ2rOjjKmIlfE7TLpaE1yxunMQ="
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:aper"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "n3iwf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "tngf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:aper:1.1.1:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/aper@v1.1.1",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/free5gc/chf@v1.2.2",
+      "name": "github.com/free5gc/chf",
+      "version": "v1.2.2",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/free5gc/chf@v1.2.2",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/chf"
+        },
+        {
+          "name": "o5g:first-party",
+          "value": "true"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:A94uMrGrpkIRnngkSRAvnCjsYIbMnUuABaxhPDkXs5U="
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:chf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:chf:1.2.2:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/chf@v1.2.2",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/free5gc/go-gtp5gnl@v1.6.2",
+      "name": "github.com/free5gc/go-gtp5gnl",
+      "version": "v1.6.2",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/free5gc/go-gtp5gnl@v1.6.2",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/go-gtp5gnl"
+        },
+        {
+          "name": "o5g:first-party",
+          "value": "true"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:olNPwb4A9+zJq0wwS4wpI4dDkVeT3LyXBnKtmIteEeM="
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:go-gtp5gnl"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:go-gtp5gnl:1.6.2:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/go-gtp5gnl@v1.6.2",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/free5gc/ike@v1.2.1",
+      "name": "github.com/free5gc/ike",
+      "version": "v1.2.1",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/free5gc/ike@v1.2.1",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/ike"
+        },
+        {
+          "name": "o5g:first-party",
+          "value": "true"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:MEGbgcbwjQKp0D9pA/iqOK82M/d25jsAShKADEpASqA="
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:ike"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "n3iwf"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:ike:1.2.1:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/ike@v1.2.1",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/free5gc/nas@v1.2.3",
+      "name": "github.com/free5gc/nas",
+      "version": "v1.2.3",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/free5gc/nas@v1.2.3",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/nas"
+        },
+        {
+          "name": "o5g:first-party",
+          "value": "true"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:U2KSS/c6nVoM+U42d+6aR1jAIiW9S7iIjgqOzMqRu6c="
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:nas"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "n3iwf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "tngf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:nas:1.2.3:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/nas@v1.2.3",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/free5gc/ngap@v1.1.3",
+      "name": "github.com/free5gc/ngap",
+      "version": "v1.1.3",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/free5gc/ngap@v1.1.3",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/ngap"
+        },
+        {
+          "name": "o5g:first-party",
+          "value": "true"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:djMfbYmRp9r4f6jI6WQNuSru9k2yz8KYkxxG7RmEnLQ="
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:ngap"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "n3iwf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "tngf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:ngap:1.1.3:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/ngap@v1.1.3",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/free5gc/openapi@v1.2.4",
+      "name": "github.com/free5gc/openapi",
+      "version": "v1.2.4",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/free5gc/openapi@v1.2.4",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/openapi"
+        },
+        {
+          "name": "o5g:first-party",
+          "value": "true"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:AE1ysI99l+hGPhwPXeV/d3E3wRGofutPSvnYSxWx6sY="
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:openapi"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "n3iwf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "tngf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:openapi:1.2.4:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/openapi@v1.2.4",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/free5gc/openapi@v1.2.5-0.20260527003827-02dc71b4d94f",
+      "name": "github.com/free5gc/openapi",
+      "version": "v1.2.5-0.20260527003827-02dc71b4d94f",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/free5gc/openapi@v1.2.5-0.20260527003827-02dc71b4d94f",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/openapi"
+        },
+        {
+          "name": "o5g:first-party",
+          "value": "true"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:qOo0l7e3QjMYpWS8K+gzTWKsHjo4BdvCAGomTSSro1g="
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:openapi"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:openapi:1.2.5-0.20260527003827-02dc71b4d94f:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/openapi@v1.2.5-0.20260527003827-02dc71b4d94f",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/free5gc/pfcp@v1.1.2",
+      "name": "github.com/free5gc/pfcp",
+      "version": "v1.1.2",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/free5gc/pfcp@v1.1.2",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/pfcp"
+        },
+        {
+          "name": "o5g:first-party",
+          "value": "true"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:vGEzAf7zfBrhIe+oMBOsFyMXSTlmm/LNFejzKDxVS+c="
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:pfcp"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:pfcp:1.1.2:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/pfcp@v1.1.2",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/free5gc/sctp@v1.1.2",
+      "name": "github.com/free5gc/sctp",
+      "version": "v1.1.2",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/free5gc/sctp@v1.1.2",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/sctp"
+        },
+        {
+          "name": "o5g:first-party",
+          "value": "true"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:M7RzmKu8jYFC1vM6SzWqrDH7NlX/geRHo9v6p+RRdW8="
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:sctp"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "n3iwf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "tngf"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:sctp:1.1.2:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/sctp@v1.1.2",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/free5gc/smf@v1.4.3",
+      "name": "github.com/free5gc/smf",
+      "version": "v1.4.3",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/free5gc/smf@v1.4.3",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/smf"
+        },
+        {
+          "name": "o5g:first-party",
+          "value": "true"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:xoD+mV1q0vPsTCUjkIvAoBQr4dtL1nZyXeUVFmaGHdc="
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:smf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:smf:1.4.3:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/smf@v1.4.3",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/free5gc/tlv@v1.1.1",
+      "name": "github.com/free5gc/tlv",
+      "version": "v1.1.1",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/free5gc/tlv@v1.1.1",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/tlv"
+        },
+        {
+          "name": "o5g:first-party",
+          "value": "true"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:VKj/wgioXvAoc8cQElKx8IlWXYbSwjl/ffuIyBjTt9g="
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:tlv"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:tlv:1.1.1:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/tlv@v1.1.1",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/free5gc/util@v1.3.2",
+      "name": "github.com/free5gc/util",
+      "version": "v1.3.2",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/free5gc/util@v1.3.2",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/util"
+        },
+        {
+          "name": "o5g:first-party",
+          "value": "true"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:xhtAjBdCHNPIONkBk7WWnJvXymFspB/3Q8M4rO57ek0="
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:util"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "n3iwf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "tngf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:util:1.3.2:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/util@v1.3.2",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/gin-gonic/gin@v1.10.0",
+      "name": "github.com/gin-gonic/gin",
+      "version": "v1.10.0",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/gin-gonic/gin@v1.10.0",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/gin-gonic/gin"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:l8X51uDzQvMi0nW1vPBIcceuixWl8FxxZkdVKRfSP3g="
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "n3iwf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "tngf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/gin-gonic/gin@v1.10.0",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+      "name": "github.com/golang-jwt/jwt/v5",
+      "version": "v5.2.2",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/golang-jwt/jwt/v5@v5.2.2",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/golang-jwt/jwt/v5"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:BW09KTBi/M4mt4U+MplQD4l1VrbiewXSl3JLvCGF0Dc="
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "n3iwf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "tngf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/golang-jwt/jwt/v5@v5.2.2",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:github.com/sirupsen/logrus@v1.9.3",
+      "name": "github.com/sirupsen/logrus",
+      "version": "v1.9.3",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/sirupsen/logrus@v1.9.3",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/sirupsen/logrus"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:jxDqpXrJcvdJ5XmeyjLkM1rJQlpLXuyvO8ZAmlcOOuk="
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "n3iwf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "tngf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/sirupsen/logrus@v1.9.3",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:go.mongodb.org/mongo-driver@v1.17.1",
+      "name": "go.mongodb.org/mongo-driver",
+      "version": "v1.17.1",
+      "scope": "required",
+      "purl": "pkg:golang/go.mongodb.org/mongo-driver@v1.17.1",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "go.mongodb.org/mongo-driver"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:stoDbgPrCFsk6PaT2OOlE54FAqxPMoQfJEenfbO4TAo="
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:go.mongodb.org/mongo-driver@v1.17.1",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:go.mongodb.org/mongo-driver@v1.17.7",
+      "name": "go.mongodb.org/mongo-driver",
+      "version": "v1.17.7",
+      "scope": "required",
+      "purl": "pkg:golang/go.mongodb.org/mongo-driver@v1.17.7",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "go.mongodb.org/mongo-driver"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:RKzWCkC+TM4ayTb8LPVn7XSIN13oRxYOfIczzEPO3v8="
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:go.mongodb.org/mongo-driver@v1.17.7",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:golang.org/x/crypto@v0.45.0",
+      "name": "golang.org/x/crypto",
+      "version": "v0.45.0",
+      "scope": "required",
+      "purl": "pkg:golang/golang.org/x/crypto@v0.45.0",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "golang.org/x/crypto"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:1N5nb3JKc2WO63Zeef4IBADXrLQDFt04eb/Zh/WcqhQ="
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "n3iwf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "tngf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:golang.org/x/crypto@v0.45.0",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:golang.org/x/crypto@v0.46.0",
+      "name": "golang.org/x/crypto",
+      "version": "v0.46.0",
+      "scope": "required",
+      "purl": "pkg:golang/golang.org/x/crypto@v0.46.0",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "golang.org/x/crypto"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:RhwXoO6WXbdujVxfPCWDlDi1Z2X7Q/bBkaS4O9gieSA="
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:golang.org/x/crypto@v0.46.0",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:golang.org/x/net@v0.47.0",
+      "name": "golang.org/x/net",
+      "version": "v0.47.0",
+      "scope": "required",
+      "purl": "pkg:golang/golang.org/x/net@v0.47.0",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "golang.org/x/net"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:LY8PlVWWAiqM5OIjhMJvSjqYLsnssWnFHFc3Rc30Dmo="
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "n3iwf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "tngf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:golang.org/x/net@v0.47.0",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:golang.org/x/net@v0.48.0",
+      "name": "golang.org/x/net",
+      "version": "v0.48.0",
+      "scope": "required",
+      "purl": "pkg:golang/golang.org/x/net@v0.48.0",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "golang.org/x/net"
+        },
+        {
+          "name": "o5g:go-sum",
+          "value": "h1:UhMewLDdNfujibi4c8yFwxcfULAY9Q1mMzVQviYX/us="
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:golang.org/x/net@v0.48.0",
+          "comment": "declared in source go.mod"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "go:stdlib@1.24.7",
+      "group": "golang",
+      "name": "stdlib",
+      "version": "1.24.7",
+      "purl": "pkg:golang/stdlib@1.24.7",
+      "description": "Go standard library compiled into the binary",
+      "properties": [
+        {
+          "name": "o5g:go-module",
+          "value": "stdlib"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "n3iwf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "tngf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:runtime-closure",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/amf",
+      "name": "amf",
+      "version": "v1.4.5",
+      "purl": "pkg:golang/github.com/free5gc/amf@v1.4.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "60cd9553bae0d63374ffec51b4dfe94ef3c2a9ba48953f9b1eafa080b2287629"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/amf"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/amf"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit 2962b9fd"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "2962b9fd"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:amf"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:amf:1.4.5:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:amf",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/ausf",
+      "name": "ausf",
+      "version": "v1.4.5",
+      "purl": "pkg:golang/github.com/free5gc/ausf@v1.4.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b4daaaa2303eafc224d249af38c01db644f13857e49f1d47d53fd4fa2623d7c5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/ausf"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/ausf"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit b74ee7da"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "b74ee7da"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:ausf"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:ausf:1.4.5:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:ausf",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/bsf",
+      "name": "bsf",
+      "version": "v1.0.3",
+      "purl": "pkg:golang/github.com/free5gc/bsf@v1.0.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ac843bf8d5b951f5b05d65b9b67932208090c2ac1d57963f28af08c32dd514f1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/bsf"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/bsf"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit 1754bde8"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "1754bde8"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:bsf"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:bsf:1.0.3:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:bsf",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/chf",
+      "name": "chf",
+      "version": "v1.2.5",
+      "purl": "pkg:golang/github.com/free5gc/chf@v1.2.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5417349bd3d32dda63f086cf29d73a6071e4401fa8521aed99943dfb5ca25841"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "chf"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/chf"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/chf"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit 3564da89"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "3564da89"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:chf"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:chf:1.2.5:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:chf",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/n3iwf",
+      "name": "n3iwf",
+      "version": "v1.3.5",
+      "purl": "pkg:golang/github.com/free5gc/n3iwf@v1.3.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b5288453411fd522d5016bc075b358a0158c26b349b0e07700e6cf099b80abdd"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "n3iwf"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/n3iwf"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/n3iwf"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit f149cdca"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "f149cdca"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:n3iwf"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:n3iwf:1.3.5:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:n3iwf",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/nef",
+      "name": "nef",
+      "version": "v1.2.5",
+      "purl": "pkg:golang/github.com/free5gc/nef@v1.2.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9dfafb7abeb8929dae0344aac4b55675c7a2603984d8f04c6391ef29a72d9ee2"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "nef"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/nef"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/nef"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit 6e27bc78"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "6e27bc78"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:nef"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:nef:1.2.5:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:nef",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/nrf",
+      "name": "nrf",
+      "version": "v1.4.5",
+      "purl": "pkg:golang/github.com/free5gc/nrf@v1.4.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "eef369c859937e3bfb275fc3b9334f72fd55e4f0604ef65072cbe1a30bdffc6e"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/nrf"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/nrf"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit 8e567d4c"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "8e567d4c"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:nrf"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:nrf:1.4.5:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:nrf",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/nssf",
+      "name": "nssf",
+      "version": "v1.4.4",
+      "purl": "pkg:golang/github.com/free5gc/nssf@v1.4.4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7006ebc2e18eee5208dc649499d7fd1b967b1a5eecdcdf4acaa09746adbf9702"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/nssf"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/nssf"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit cb7305b0"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "cb7305b0"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:nssf"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:nssf:1.4.4:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:nssf",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/pcf",
+      "name": "pcf",
+      "version": "v1.4.5",
+      "purl": "pkg:golang/github.com/free5gc/pcf@v1.4.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d31fe31e62d7febfd8468a8af17c46a1534141fa9ce34356f687c59ab4d22423"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/pcf"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/pcf"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit 90d88f15"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "90d88f15"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:pcf"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:pcf:1.4.5:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:pcf",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/smf",
+      "name": "smf",
+      "version": "v1.4.5",
+      "purl": "pkg:golang/github.com/free5gc/smf@v1.4.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2e14d71ad69c543000c67760267b6635135ea3cb789fee2a6d83b89aa2519d7c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/smf"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/smf"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit 796a2de8"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "796a2de8"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:smf"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:smf:1.4.5:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:smf",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/tngf",
+      "name": "tngf",
+      "version": "v1.1.4",
+      "purl": "pkg:golang/github.com/free5gc/tngf@v1.1.4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "df0ae84643a9a8e0d6f26edfc0b31ab53d99fc09f906a41687bb38a617bfb3b4"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "tngf"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/tngf"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/tngf"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit b267d8c3"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "b267d8c3"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:tngf"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:tngf:1.1.4:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:tngf",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/udm",
+      "name": "udm",
+      "version": "v1.4.5",
+      "purl": "pkg:golang/github.com/free5gc/udm@v1.4.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7714950f3d773064635176eded317b19c8b0e72ca52ffbae9baea4f1f3cabbc2"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/udm"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/udm"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit bdcc8bc3"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "bdcc8bc3"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:udm"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:udm:1.4.5:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:udm",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/udr",
+      "name": "udr",
+      "version": "v1.4.4",
+      "purl": "pkg:golang/github.com/free5gc/udr@v1.4.4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7280dae7300eb8c3d0ae5a5d876f323ae0dd089c72ef5310cebf2906f4a73503"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/udr"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/udr"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit b649f90d"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "b649f90d"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:udr"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:udr:1.4.4:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:udr",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/upf",
+      "name": "upf",
+      "version": "v1.2.12",
+      "purl": "pkg:golang/github.com/free5gc/go-upf@v1.2.12",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9f93462e735cf7909841193b11eb75b9d8881fb55505a2c1e87b3892386feadd"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/upf"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/go-upf"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit 0012cebc"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "0012cebc"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:go-upf"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:upf"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:upf:1.2.12:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:upf",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:bin:/free5gc/bin/webconsole",
+      "name": "webconsole",
+      "version": "v1.4.5",
+      "purl": "pkg:golang/github.com/free5gc/webconsole@v1.4.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "18e3d419ee997409d94d372283813263cacff585fcef106f2f4fdf03e0c30ca6"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "webconsole"
+        },
+        {
+          "name": "o5g:path",
+          "value": "/free5gc/bin/webconsole"
+        },
+        {
+          "name": "o5g:go-module",
+          "value": "github.com/free5gc/webconsole"
+        },
+        {
+          "name": "o5g:go-version",
+          "value": "go1.24.7"
+        },
+        {
+          "name": "o5g:version-basis",
+          "value": "matched source commit ea04cadd"
+        },
+        {
+          "name": "o5g:free5gc-version",
+          "value": "v4.2.3"
+        },
+        {
+          "name": "o5g:commit-hash",
+          "value": "ea04cadd"
+        },
+        {
+          "name": "o5g:build-time",
+          "value": "2026-11-30T10:00:00Z"
+        },
+        {
+          "name": "o5g:cgo-enabled",
+          "value": "0"
+        },
+        {
+          "name": "o5g:goarch",
+          "value": "amd64"
+        },
+        {
+          "name": "o5g:nx",
+          "value": "true"
+        },
+        {
+          "name": "o5g:pie",
+          "value": "false"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:webconsole"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:webconsole:1.4.5:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:webconsole",
+          "comment": "source-SBOM counterpart"
+        }
+      ]
+    },
+    {
+      "type": "device-driver",
+      "bom-ref": "o5g:kmod:/lib/modules/6.8.0-45-generic/updates/gtp5g.ko",
+      "name": "gtp5g",
+      "version": "0.9.14",
+      "purl": "pkg:github/free5gc/gtp5g@v0.9.14",
+      "properties": [
+        {
+          "name": "o5g:path",
+          "value": "/lib/modules/6.8.0-45-generic/updates/gtp5g.ko"
+        },
+        {
+          "name": "o5g:vermagic",
+          "value": "6.8.0-45-generic SMP preempt mod_unload modversions "
+        },
+        {
+          "name": "o5g:srcversion",
+          "value": "ABCDEF0123456789"
+        },
+        {
+          "name": "o5g:license",
+          "value": "GPL"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "free5gc:gtp5g"
+        },
+        {
+          "name": "o5g:used-by-nf",
+          "value": "upf"
+        }
+      ],
+      "cpe": "cpe:2.3:a:free5gc:gtp5g:0.9.14:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:ext:gtp5g",
+          "comment": "source-SBOM requirement"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "pkg:apk/alpine/ca-certificates-bundle@20241121-r1?arch=x86_64&distro=alpine-3.21.3",
+      "name": "ca-certificates-bundle",
+      "version": "20241121-r1",
+      "purl": "pkg:apk/alpine/ca-certificates-bundle@20241121-r1?arch=x86_64&distro=alpine-3.21.3",
+      "properties": [
+        {
+          "name": "o5g:package-manager",
+          "value": "apk"
+        },
+        {
+          "name": "o5g:source-package",
+          "value": "ca-certificates"
+        },
+        {
+          "name": "o5g:upstream-version",
+          "value": "20241121"
+        },
+        {
+          "name": "o5g:distro-revision",
+          "value": "true"
+        },
+        {
+          "name": "o5g:origin",
+          "value": "artifact"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MPL-2.0 AND MIT"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "pkg:apk/alpine/musl@1.2.5-r9?arch=x86_64&distro=alpine-3.21.3",
+      "name": "musl",
+      "version": "1.2.5-r9",
+      "purl": "pkg:apk/alpine/musl@1.2.5-r9?arch=x86_64&distro=alpine-3.21.3",
+      "properties": [
+        {
+          "name": "o5g:package-manager",
+          "value": "apk"
+        },
+        {
+          "name": "o5g:source-package",
+          "value": "musl"
+        },
+        {
+          "name": "o5g:upstream-version",
+          "value": "1.2.5"
+        },
+        {
+          "name": "o5g:distro-revision",
+          "value": "true"
+        },
+        {
+          "name": "o5g:origin",
+          "value": "artifact"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "operating-system",
+      "bom-ref": "os:alpine:3.21.3",
+      "name": "alpine",
+      "version": "3.21.3"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "o5g:bin:/free5gc/bin/amf",
+      "dependsOn": [
+        "go:github.com/free5gc/aper@v1.1.1",
+        "go:github.com/free5gc/nas@v1.2.3",
+        "go:github.com/free5gc/ngap@v1.1.3",
+        "go:github.com/free5gc/openapi@v1.2.5-0.20260527003827-02dc71b4d94f",
+        "go:github.com/free5gc/sctp@v1.1.2",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:golang.org/x/crypto@v0.45.0",
+        "go:golang.org/x/net@v0.47.0",
+        "go:stdlib@1.24.7"
+      ]
+    },
+    {
+      "ref": "o5g:bin:/free5gc/bin/ausf",
+      "dependsOn": [
+        "go:github.com/free5gc/aper@v1.1.1",
+        "go:github.com/free5gc/nas@v1.2.3",
+        "go:github.com/free5gc/ngap@v1.1.3",
+        "go:github.com/free5gc/openapi@v1.2.4",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:golang.org/x/crypto@v0.45.0",
+        "go:golang.org/x/net@v0.47.0",
+        "go:stdlib@1.24.7"
+      ]
+    },
+    {
+      "ref": "o5g:bin:/free5gc/bin/bsf",
+      "dependsOn": [
+        "go:github.com/free5gc/aper@v1.1.1",
+        "go:github.com/free5gc/nas@v1.2.3",
+        "go:github.com/free5gc/ngap@v1.1.3",
+        "go:github.com/free5gc/openapi@v1.2.4",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:go.mongodb.org/mongo-driver@v1.17.1",
+        "go:golang.org/x/crypto@v0.45.0",
+        "go:golang.org/x/net@v0.47.0",
+        "go:stdlib@1.24.7"
+      ]
+    },
+    {
+      "ref": "o5g:bin:/free5gc/bin/chf",
+      "dependsOn": [
+        "go:github.com/free5gc/aper@v1.1.1",
+        "go:github.com/free5gc/nas@v1.2.3",
+        "go:github.com/free5gc/ngap@v1.1.3",
+        "go:github.com/free5gc/openapi@v1.2.4",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:go.mongodb.org/mongo-driver@v1.17.1",
+        "go:golang.org/x/crypto@v0.45.0",
+        "go:golang.org/x/net@v0.47.0",
+        "go:stdlib@1.24.7"
+      ]
+    },
+    {
+      "ref": "o5g:bin:/free5gc/bin/n3iwf",
+      "dependsOn": [
+        "go:github.com/free5gc/aper@v1.1.1",
+        "go:github.com/free5gc/ike@v1.2.1",
+        "go:github.com/free5gc/nas@v1.2.3",
+        "go:github.com/free5gc/ngap@v1.1.3",
+        "go:github.com/free5gc/openapi@v1.2.4",
+        "go:github.com/free5gc/sctp@v1.1.2",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:golang.org/x/crypto@v0.45.0",
+        "go:golang.org/x/net@v0.47.0",
+        "go:stdlib@1.24.7"
+      ]
+    },
+    {
+      "ref": "o5g:bin:/free5gc/bin/nef",
+      "dependsOn": [
+        "go:github.com/free5gc/aper@v1.1.1",
+        "go:github.com/free5gc/nas@v1.2.3",
+        "go:github.com/free5gc/ngap@v1.1.3",
+        "go:github.com/free5gc/openapi@v1.2.4",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:golang.org/x/crypto@v0.45.0",
+        "go:golang.org/x/net@v0.47.0",
+        "go:stdlib@1.24.7"
+      ]
+    },
+    {
+      "ref": "o5g:bin:/free5gc/bin/nrf",
+      "dependsOn": [
+        "go:github.com/free5gc/aper@v1.1.1",
+        "go:github.com/free5gc/nas@v1.2.3",
+        "go:github.com/free5gc/ngap@v1.1.3",
+        "go:github.com/free5gc/openapi@v1.2.4",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:go.mongodb.org/mongo-driver@v1.17.1",
+        "go:golang.org/x/crypto@v0.45.0",
+        "go:golang.org/x/net@v0.47.0",
+        "go:stdlib@1.24.7"
+      ]
+    },
+    {
+      "ref": "o5g:bin:/free5gc/bin/nssf",
+      "dependsOn": [
+        "go:github.com/free5gc/aper@v1.1.1",
+        "go:github.com/free5gc/nas@v1.2.3",
+        "go:github.com/free5gc/ngap@v1.1.3",
+        "go:github.com/free5gc/openapi@v1.2.4",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:golang.org/x/crypto@v0.45.0",
+        "go:golang.org/x/net@v0.47.0",
+        "go:stdlib@1.24.7"
+      ]
+    },
+    {
+      "ref": "o5g:bin:/free5gc/bin/pcf",
+      "dependsOn": [
+        "go:github.com/free5gc/aper@v1.1.1",
+        "go:github.com/free5gc/nas@v1.2.3",
+        "go:github.com/free5gc/ngap@v1.1.3",
+        "go:github.com/free5gc/openapi@v1.2.4",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:go.mongodb.org/mongo-driver@v1.17.1",
+        "go:golang.org/x/crypto@v0.45.0",
+        "go:golang.org/x/net@v0.47.0",
+        "go:stdlib@1.24.7"
+      ]
+    },
+    {
+      "ref": "o5g:bin:/free5gc/bin/smf",
+      "dependsOn": [
+        "go:github.com/free5gc/aper@v1.1.1",
+        "go:github.com/free5gc/nas@v1.2.3",
+        "go:github.com/free5gc/ngap@v1.1.3",
+        "go:github.com/free5gc/openapi@v1.2.4",
+        "go:github.com/free5gc/pfcp@v1.1.2",
+        "go:github.com/free5gc/tlv@v1.1.1",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:golang.org/x/crypto@v0.45.0",
+        "go:golang.org/x/net@v0.47.0",
+        "go:stdlib@1.24.7"
+      ]
+    },
+    {
+      "ref": "o5g:bin:/free5gc/bin/tngf",
+      "dependsOn": [
+        "go:github.com/free5gc/aper@v1.1.1",
+        "go:github.com/free5gc/nas@v1.2.3",
+        "go:github.com/free5gc/ngap@v1.1.3",
+        "go:github.com/free5gc/openapi@v1.2.4",
+        "go:github.com/free5gc/sctp@v1.1.2",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:golang.org/x/crypto@v0.45.0",
+        "go:golang.org/x/net@v0.47.0",
+        "go:stdlib@1.24.7"
+      ]
+    },
+    {
+      "ref": "o5g:bin:/free5gc/bin/udm",
+      "dependsOn": [
+        "go:github.com/free5gc/aper@v1.1.1",
+        "go:github.com/free5gc/nas@v1.2.3",
+        "go:github.com/free5gc/ngap@v1.1.3",
+        "go:github.com/free5gc/openapi@v1.2.4",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:golang.org/x/crypto@v0.45.0",
+        "go:golang.org/x/net@v0.47.0",
+        "go:stdlib@1.24.7"
+      ]
+    },
+    {
+      "ref": "o5g:bin:/free5gc/bin/udr",
+      "dependsOn": [
+        "go:github.com/free5gc/aper@v1.1.1",
+        "go:github.com/free5gc/nas@v1.2.3",
+        "go:github.com/free5gc/ngap@v1.1.3",
+        "go:github.com/free5gc/openapi@v1.2.4",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:go.mongodb.org/mongo-driver@v1.17.1",
+        "go:golang.org/x/crypto@v0.45.0",
+        "go:golang.org/x/net@v0.47.0",
+        "go:stdlib@1.24.7"
+      ]
+    },
+    {
+      "ref": "o5g:bin:/free5gc/bin/upf",
+      "dependsOn": [
+        "go:github.com/free5gc/go-gtp5gnl@v1.6.2",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:golang.org/x/crypto@v0.45.0",
+        "go:golang.org/x/net@v0.47.0",
+        "go:stdlib@1.24.7",
+        "o5g:kmod:/lib/modules/6.8.0-45-generic/updates/gtp5g.ko"
+      ]
+    },
+    {
+      "ref": "o5g:bin:/free5gc/bin/webconsole",
+      "dependsOn": [
+        "go:github.com/free5gc/chf@v1.2.2",
+        "go:github.com/free5gc/openapi@v1.2.4",
+        "go:github.com/free5gc/smf@v1.4.3",
+        "go:github.com/free5gc/util@v1.3.2",
+        "go:github.com/gin-gonic/gin@v1.10.0",
+        "go:github.com/golang-jwt/jwt/v5@v5.2.2",
+        "go:github.com/sirupsen/logrus@v1.9.3",
+        "go:go.mongodb.org/mongo-driver@v1.17.7",
+        "go:golang.org/x/crypto@v0.46.0",
+        "go:golang.org/x/net@v0.48.0",
+        "go:stdlib@1.24.7"
+      ]
+    },
+    {
+      "ref": "o5g:artifact",
+      "dependsOn": [
+        "o5g:bin:/free5gc/bin/amf",
+        "o5g:bin:/free5gc/bin/ausf",
+        "o5g:bin:/free5gc/bin/bsf",
+        "o5g:bin:/free5gc/bin/chf",
+        "o5g:bin:/free5gc/bin/n3iwf",
+        "o5g:bin:/free5gc/bin/nef",
+        "o5g:bin:/free5gc/bin/nrf",
+        "o5g:bin:/free5gc/bin/nssf",
+        "o5g:bin:/free5gc/bin/pcf",
+        "o5g:bin:/free5gc/bin/smf",
+        "o5g:bin:/free5gc/bin/tngf",
+        "o5g:bin:/free5gc/bin/udm",
+        "o5g:bin:/free5gc/bin/udr",
+        "o5g:bin:/free5gc/bin/upf",
+        "o5g:bin:/free5gc/bin/webconsole",
+        "os:alpine:3.21.3"
+      ]
+    }
+  ]
+}

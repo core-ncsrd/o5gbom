@@ -1,0 +1,627 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:5c39fa45-7a7b-57d0-bc0a-e4aba1db637e",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-01T12:16:38Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "o5gbom",
+          "version": "0.1.0",
+          "description": "Open5GS linked BOM / VEX generator"
+        }
+      ]
+    },
+    "lifecycles": [
+      {
+        "phase": "operations"
+      }
+    ],
+    "component": {
+      "type": "platform",
+      "bom-ref": "vex:subject",
+      "name": "lab-free5gc",
+      "version": "4.2.3",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1",
+          "comment": "deployment BOM this VEX applies to"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "o5g:layer",
+        "value": "vex-deployment"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "bom-ref": "vex:GO-TEST-F001:1",
+      "id": "GO-TEST-F001",
+      "source": {
+        "name": "OSV",
+        "url": "https://pkg.go.dev/vuln/GO-TEST-F001"
+      },
+      "references": [
+        {
+          "id": "O5GBOM-TEST-F001",
+          "source": {
+            "name": "NVD",
+            "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F001"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "GHSA"
+          },
+          "method": "other",
+          "severity": "high"
+        }
+      ],
+      "description": "Synthetic: SMF PFCP session handler panics on a malformed Session Report Request in github.com/free5gc/smf",
+      "published": "2025-12-02T19:46:53Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "github.com/free5gc/smf@v1.4.3 affected (OSV github.com/free5gc/smf vers:golang/<1.4.4) -> NF(s): webconsole. Not affected: github.com/free5gc/smf@v1.4.5. webconsole: vulnerable interface(s) pfcp not configured.",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "justification": "requires_configuration"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:webconsole"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:GO-TEST-F002:2",
+      "id": "GO-TEST-F002",
+      "source": {
+        "name": "OSV",
+        "url": "https://pkg.go.dev/vuln/GO-TEST-F002"
+      },
+      "references": [
+        {
+          "id": "O5GBOM-TEST-F002",
+          "source": {
+            "name": "NVD",
+            "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F002"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "GHSA"
+          },
+          "method": "other",
+          "severity": "medium"
+        }
+      ],
+      "description": "Synthetic: SBI JSON decoding of a crafted ProblemDetails body panics in github.com/free5gc/openapi",
+      "published": "2025-12-02T19:46:53Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "recommendation": "Upgrade the affected module(s) to a fixed version (fixed in: 1.2.5-0.20260527003827-02dc71b4d94f).",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "github.com/free5gc/openapi@v1.2.4 affected (OSV github.com/free5gc/openapi vers:golang/>=1.0.0|<1.2.5-0.20260527003827-02dc71b4d94f) -> NF(s): ausf, bsf, chf, n3iwf, nef, nrf, nssf, pcf, smf, tngf, udm, udr, webconsole. Not affected: github.com/free5gc/openapi@v1.2.5-0.20260527003827-02dc71b4d94f. nrf exposes sbi https://10.20.0.10:8000 [core-sbi, authenticated]. webconsole exposes webui http://10.99.0.5:5000 [oam, authenticated].",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "response": [
+          "update"
+        ]
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:nrf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:webconsole"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:GO-TEST-F002:3",
+      "id": "GO-TEST-F002",
+      "source": {
+        "name": "OSV",
+        "url": "https://pkg.go.dev/vuln/GO-TEST-F002"
+      },
+      "references": [
+        {
+          "id": "O5GBOM-TEST-F002",
+          "source": {
+            "name": "NVD",
+            "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F002"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "GHSA"
+          },
+          "method": "other",
+          "severity": "medium"
+        }
+      ],
+      "description": "Synthetic: SBI JSON decoding of a crafted ProblemDetails body panics in github.com/free5gc/openapi",
+      "published": "2025-12-02T19:46:53Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "github.com/free5gc/openapi@v1.2.4 affected (OSV github.com/free5gc/openapi vers:golang/>=1.0.0|<1.2.5-0.20260527003827-02dc71b4d94f) -> NF(s): ausf, bsf, chf, n3iwf, nef, nrf, nssf, pcf, smf, tngf, udm, udr, webconsole. Not affected: github.com/free5gc/openapi@v1.2.5-0.20260527003827-02dc71b4d94f. ausf: reachable only from protected zone(s) host-local (sbi http://127.0.0.9:8000 [host-local, authenticated]). bsf: reachable only from protected zone(s) host-local (sbi http://127.0.0.15:8000 [host-local, authenticated]). chf: reachable only from protected zone(s) host-local (sbi http://127.0.0.113:8000 [host-local, authenticated]). nef: reachable only from protected zone(s) host-local (sbi http://127.0.0.5:8000 [host-local, authenticated]). nssf: reachable only from protected zone(s) host-local (sbi http://127.0.0.31:8000 [host-local, authenticated]). pcf: reachable only from protected zone(s) host-local (sbi http://127.0.0.7:8000 [host-local, authenticated]). smf: reachable only from protected zone(s) host-local (sbi http://127.0.0.2:8000 [host-local, authenticated]). udm: reachable only from protected zone(s) host-local (sbi http://127.0.0.3:8000 [host-local, authenticated]). udr: reachable only from protected zone(s) host-local (sbi http://127.0.0.4:8000 [host-local, authenticated]).",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "justification": "protected_at_perimeter"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:ausf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:bsf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:chf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:nef"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:nssf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:pcf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:smf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:udm"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:udr"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:GO-TEST-F004:4",
+      "id": "GO-TEST-F004",
+      "source": {
+        "name": "OSV",
+        "url": "https://pkg.go.dev/vuln/GO-TEST-F004"
+      },
+      "references": [
+        {
+          "id": "O5GBOM-TEST-F004",
+          "source": {
+            "name": "NVD",
+            "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F004"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "GHSA"
+          },
+          "method": "other",
+          "severity": "medium"
+        }
+      ],
+      "description": "Synthetic: net/http server excessive memory use with crafted HTTP/2 headers (Go standard library)",
+      "published": "2025-12-02T19:46:53Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "recommendation": "Upgrade the affected module(s) to a fixed version (fixed in: 1.24.9).",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "stdlib@1.24.7 affected (OSV stdlib vers:golang/>=1.24.0|<1.24.9) -> NF(s): amf, ausf, bsf, chf, n3iwf, nef, nrf, nssf, pcf, smf, tngf, udm, udr, upf, webconsole. amf exposes sbi http://10.20.0.18:8000 [core-sbi, authenticated]. nrf exposes sbi https://10.20.0.10:8000 [core-sbi, authenticated]. webconsole exposes webui http://10.99.0.5:5000 [oam, authenticated].",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "response": [
+          "update"
+        ]
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:amf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:nrf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:webconsole"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:GO-TEST-F004:5",
+      "id": "GO-TEST-F004",
+      "source": {
+        "name": "OSV",
+        "url": "https://pkg.go.dev/vuln/GO-TEST-F004"
+      },
+      "references": [
+        {
+          "id": "O5GBOM-TEST-F004",
+          "source": {
+            "name": "NVD",
+            "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F004"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "GHSA"
+          },
+          "method": "other",
+          "severity": "medium"
+        }
+      ],
+      "description": "Synthetic: net/http server excessive memory use with crafted HTTP/2 headers (Go standard library)",
+      "published": "2025-12-02T19:46:53Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "stdlib@1.24.7 affected (OSV stdlib vers:golang/>=1.24.0|<1.24.9) -> NF(s): amf, ausf, bsf, chf, n3iwf, nef, nrf, nssf, pcf, smf, tngf, udm, udr, upf, webconsole. ausf: reachable only from protected zone(s) host-local (sbi http://127.0.0.9:8000 [host-local, authenticated]). bsf: reachable only from protected zone(s) host-local (sbi http://127.0.0.15:8000 [host-local, authenticated]). chf: reachable only from protected zone(s) host-local (sbi http://127.0.0.113:8000 [host-local, authenticated]). nef: reachable only from protected zone(s) host-local (sbi http://127.0.0.5:8000 [host-local, authenticated]). nssf: reachable only from protected zone(s) host-local (sbi http://127.0.0.31:8000 [host-local, authenticated]). pcf: reachable only from protected zone(s) host-local (sbi http://127.0.0.7:8000 [host-local, authenticated]). smf: reachable only from protected zone(s) host-local (sbi http://127.0.0.2:8000 [host-local, authenticated]). udm: reachable only from protected zone(s) host-local (sbi http://127.0.0.3:8000 [host-local, authenticated]). udr: reachable only from protected zone(s) host-local (sbi http://127.0.0.4:8000 [host-local, authenticated]).",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "justification": "protected_at_perimeter"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:ausf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:bsf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:chf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:nef"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:nssf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:pcf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:smf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:udm"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:udr"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:GO-TEST-F004:6",
+      "id": "GO-TEST-F004",
+      "source": {
+        "name": "OSV",
+        "url": "https://pkg.go.dev/vuln/GO-TEST-F004"
+      },
+      "references": [
+        {
+          "id": "O5GBOM-TEST-F004",
+          "source": {
+            "name": "NVD",
+            "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F004"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "GHSA"
+          },
+          "method": "other",
+          "severity": "medium"
+        }
+      ],
+      "description": "Synthetic: net/http server excessive memory use with crafted HTTP/2 headers (Go standard library)",
+      "published": "2025-12-02T19:46:53Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "stdlib@1.24.7 affected (OSV stdlib vers:golang/>=1.24.0|<1.24.9) -> NF(s): amf, ausf, bsf, chf, n3iwf, nef, nrf, nssf, pcf, smf, tngf, udm, udr, upf, webconsole. upf: vulnerable interface(s) http, sbi not configured.",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "justification": "requires_configuration"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:upf"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:GO-TEST-F005:7",
+      "id": "GO-TEST-F005",
+      "source": {
+        "name": "OSV",
+        "url": "https://pkg.go.dev/vuln/GO-TEST-F005"
+      },
+      "references": [
+        {
+          "id": "O5GBOM-TEST-F005",
+          "source": {
+            "name": "NVD",
+            "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F005"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "GHSA"
+          },
+          "method": "other",
+          "severity": "low"
+        }
+      ],
+      "description": "Synthetic: gin context mishandles a crafted multipart form in github.com/gin-gonic/gin",
+      "published": "2025-12-02T19:46:53Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "recommendation": "Upgrade the affected module(s) to a fixed version (fixed in: 1.10.1).",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "github.com/gin-gonic/gin@v1.10.0 affected (OSV github.com/gin-gonic/gin vers:golang/<1.10.1) -> NF(s): amf, ausf, bsf, chf, n3iwf, nef, nrf, nssf, pcf, smf, tngf, udm, udr, upf, webconsole. amf exposes sbi http://10.20.0.18:8000 [core-sbi, authenticated]. nrf exposes sbi https://10.20.0.10:8000 [core-sbi, authenticated]. webconsole exposes webui http://10.99.0.5:5000 [oam, authenticated].",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "response": [
+          "update"
+        ]
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:amf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:nrf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:webconsole"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:GO-TEST-F005:8",
+      "id": "GO-TEST-F005",
+      "source": {
+        "name": "OSV",
+        "url": "https://pkg.go.dev/vuln/GO-TEST-F005"
+      },
+      "references": [
+        {
+          "id": "O5GBOM-TEST-F005",
+          "source": {
+            "name": "NVD",
+            "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F005"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "GHSA"
+          },
+          "method": "other",
+          "severity": "low"
+        }
+      ],
+      "description": "Synthetic: gin context mishandles a crafted multipart form in github.com/gin-gonic/gin",
+      "published": "2025-12-02T19:46:53Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "github.com/gin-gonic/gin@v1.10.0 affected (OSV github.com/gin-gonic/gin vers:golang/<1.10.1) -> NF(s): amf, ausf, bsf, chf, n3iwf, nef, nrf, nssf, pcf, smf, tngf, udm, udr, upf, webconsole. ausf: reachable only from protected zone(s) host-local (sbi http://127.0.0.9:8000 [host-local, authenticated]). bsf: reachable only from protected zone(s) host-local (sbi http://127.0.0.15:8000 [host-local, authenticated]). chf: reachable only from protected zone(s) host-local (sbi http://127.0.0.113:8000 [host-local, authenticated]). nef: reachable only from protected zone(s) host-local (sbi http://127.0.0.5:8000 [host-local, authenticated]). nssf: reachable only from protected zone(s) host-local (sbi http://127.0.0.31:8000 [host-local, authenticated]). pcf: reachable only from protected zone(s) host-local (sbi http://127.0.0.7:8000 [host-local, authenticated]). smf: reachable only from protected zone(s) host-local (sbi http://127.0.0.2:8000 [host-local, authenticated]). udm: reachable only from protected zone(s) host-local (sbi http://127.0.0.3:8000 [host-local, authenticated]). udr: reachable only from protected zone(s) host-local (sbi http://127.0.0.4:8000 [host-local, authenticated]).",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "justification": "protected_at_perimeter"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:ausf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:bsf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:chf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:nef"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:nssf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:pcf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:smf"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:udm"
+        },
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:udr"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:GO-TEST-F005:9",
+      "id": "GO-TEST-F005",
+      "source": {
+        "name": "OSV",
+        "url": "https://pkg.go.dev/vuln/GO-TEST-F005"
+      },
+      "references": [
+        {
+          "id": "O5GBOM-TEST-F005",
+          "source": {
+            "name": "NVD",
+            "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F005"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "GHSA"
+          },
+          "method": "other",
+          "severity": "low"
+        }
+      ],
+      "description": "Synthetic: gin context mishandles a crafted multipart form in github.com/gin-gonic/gin",
+      "published": "2025-12-02T19:46:53Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "github.com/gin-gonic/gin@v1.10.0 affected (OSV github.com/gin-gonic/gin vers:golang/<1.10.1) -> NF(s): amf, ausf, bsf, chf, n3iwf, nef, nrf, nssf, pcf, smf, tngf, udm, udr, upf, webconsole. upf: vulnerable interface(s) http not configured.",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "justification": "requires_configuration"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:upf"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-F003:10",
+      "id": "O5GBOM-TEST-F003",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F003"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        617
+      ],
+      "description": "Synthetic: N3IWF crashes on a malformed IKE_AUTH request (IKEv2) in free5GC n3iwf.",
+      "published": "2025-11-24T16:15:00Z",
+      "updated": "2026-02-25T16:35:57Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "github.com/free5gc/n3iwf@v1.3.5 affected (NVD cpe free5gc:n3iwf) -> NF(s): n3iwf. Affected NF(s) n3iwf not deployed.",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "justification": "requires_configuration"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#o5g:deployment"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-F006:11",
+      "id": "O5GBOM-TEST-F006",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F006"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 8.1,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        20
+      ],
+      "description": "Synthetic: free5GC up to 4.2.3: the NRF nnrf-nfm service accepts NF profiles with arbitrary service endpoints (NF registration poisoning).",
+      "published": "2025-11-24T16:15:00Z",
+      "updated": "2026-02-25T16:35:57Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "github.com/free5gc/free5gc@4.2.3 affected (description text (<=4.2.3)) -> NF(s): nrf. nrf exposes sbi https://10.20.0.10:8000 [core-sbi, authenticated].",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "response": [
+          "update"
+        ]
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:nrf"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-F007:12",
+      "id": "O5GBOM-TEST-F007",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F007"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        125
+      ],
+      "description": "Synthetic: gtp5g kernel module before 0.9.15 mishandles a GTP-U extension header.",
+      "published": "2025-11-24T16:15:00Z",
+      "updated": "2026-02-25T16:35:57Z",
+      "recommendation": "Upgrade the affected module(s) to a fixed version (fixed in: 0.9.15).",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "free5gc:gtp5g@0.9.14 affected (NVD cpe free5gc:gtp5g) -> NF(s): upf. upf exposes gtpu udp://10.10.0.8:2152 [ran].",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "response": [
+          "update"
+        ]
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:b4e1bcb1-9db8-5a0e-aa7d-3c920bd064c8/1#svc:upf"
+        }
+      ]
+    }
+  ]
+}

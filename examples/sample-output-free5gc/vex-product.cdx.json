@@ -1,0 +1,531 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:c108d157-28ff-584f-b232-5e5dbb889d36",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-01T12:16:38Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "o5gbom",
+          "version": "0.1.0",
+          "description": "Open5GS linked BOM / VEX generator"
+        }
+      ]
+    },
+    "lifecycles": [
+      {
+        "phase": "operations"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "vex:subject",
+      "name": "free5gc",
+      "version": "4.2.3",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1",
+          "comment": "source BOM this VEX applies to"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "o5g:layer",
+        "value": "vex-source"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "bom-ref": "vex:CVE-2023-47346:1",
+      "id": "CVE-2023-47346",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-47346"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        120
+      ],
+      "description": "Buffer Overflow vulnerability in free5gc 3.3.0, UPF 1.2.0, and SMF 1.2.0 allows attackers to cause a denial of service via crafted PFCP messages.",
+      "published": "2025-11-24T16:15:00Z",
+      "updated": "2026-02-25T16:35:57Z",
+      "analysis": {
+        "state": "resolved",
+        "detail": "Outside the affected range: github.com/free5gc/free5gc@4.2.3 (NVD cpe free5gc:free5gc), github.com/free5gc/go-upf@v1.2.12 (NVD cpe free5gc:upf), github.com/free5gc/smf@v1.4.3 (NVD cpe free5gc:smf), github.com/free5gc/smf@v1.4.5 (NVD cpe free5gc:smf).",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:product",
+          "versions": [
+            {
+              "version": "4.2.3",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:upf",
+          "versions": [
+            {
+              "version": "v1.2.12",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:smf",
+          "versions": [
+            {
+              "version": "v1.4.5",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/smf@v1.4.3",
+          "versions": [
+            {
+              "version": "v1.4.3",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2025-56394:2",
+      "id": "CVE-2025-56394",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-56394"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        122
+      ],
+      "description": "Free5gc 4.0.1 is vulnerable to Buffer Overflow. The AMF incorrectly validates the 5GS mobile identity, resulting in slice reference overflow.",
+      "published": "2025-11-24T16:15:00Z",
+      "updated": "2026-02-25T16:35:57Z",
+      "analysis": {
+        "state": "resolved",
+        "detail": "Outside the affected range: github.com/free5gc/free5gc@4.2.3 (NVD cpe free5gc:free5gc).",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:product",
+          "versions": [
+            {
+              "version": "4.2.3",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2025-60632:3",
+      "id": "CVE-2025-60632",
+      "source": {
+        "name": "NVD+OSV",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-60632"
+      },
+      "references": [
+        {
+          "id": "GHSA-vgq7-9r5r-j9v3",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/advisories/GHSA-vgq7-9r5r-j9v3"
+          }
+        },
+        {
+          "id": "GO-2025-4164",
+          "source": {
+            "name": "OSV",
+            "url": "https://pkg.go.dev/vuln/GO-2025-4164"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 6.5,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        617
+      ],
+      "description": "Free5GC is vulnerable to DoS through its Npcf_BDTPolicyControl POST API.",
+      "published": "2025-11-24T16:15:00Z",
+      "updated": "2026-02-25T16:35:57Z",
+      "analysis": {
+        "state": "resolved",
+        "detail": "Outside the affected range: github.com/free5gc/pcf@v1.4.5 (OSV github.com/free5gc/pcf vers:golang/<1.4.0).",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:pcf",
+          "versions": [
+            {
+              "version": "v1.4.5",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:CVE-2025-69248:4",
+      "id": "CVE-2025-69248",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-69248"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        129
+      ],
+      "description": "free5GC is an open-source project for 5th generation (5G) mobile core networks. Versions up to and including 1.4.1 of free5GC's AMF service have a Buffer Overflow vulnerability leading to Denial of Service.",
+      "advisories": [
+        {
+          "url": "https://github.com/free5gc/nas/pull/43"
+        }
+      ],
+      "published": "2025-11-24T16:15:00Z",
+      "updated": "2026-02-25T16:35:57Z",
+      "analysis": {
+        "state": "resolved",
+        "detail": "Outside the affected range: github.com/free5gc/amf@v1.4.5 (NVD cpe free5gc:amf).",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:amf",
+          "versions": [
+            {
+              "version": "v1.4.5",
+              "status": "unaffected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:GO-TEST-F001:5",
+      "id": "GO-TEST-F001",
+      "source": {
+        "name": "OSV",
+        "url": "https://pkg.go.dev/vuln/GO-TEST-F001"
+      },
+      "references": [
+        {
+          "id": "O5GBOM-TEST-F001",
+          "source": {
+            "name": "NVD",
+            "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F001"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "GHSA"
+          },
+          "method": "other",
+          "severity": "high"
+        }
+      ],
+      "description": "Synthetic: SMF PFCP session handler panics on a malformed Session Report Request in github.com/free5gc/smf",
+      "published": "2025-12-02T19:46:53Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "recommendation": "Upgrade the affected module(s) to a fixed version (fixed in: 1.4.4).",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "github.com/free5gc/smf@v1.4.3 affected (OSV github.com/free5gc/smf vers:golang/<1.4.4) -> NF(s): webconsole. Not affected: github.com/free5gc/smf@v1.4.5. Vulnerable symbols: pfcp.HandlePfcpSessionReportRequest (confirm call reachability with govulncheck -mode=binary).",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "response": [
+          "update"
+        ]
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/smf@v1.4.3",
+          "versions": [
+            {
+              "version": "v1.4.3",
+              "status": "affected"
+            },
+            {
+              "range": "vers:golang/<1.4.4",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:GO-TEST-F002:6",
+      "id": "GO-TEST-F002",
+      "source": {
+        "name": "OSV",
+        "url": "https://pkg.go.dev/vuln/GO-TEST-F002"
+      },
+      "references": [
+        {
+          "id": "O5GBOM-TEST-F002",
+          "source": {
+            "name": "NVD",
+            "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F002"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "GHSA"
+          },
+          "method": "other",
+          "severity": "medium"
+        }
+      ],
+      "description": "Synthetic: SBI JSON decoding of a crafted ProblemDetails body panics in github.com/free5gc/openapi",
+      "published": "2025-12-02T19:46:53Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "recommendation": "Upgrade the affected module(s) to a fixed version (fixed in: 1.2.5-0.20260527003827-02dc71b4d94f).",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "github.com/free5gc/openapi@v1.2.4 affected (OSV github.com/free5gc/openapi vers:golang/>=1.0.0|<1.2.5-0.20260527003827-02dc71b4d94f) -> NF(s): ausf, bsf, chf, n3iwf, nef, nrf, nssf, pcf, smf, tngf, udm, udr, webconsole. Not affected: github.com/free5gc/openapi@v1.2.5-0.20260527003827-02dc71b4d94f. Vulnerable symbols: openapi.Deserialize (confirm call reachability with govulncheck -mode=binary).",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "response": [
+          "update"
+        ]
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/free5gc/openapi@v1.2.4",
+          "versions": [
+            {
+              "version": "v1.2.4",
+              "status": "affected"
+            },
+            {
+              "range": "vers:golang/>=1.0.0|<1.2.5-0.20260527003827-02dc71b4d94f",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:GO-TEST-F005:7",
+      "id": "GO-TEST-F005",
+      "source": {
+        "name": "OSV",
+        "url": "https://pkg.go.dev/vuln/GO-TEST-F005"
+      },
+      "references": [
+        {
+          "id": "O5GBOM-TEST-F005",
+          "source": {
+            "name": "NVD",
+            "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F005"
+          }
+        }
+      ],
+      "ratings": [
+        {
+          "source": {
+            "name": "GHSA"
+          },
+          "method": "other",
+          "severity": "low"
+        }
+      ],
+      "description": "Synthetic: gin context mishandles a crafted multipart form in github.com/gin-gonic/gin",
+      "published": "2025-12-02T19:46:53Z",
+      "updated": "2026-01-01T00:00:00Z",
+      "recommendation": "Upgrade the affected module(s) to a fixed version (fixed in: 1.10.1).",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "github.com/gin-gonic/gin@v1.10.0 affected (OSV github.com/gin-gonic/gin vers:golang/<1.10.1) -> NF(s): amf, ausf, bsf, chf, n3iwf, nef, nrf, nssf, pcf, smf, tngf, udm, udr, upf, webconsole.",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "response": [
+          "update"
+        ]
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#go:github.com/gin-gonic/gin@v1.10.0",
+          "versions": [
+            {
+              "version": "v1.10.0",
+              "status": "affected"
+            },
+            {
+              "range": "vers:golang/<1.10.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-F003:8",
+      "id": "O5GBOM-TEST-F003",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F003"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        617
+      ],
+      "description": "Synthetic: N3IWF crashes on a malformed IKE_AUTH request (IKEv2) in free5GC n3iwf.",
+      "published": "2025-11-24T16:15:00Z",
+      "updated": "2026-02-25T16:35:57Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "github.com/free5gc/n3iwf@v1.3.5 affected (NVD cpe free5gc:n3iwf) -> NF(s): n3iwf.",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "response": [
+          "update"
+        ]
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:n3iwf",
+          "versions": [
+            {
+              "version": "v1.3.5",
+              "status": "affected"
+            },
+            {
+              "range": "vers:semver/<=1.3.5",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-F006:9",
+      "id": "O5GBOM-TEST-F006",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-F006"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 8.1,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        20
+      ],
+      "description": "Synthetic: free5GC up to 4.2.3: the NRF nnrf-nfm service accepts NF profiles with arbitrary service endpoints (NF registration poisoning).",
+      "published": "2025-11-24T16:15:00Z",
+      "updated": "2026-02-25T16:35:57Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "github.com/free5gc/free5gc@4.2.3 affected (description text (<=4.2.3)) -> NF(s): nrf.",
+        "firstIssued": "2026-12-01T12:16:38Z",
+        "lastUpdated": "2026-12-01T12:16:38Z",
+        "response": [
+          "update"
+        ]
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:product",
+          "versions": [
+            {
+              "version": "4.2.3",
+              "status": "affected"
+            },
+            {
+              "range": "vers:semver/<=4.2.3",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "ref": "urn:cdx:d39c2d39-60da-5a0d-99cf-ba2568bb4a98/1#o5g:nf:nrf",
+          "versions": [
+            {
+              "version": "v1.4.5",
+              "status": "affected"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

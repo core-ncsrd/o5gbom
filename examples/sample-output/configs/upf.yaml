@@ -1,0 +1,23 @@
+global:
+  max:
+    ue: 1024
+logger:
+  file:
+    path: /var/log/open5gs/upf.log
+upf:
+  gtpu:
+    server:
+    - address: 10.10.0.7
+  metrics:
+    server:
+    - address: 127.0.0.7
+      port: 9090
+  pfcp:
+    client: null
+    server:
+    - address: 10.20.1.7
+  session:
+  - gateway: 10.45.0.1
+    subnet: 10.45.0.0/16
+  - gateway: 2001:db8:cafe::1
+    subnet: 2001:db8:cafe::/48

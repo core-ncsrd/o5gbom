@@ -1,0 +1,1399 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:d1280a26-9b81-5d9b-ae24-8ae272657760",
+  "version": 2,
+  "metadata": {
+    "timestamp": "2026-12-01T12:17:50Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "o5gbom",
+          "version": "0.2.0",
+          "description": "Open5GS linked BOM / VEX generator"
+        }
+      ]
+    },
+    "lifecycles": [
+      {
+        "phase": "operations"
+      }
+    ],
+    "component": {
+      "type": "platform",
+      "bom-ref": "o5g:deployment",
+      "name": "lab-5gc-athens",
+      "version": "2.8.0",
+      "description": "Open5GS deployment (services view)",
+      "properties": [
+        {
+          "name": "o5g:product",
+          "value": "open5gs"
+        },
+        {
+          "name": "o5g:protected-zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:protected-zone",
+          "value": "oam"
+        },
+        {
+          "name": "o5g:untrusted-zone",
+          "value": "data-network"
+        },
+        {
+          "name": "o5g:untrusted-zone",
+          "value": "inter-plmn"
+        },
+        {
+          "name": "o5g:untrusted-zone",
+          "value": "ran"
+        },
+        {
+          "name": "o5g:untrusted-zone",
+          "value": "user-plane"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2",
+          "comment": "artifact SBOM: open5gs-debs"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:a5f1e61e-5f82-5e0f-8427-6ee8d56abdff/2",
+          "comment": "artifact SBOM: registry.example/open5gs-sa:2.8.0"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2",
+          "comment": "source SBOM"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "o5g:layer",
+        "value": "deployment"
+      },
+      {
+        "name": "o5g:product",
+        "value": "open5gs"
+      }
+    ]
+  },
+  "services": [
+    {
+      "bom-ref": "svc:amf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "open5gs",
+      "name": "amf",
+      "version": "2.8.0",
+      "description": "Open5GS AMF - Access and Mobility Management Function",
+      "endpoints": [
+        "http://10.10.0.5:9090",
+        "http://10.20.0.5:7777",
+        "sctp://10.10.0.5:38412"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": true,
+      "trustZone": "core-sbi",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "/tmp/realcfg/amf.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-amfd"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "core-sbi"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "ran"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://10.20.0.5:7777 zone=core-sbi tls=false auth=false"
+        },
+        {
+          "name": "o5g:endpoint:ngap",
+          "value": "sctp://10.10.0.5:38412 zone=ran tls=false auth=false"
+        },
+        {
+          "name": "o5g:endpoint:metrics",
+          "value": "http://10.10.0.5:9090 zone=ran tls=false auth=false"
+        },
+        {
+          "name": "o5g:artifact",
+          "value": "open5gs-debs"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> scp",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:amf"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:scp"
+          ]
+        },
+        {
+          "flow": "inbound",
+          "classification": "confidential",
+          "name": "ngap from Radio Access Network",
+          "description": "NGAP + NAS-5GS signalling (UE identities, mobility, session management)",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:ext:ran"
+          ],
+          "destination": [
+            "sctp://10.10.0.5:38412"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2#o5g:elf:/usr/bin/open5gs-amfd",
+          "comment": "implemented by (artifact SBOM)"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:amf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:ausf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "open5gs",
+      "name": "ausf",
+      "version": "2.8.0",
+      "description": "Open5GS AUSF - Authentication Server Function",
+      "endpoints": [
+        "http://127.0.0.11:7777"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "/tmp/realcfg/ausf.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-ausfd"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.11:7777 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:artifact",
+          "value": "open5gs-debs"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> scp",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:ausf"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:scp"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2#o5g:elf:/usr/bin/open5gs-ausfd",
+          "comment": "implemented by (artifact SBOM)"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:ausf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:bsf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "open5gs",
+      "name": "bsf",
+      "version": "2.8.0",
+      "description": "Open5GS BSF - Binding Support Function",
+      "endpoints": [
+        "http://127.0.0.15:7777"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "/tmp/realcfg/bsf.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-bsfd"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.15:7777 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:artifact",
+          "value": "open5gs-debs"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> scp",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:bsf"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:scp"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2#o5g:elf:/usr/bin/open5gs-bsfd",
+          "comment": "implemented by (artifact SBOM)"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:bsf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:eir",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "open5gs",
+      "name": "eir",
+      "version": "2.8.0",
+      "description": "Open5GS EIR - Equipment Identity Register",
+      "endpoints": [
+        "http://127.0.0.21:7777"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "eir"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "eir"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "/tmp/realcfg/eir.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-eird"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.21:7777 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:artifact",
+          "value": "open5gs-debs"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> scp",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:eir"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:scp"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "db -> mongodb",
+          "description": "subscriber records incl. long-term keys (K, OPc) and SQN",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:eir"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:ext:mongodb"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2#o5g:elf:/usr/bin/open5gs-eird",
+          "comment": "implemented by (artifact SBOM)"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:eir",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:nrf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "open5gs",
+      "name": "nrf",
+      "version": "2.8.0",
+      "description": "Open5GS NRF - NF Repository Function",
+      "endpoints": [
+        "http://127.0.0.10:7777"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "/tmp/realcfg/nrf.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-nrfd"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.10:7777 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:artifact",
+          "value": "open5gs-debs"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2#o5g:elf:/usr/bin/open5gs-nrfd",
+          "comment": "implemented by (artifact SBOM)"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:nrf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:nssf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "open5gs",
+      "name": "nssf",
+      "version": "2.8.0",
+      "description": "Open5GS NSSF - Network Slice Selection Function",
+      "endpoints": [
+        "http://127.0.0.14:7777"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "/tmp/realcfg/nssf.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-nssfd"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.14:7777 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:artifact",
+          "value": "open5gs-debs"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> scp",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:nssf"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:scp"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> nsi",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:nssf"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:nrf"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2#o5g:elf:/usr/bin/open5gs-nssfd",
+          "comment": "implemented by (artifact SBOM)"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:nssf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:pcf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "open5gs",
+      "name": "pcf",
+      "version": "2.8.0",
+      "description": "Open5GS PCF - Policy Control Function",
+      "endpoints": [
+        "http://127.0.0.13:7777",
+        "http://127.0.0.13:9090"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "/tmp/realcfg/pcf.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-pcfd"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.13:7777 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:endpoint:metrics",
+          "value": "http://127.0.0.13:9090 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:artifact",
+          "value": "open5gs-debs"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> scp",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:pcf"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:scp"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "db -> mongodb",
+          "description": "subscriber records incl. long-term keys (K, OPc) and SQN",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:pcf"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:ext:mongodb"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2#o5g:elf:/usr/bin/open5gs-pcfd",
+          "comment": "implemented by (artifact SBOM)"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:pcf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:scp",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "open5gs",
+      "name": "scp",
+      "version": "2.8.0",
+      "description": "Open5GS SCP - Service Communication Proxy",
+      "endpoints": [
+        "http://127.0.0.200:7777"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "scp"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "scp"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "/tmp/realcfg/scp.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-scpd"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.200:7777 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:artifact",
+          "value": "open5gs-debs"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> nrf",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:scp"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:nrf"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2#o5g:elf:/usr/bin/open5gs-scpd",
+          "comment": "implemented by (artifact SBOM)"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:scp",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:sepp1",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "open5gs",
+      "name": "sepp (sepp1)",
+      "version": "2.8.0",
+      "description": "Open5GS SEPP - Security Edge Protection Proxy",
+      "endpoints": [
+        "http://127.0.1.250:7777",
+        "https://127.0.1.251:7777",
+        "https://127.0.1.252:7777"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": true,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "sepp"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "sepp1"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "/tmp/realcfg/sepp1.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-seppd"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.1.250:7777 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:endpoint:n32",
+          "value": "https://127.0.1.251:7777 zone=host-local tls=true auth=true"
+        },
+        {
+          "name": "o5g:endpoint:n32",
+          "value": "https://127.0.1.252:7777 zone=host-local tls=true auth=true"
+        },
+        {
+          "name": "o5g:artifact",
+          "value": "open5gs-debs"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> scp",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:sepp1"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:scp"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "n32 -> sepp:sepp2.localdomain",
+          "description": "inter-PLMN SBI signalling incl. subscriber identifiers",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:sepp1"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:ext:sepp:sepp2.localdomain"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2#o5g:elf:/usr/bin/open5gs-seppd",
+          "comment": "implemented by (artifact SBOM)"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:sepp",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:smf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "open5gs",
+      "name": "smf",
+      "version": "2.8.0",
+      "description": "Open5GS SMF - Session Management Function",
+      "endpoints": [
+        "diameter://127.0.0.4:3868",
+        "http://127.0.0.4:9090",
+        "https://10.20.0.4:7777",
+        "udp://127.0.0.4:2123",
+        "udp://127.0.0.4:2152",
+        "udp://127.0.0.4:8805"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": false,
+      "trustZone": "core-sbi",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "/tmp/realcfg/smf.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-smfd"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "core-sbi"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "https://10.20.0.4:7777 zone=core-sbi tls=true auth=true"
+        },
+        {
+          "name": "o5g:endpoint:pfcp",
+          "value": "udp://127.0.0.4:8805 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:endpoint:gtpc",
+          "value": "udp://127.0.0.4:2123 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:endpoint:gtpu",
+          "value": "udp://127.0.0.4:2152 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:endpoint:metrics",
+          "value": "http://127.0.0.4:9090 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:endpoint:diameter",
+          "value": "diameter://127.0.0.4:3868 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:artifact",
+          "value": "open5gs-debs"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> scp",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:smf"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:scp"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "internal",
+          "name": "pfcp -> upf",
+          "description": "PFCP session rules (PDR/FAR/QER/URR), UE IP addresses, TEIDs",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:smf"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:upf"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "diameter -> pcrf.localdomain",
+          "description": "Diameter AAA / policy / charging incl. authentication vectors",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:smf"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:ext:diameter:pcrf.localdomain:127.0.0.9"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2#o5g:elf:/usr/bin/open5gs-smfd",
+          "comment": "implemented by (artifact SBOM)"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:smf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:udm",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "open5gs",
+      "name": "udm",
+      "version": "2.8.0",
+      "description": "Open5GS UDM - Unified Data Management",
+      "endpoints": [
+        "http://127.0.0.12:7777"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "/tmp/realcfg/udm.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-udmd"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.12:7777 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:artifact",
+          "value": "open5gs-debs"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> scp",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:udm"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:scp"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2#o5g:elf:/usr/bin/open5gs-udmd",
+          "comment": "implemented by (artifact SBOM)"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:udm",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:udr",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "open5gs",
+      "name": "udr",
+      "version": "2.8.0",
+      "description": "Open5GS UDR - Unified Data Repository",
+      "endpoints": [
+        "http://127.0.0.20:7777"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": false,
+      "trustZone": "host-local",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "/tmp/realcfg/udr.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-udrd"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:endpoint:sbi",
+          "value": "http://127.0.0.20:7777 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:artifact",
+          "value": "open5gs-debs"
+        }
+      ],
+      "data": [
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "sbi -> scp",
+          "description": "SBI signalling: subscriber identifiers (SUPI/SUCI), auth vectors, policy and session context",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:udr"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:scp"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "restricted",
+          "name": "db -> mongodb",
+          "description": "subscriber records incl. long-term keys (K, OPc) and SQN",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:udr"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:ext:mongodb"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2#o5g:elf:/usr/bin/open5gs-udrd",
+          "comment": "implemented by (artifact SBOM)"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:udr",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:upf",
+      "provider": {
+        "name": "Example Operator"
+      },
+      "group": "open5gs",
+      "name": "upf",
+      "version": "2.8.0",
+      "description": "Open5GS UPF - User Plane Function",
+      "endpoints": [
+        "http://127.0.0.7:9090",
+        "udp://10.10.0.7:2152",
+        "udp://10.20.1.7:8805"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": true,
+      "trustZone": "core-n4",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:instance",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:config-file",
+          "value": "/tmp/realcfg/upf.yaml"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-upfd"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "core-n4"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "host-local"
+        },
+        {
+          "name": "o5g:zone",
+          "value": "ran"
+        },
+        {
+          "name": "o5g:endpoint:pfcp",
+          "value": "udp://10.20.1.7:8805 zone=core-n4 tls=false auth=false"
+        },
+        {
+          "name": "o5g:endpoint:gtpu",
+          "value": "udp://10.10.0.7:2152 zone=ran tls=false auth=false"
+        },
+        {
+          "name": "o5g:endpoint:metrics",
+          "value": "http://127.0.0.7:9090 zone=host-local tls=false auth=false"
+        },
+        {
+          "name": "o5g:artifact",
+          "value": "open5gs-debs"
+        }
+      ],
+      "data": [
+        {
+          "flow": "inbound",
+          "classification": "confidential",
+          "name": "gtpu from Radio Access Network",
+          "description": "subscriber user-plane traffic (GTP-U)",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:ext:ran"
+          ],
+          "destination": [
+            "udp://10.10.0.7:2152"
+          ]
+        },
+        {
+          "flow": "bi-directional",
+          "classification": "confidential",
+          "name": "N6/SGi user traffic",
+          "description": "decapsulated subscriber traffic to/from the data network",
+          "source": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:upf"
+          ],
+          "destination": [
+            "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:ext:dn"
+          ]
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:3bd350bf-3bd3-5bf8-905f-027879164cc2/2#o5g:elf:/usr/bin/open5gs-upfd",
+          "comment": "implemented by (artifact SBOM)"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249/2#o5g:nf:upf",
+          "comment": "source SBOM component"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:ext:diameter:pcrf.localdomain:127.0.0.9",
+      "name": "external pcrf.localdomain 127.0.0.9",
+      "description": "configured peer not found among deployed instances",
+      "trustZone": "host-local",
+      "x-trust-boundary": false,
+      "endpoints": [
+        "diameter://127.0.0.9:3868"
+      ],
+      "properties": [
+        {
+          "name": "o5g:external",
+          "value": "true"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "diameter"
+        }
+      ]
+    },
+    {
+      "bom-ref": "svc:ext:dn",
+      "name": "Data Network (N6 / SGi)",
+      "description": "Packet data network behind the UPF",
+      "trustZone": "data-network",
+      "x-trust-boundary": true,
+      "endpoints": [],
+      "properties": [
+        {
+          "name": "o5g:external",
+          "value": "true"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "gtpu"
+        }
+      ],
+      "authenticated": false
+    },
+    {
+      "bom-ref": "svc:ext:mongodb",
+      "name": "MongoDB",
+      "description": "Subscriber database (external to Open5GS)",
+      "trustZone": "host-local",
+      "x-trust-boundary": false,
+      "endpoints": [
+        "mongodb://localhost:27017"
+      ],
+      "properties": [
+        {
+          "name": "o5g:external",
+          "value": "true"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "db"
+        }
+      ],
+      "authenticated": false
+    },
+    {
+      "bom-ref": "svc:ext:ran",
+      "name": "Radio Access Network (gNB / eNB)",
+      "description": "Base stations; reachable by anyone able to attach a base station or inject SCTP / GTP-U",
+      "trustZone": "ran",
+      "x-trust-boundary": true,
+      "endpoints": [],
+      "properties": [
+        {
+          "name": "o5g:external",
+          "value": "true"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "ngap"
+        }
+      ],
+      "authenticated": false
+    },
+    {
+      "bom-ref": "svc:ext:sepp:sepp2.localdomain",
+      "name": "roaming SEPP sepp:sepp2.localdomain",
+      "description": "Peer PLMN SEPP",
+      "trustZone": "inter-plmn",
+      "x-trust-boundary": true,
+      "endpoints": [
+        "https://127.0.2.251:7777"
+      ],
+      "properties": [
+        {
+          "name": "o5g:external",
+          "value": "true"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "n32"
+        }
+      ],
+      "authenticated": true
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "svc:amf",
+      "dependsOn": [
+        "svc:scp"
+      ]
+    },
+    {
+      "ref": "svc:ausf",
+      "dependsOn": [
+        "svc:scp"
+      ]
+    },
+    {
+      "ref": "svc:bsf",
+      "dependsOn": [
+        "svc:scp"
+      ]
+    },
+    {
+      "ref": "svc:eir",
+      "dependsOn": [
+        "svc:ext:mongodb",
+        "svc:scp"
+      ]
+    },
+    {
+      "ref": "svc:nrf"
+    },
+    {
+      "ref": "svc:nssf",
+      "dependsOn": [
+        "svc:nrf",
+        "svc:scp"
+      ]
+    },
+    {
+      "ref": "svc:pcf",
+      "dependsOn": [
+        "svc:ext:mongodb",
+        "svc:scp"
+      ]
+    },
+    {
+      "ref": "svc:scp",
+      "dependsOn": [
+        "svc:nrf"
+      ]
+    },
+    {
+      "ref": "svc:sepp1",
+      "dependsOn": [
+        "svc:ext:sepp:sepp2.localdomain",
+        "svc:scp"
+      ]
+    },
+    {
+      "ref": "svc:smf",
+      "dependsOn": [
+        "svc:ext:diameter:pcrf.localdomain:127.0.0.9",
+        "svc:scp",
+        "svc:upf"
+      ]
+    },
+    {
+      "ref": "svc:udm",
+      "dependsOn": [
+        "svc:scp"
+      ]
+    },
+    {
+      "ref": "svc:udr",
+      "dependsOn": [
+        "svc:ext:mongodb",
+        "svc:scp"
+      ]
+    },
+    {
+      "ref": "svc:upf",
+      "dependsOn": [
+        "svc:ext:dn"
+      ]
+    },
+    {
+      "ref": "o5g:deployment",
+      "dependsOn": [
+        "svc:amf",
+        "svc:ausf",
+        "svc:bsf",
+        "svc:eir",
+        "svc:nrf",
+        "svc:nssf",
+        "svc:pcf",
+        "svc:scp",
+        "svc:sepp1",
+        "svc:smf",
+        "svc:udm",
+        "svc:udr",
+        "svc:upf"
+      ]
+    }
+  ]
+}

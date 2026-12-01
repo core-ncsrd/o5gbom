@@ -1,0 +1,414 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:e26b26cf-f6d7-512d-b7e5-327ba0ec7d4d",
+  "version": 2,
+  "metadata": {
+    "timestamp": "2026-12-01T12:17:50Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "o5gbom",
+          "version": "0.2.0",
+          "description": "Open5GS linked BOM / VEX generator"
+        }
+      ]
+    },
+    "lifecycles": [
+      {
+        "phase": "operations"
+      }
+    ],
+    "component": {
+      "type": "platform",
+      "bom-ref": "vex:subject",
+      "name": "lab-5gc-athens",
+      "version": "2.8.0",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2",
+          "comment": "deployment BOM this VEX applies to"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "o5g:layer",
+        "value": "vex-deployment"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "bom-ref": "vex:O5GBOM-TEST-0001:1",
+      "id": "O5GBOM-TEST-0001",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-0001"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 7.5,
+          "severity": "high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        617
+      ],
+      "description": "Synthetic test record: reachable assertion in Open5GS up to 2.8.0 in the function gmm_state_registered of src/amf/gmm-sm.c (NGAP/NAS from the RAN).",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Open5GS 2.8.0; NVD CPE configuration (vers:generic/<=2.8.0). amf exposes ngap sctp://10.10.0.5:38412 [ran].",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:amf"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-0002:2",
+      "id": "O5GBOM-TEST-0002",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-0002"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 6.5,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        476
+      ],
+      "description": "Synthetic test record: Open5GS through 2.8.0 crashes in lib/sbi/server.c when an HTTP/2 SBI request has a malformed header.",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "exploitable",
+        "detail": "Open5GS 2.8.0; NVD CPE configuration (vers:generic/>=2.7.0|<=2.8.0). amf exposes sbi http://10.20.0.5:7777 [core-sbi], metrics http://10.10.0.5:9090 [ran]. smf exposes sbi https://10.20.0.4:7777 [core-sbi, authenticated], metrics http://127.0.0.4:9090 [host-local].",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:amf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:smf"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-0002:3",
+      "id": "O5GBOM-TEST-0002",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-0002"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 6.5,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        476
+      ],
+      "description": "Synthetic test record: Open5GS through 2.8.0 crashes in lib/sbi/server.c when an HTTP/2 SBI request has a malformed header.",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Open5GS 2.8.0; NVD CPE configuration (vers:generic/>=2.7.0|<=2.8.0). ausf: reachable only from protected zone(s) host-local (sbi http://127.0.0.11:7777 [host-local]). bsf: reachable only from protected zone(s) host-local (sbi http://127.0.0.15:7777 [host-local]). eir: reachable only from protected zone(s) host-local (sbi http://127.0.0.21:7777 [host-local]). nrf: reachable only from protected zone(s) host-local (sbi http://127.0.0.10:7777 [host-local]). nssf: reachable only from protected zone(s) host-local (sbi http://127.0.0.14:7777 [host-local]). pcf: reachable only from protected zone(s) host-local (sbi http://127.0.0.13:7777 [host-local], metrics http://127.0.0.13:9090 [host-local]). scp: reachable only from protected zone(s) host-local (sbi http://127.0.0.200:7777 [host-local]). sepp (sepp1): reachable only from protected zone(s) host-local (sbi http://127.0.1.250:7777 [host-local], n32 https://127.0.1.251:7777 [host-local, authenticated], n32 https://127.0.1.252:7777 [host-local, authenticated]). udm: reachable only from protected zone(s) host-local (sbi http://127.0.0.12:7777 [host-local]). udr: reachable only from protected zone(s) host-local (sbi http://127.0.0.20:7777 [host-local]).",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z",
+        "justification": "protected_at_perimeter"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:ausf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:bsf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:eir"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:nrf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:nssf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:pcf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:scp"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:sepp1"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:udm"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:udr"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-0003:4",
+      "id": "O5GBOM-TEST-0003",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-0003"
+      },
+      "cwes": [
+        125
+      ],
+      "description": "Synthetic test record: Open5GS before 2.9.0 mishandles a GTPv2-C Create Session Request in src/mme/mme-s11-handler.c.",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Open5GS 2.8.0; description text (no NVD CPE data) (vers:generic/<2.9.0). Affected NFs (mme) are not deployed.",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z",
+        "justification": "requires_configuration"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#o5g:deployment"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-0004:5",
+      "id": "O5GBOM-TEST-0004",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-0004"
+      },
+      "cwes": [
+        617
+      ],
+      "description": "Synthetic test record: Open5GS before 2.9.0 has a reachable assertion in the Gy CCA handler smf_gy_handle_cca of src/smf/gy-handler.c (Diameter).",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "not_affected",
+        "detail": "Open5GS 2.8.0; description text (no NVD CPE data) (vers:generic/<2.9.0). smf: reachable only from protected zone(s) host-local (diameter diameter://127.0.0.4:3868 [host-local]).",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z",
+        "justification": "protected_at_perimeter"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:smf"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-0101:6",
+      "id": "O5GBOM-TEST-0101",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-0101"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        400
+      ],
+      "description": "Synthetic test record: nghttp2 through 1.60.0 mishandles a crafted frame in nghttp2_session_mem_recv.",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "in_triage",
+        "detail": "libnghttp2-14 1.59.0-1ubuntu0.4 (upstream 1.59.0) in vers:generic/<=1.60.0 for nghttp2:nghttp2. Distro package: verify against the distribution security tracker (fix may be backported). Open5GS imports named function(s): nghttp2_session_mem_recv. Loaded by NF(s): amf, ausf, bsf, eir, nrf, nssf, pcf, scp, sepp, smf, udm, udr.",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:amf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:ausf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:bsf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:eir"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:nrf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:nssf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:pcf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:scp"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:sepp1"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:smf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:udm"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:udr"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-0102:7",
+      "id": "O5GBOM-TEST-0102",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-0102"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        125
+      ],
+      "description": "Synthetic test record: libmicrohttpd before 1.0.2 has an out-of-bounds read in MHD_post_process.",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "in_triage",
+        "detail": "libmicrohttpd12t64 1.0.0-2.1ubuntu2 (upstream 1.0.0) in vers:generic/<1.0.2 for gnu:libmicrohttpd. Distro package: verify against the distribution security tracker (fix may be backported). Named function(s) MHD_post_process are not imported by Open5GS ELF objects (they may still be reached internally through other library APIs). Loaded by NF(s): amf, ausf, bsf, eir, hss, mme, nrf, nssf, pcf, pcrf, scp, sepp, smf, udm, udr, upf.",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:amf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:ausf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:bsf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:eir"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:nrf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:nssf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:pcf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:scp"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:sepp1"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:smf"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:udm"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:udr"
+        },
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:upf"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex:O5GBOM-TEST-0104:8",
+      "id": "O5GBOM-TEST-0104",
+      "source": {
+        "name": "NVD",
+        "url": "https://osv.dev/vulnerability/O5GBOM-TEST-0104"
+      },
+      "ratings": [
+        {
+          "source": {
+            "name": "nvd@nist.gov"
+          },
+          "method": "CVSSv31",
+          "score": 5.3,
+          "severity": "medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "cwes": [
+        125
+      ],
+      "description": "Synthetic test record: libtins before 4.6 mishandles an ARP packet.",
+      "published": "2025-08-10T12:00:00Z",
+      "updated": "2026-01-15T10:00:00Z",
+      "analysis": {
+        "state": "in_triage",
+        "detail": "libtins4.5 4.5-1build2 (upstream 4.5) in vers:generic/<4.6 for libtins_project:libtins. Distro package: verify against the distribution security tracker (fix may be backported). Loaded by NF(s): upf.",
+        "firstIssued": "2026-12-01T12:17:50Z",
+        "lastUpdated": "2026-12-01T12:17:50Z"
+      },
+      "affects": [
+        {
+          "ref": "urn:cdx:d1280a26-9b81-5d9b-ae24-8ae272657760/2#svc:upf"
+        }
+      ]
+    }
+  ]
+}

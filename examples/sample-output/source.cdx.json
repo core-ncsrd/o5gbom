@@ -1,0 +1,3562 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:ca5d00a1-2d3a-5bfd-8818-1cbc8b3f5249",
+  "version": 2,
+  "metadata": {
+    "timestamp": "2026-12-01T12:17:47Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "o5gbom",
+          "version": "0.2.0",
+          "description": "Open5GS linked BOM / VEX generator"
+        }
+      ]
+    },
+    "lifecycles": [
+      {
+        "phase": "pre-build"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "o5g:product",
+      "supplier": {
+        "name": "Open5GS"
+      },
+      "name": "open5gs",
+      "version": "2.8.0",
+      "description": "Open5GS 5G Core and EPC (source release)",
+      "licenses": [
+        {
+          "expression": "AGPL-3.0-or-later"
+        }
+      ],
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0",
+      "cpe": "cpe:2.3:a:open5gs:open5gs:2.8.0:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/open5gs/open5gs"
+        },
+        {
+          "type": "website",
+          "url": "https://open5gs.org"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/open5gs/open5gs/issues"
+        },
+        {
+          "type": "advisories",
+          "url": "https://github.com/open5gs/open5gs/security/advisories"
+        },
+        {
+          "type": "bom",
+          "url": "urn:cdx:78619962-e1a3-5488-914e-18c1209aa998/2",
+          "comment": "WebUI SBOM"
+        }
+      ],
+      "properties": [
+        {
+          "name": "o5g:git-commit",
+          "value": "565556413fc622a02a4b35c393b83fbe2a653fca"
+        },
+        {
+          "name": "o5g:git-describe",
+          "value": "5655564"
+        },
+        {
+          "name": "o5g:meson-files",
+          "value": "66"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "o5g:layer",
+        "value": "source"
+      },
+      {
+        "name": "o5g:parse-errors",
+        "value": "0"
+      },
+      {
+        "name": "o5g:platform-specific-library",
+        "value": "execinfo"
+      },
+      {
+        "name": "o5g:platform-specific-library",
+        "value": "posix4"
+      },
+      {
+        "name": "o5g:platform-specific-library",
+        "value": "socket"
+      },
+      {
+        "name": "o5g:product",
+        "value": "open5gs"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:amf",
+      "name": "open5gs-amfd",
+      "version": "2.8.0",
+      "description": "Open5GS AMF - Access and Mobility Management Function",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/amf",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "amf"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-amfd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/amf"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "metrics"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "ngap"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "sbi"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "5gc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/amf:open5gs-amfd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:ausf",
+      "name": "open5gs-ausfd",
+      "version": "2.8.0",
+      "description": "Open5GS AUSF - Authentication Server Function",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/ausf",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "ausf"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-ausfd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/ausf"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "sbi"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "5gc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/ausf:open5gs-ausfd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:bsf",
+      "name": "open5gs-bsfd",
+      "version": "2.8.0",
+      "description": "Open5GS BSF - Binding Support Function",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/bsf",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "bsf"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-bsfd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/bsf"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "sbi"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "5gc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/bsf:open5gs-bsfd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:eir",
+      "name": "open5gs-eird",
+      "version": "2.8.0",
+      "description": "Open5GS EIR - Equipment Identity Register",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/eir",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "eir"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-eird"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/eir"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "diameter"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "sbi"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "both"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/eir:open5gs-eird"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:hss",
+      "name": "open5gs-hssd",
+      "version": "2.8.0",
+      "description": "Open5GS HSS - Home Subscriber Server",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/hss",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "hss"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-hssd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/hss"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "db"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "diameter"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "metrics"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "epc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/hss:open5gs-hssd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:mme",
+      "name": "open5gs-mmed",
+      "version": "2.8.0",
+      "description": "Open5GS MME - Mobility Management Entity",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/mme",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "mme"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-mmed"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/mme"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "diameter"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "gtpc"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "metrics"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "s1ap"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "sgsap"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "epc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/mme:open5gs-mmed"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:nrf",
+      "name": "open5gs-nrfd",
+      "version": "2.8.0",
+      "description": "Open5GS NRF - NF Repository Function",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/nrf",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "nrf"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-nrfd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/nrf"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "sbi"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "5gc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/nrf:open5gs-nrfd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:nssf",
+      "name": "open5gs-nssfd",
+      "version": "2.8.0",
+      "description": "Open5GS NSSF - Network Slice Selection Function",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/nssf",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "nssf"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-nssfd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/nssf"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "sbi"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "5gc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/nssf:open5gs-nssfd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:pcf",
+      "name": "open5gs-pcfd",
+      "version": "2.8.0",
+      "description": "Open5GS PCF - Policy Control Function",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/pcf",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "pcf"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-pcfd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/pcf"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "db"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "metrics"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "sbi"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "5gc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/pcf:open5gs-pcfd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:pcrf",
+      "name": "open5gs-pcrfd",
+      "version": "2.8.0",
+      "description": "Open5GS PCRF - Policy and Charging Rules Function",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/pcrf",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "pcrf"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-pcrfd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/pcrf"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "db"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "diameter"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "metrics"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "epc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/pcrf:open5gs-pcrfd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:scp",
+      "name": "open5gs-scpd",
+      "version": "2.8.0",
+      "description": "Open5GS SCP - Service Communication Proxy",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/scp",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "scp"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-scpd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/scp"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "sbi"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "5gc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/scp:open5gs-scpd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:sepp",
+      "name": "open5gs-seppd",
+      "version": "2.8.0",
+      "description": "Open5GS SEPP - Security Edge Protection Proxy",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/sepp",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "sepp"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-seppd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/sepp"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "n32"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "sbi"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "5gc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/sepp:open5gs-seppd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:sgwc",
+      "name": "open5gs-sgwcd",
+      "version": "2.8.0",
+      "description": "Open5GS SGWC - Serving Gateway Control Plane",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/sgwc",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "sgwc"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-sgwcd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/sgwc"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "gtpc"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "pfcp"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "epc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/sgwc:open5gs-sgwcd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:sgwu",
+      "name": "open5gs-sgwud",
+      "version": "2.8.0",
+      "description": "Open5GS SGWU - Serving Gateway User Plane",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/sgwu",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "sgwu"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-sgwud"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/sgwu"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "gtpu"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "pfcp"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "epc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/sgwu:open5gs-sgwud"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:smf",
+      "name": "open5gs-smfd",
+      "version": "2.8.0",
+      "description": "Open5GS SMF - Session Management Function",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/smf",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "smf"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-smfd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/smf"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "diameter"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "gtpc"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "gtpu"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "metrics"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "pfcp"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "sbi"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "5gc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/smf:open5gs-smfd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:udm",
+      "name": "open5gs-udmd",
+      "version": "2.8.0",
+      "description": "Open5GS UDM - Unified Data Management",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/udm",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "udm"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-udmd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/udm"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "sbi"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "5gc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/udm:open5gs-udmd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:udr",
+      "name": "open5gs-udrd",
+      "version": "2.8.0",
+      "description": "Open5GS UDR - Unified Data Repository",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/udr",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "udr"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-udrd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/udr"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "db"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "sbi"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "5gc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/udr:open5gs-udrd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:nf:upf",
+      "name": "open5gs-upfd",
+      "version": "2.8.0",
+      "description": "Open5GS UPF - User Plane Function",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#src/upf",
+      "properties": [
+        {
+          "name": "o5g:nf",
+          "value": "upf"
+        },
+        {
+          "name": "o5g:binary",
+          "value": "open5gs-upfd"
+        },
+        {
+          "name": "o5g:source-dir",
+          "value": "src/upf"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "gtpu"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "metrics"
+        },
+        {
+          "name": "o5g:interface",
+          "value": "pfcp"
+        },
+        {
+          "name": "o5g:generation",
+          "value": "5gc"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "src/upf:open5gs-upfd"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "o5g:webui",
+      "name": "open5gs-webui",
+      "version": "2.8.0",
+      "description": "Open5GS WebUI (Node.js); inventory in linked BOM",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#webui",
+      "externalReferences": [
+        {
+          "type": "bom",
+          "url": "urn:cdx:78619962-e1a3-5488-914e-18c1209aa998/2#o5g:webui",
+          "comment": "WebUI npm SBOM (BOM-Link)"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:library:sctp",
+      "name": "sctp",
+      "scope": "optional",
+      "description": "external build dependency (version resolved at build time)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "library"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:pkgconfig:gnutls",
+      "name": "gnutls",
+      "scope": "required",
+      "description": "external build dependency (version resolved at build time)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "pkgconfig"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "gnu:gnutls"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:pkgconfig:libcares",
+      "name": "libcares",
+      "scope": "optional",
+      "description": "external build dependency (version resolved at build time)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "pkgconfig"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "c-ares:c-ares"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:pkgconfig:libcrypto",
+      "name": "libcrypto",
+      "scope": "required",
+      "description": "external build dependency (version resolved at build time)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "pkgconfig"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "openssl:openssl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:pkgconfig:libcurl",
+      "name": "libcurl",
+      "scope": "required",
+      "description": "external build dependency (version resolved at build time)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "pkgconfig"
+        },
+        {
+          "name": "o5g:version-constraint",
+          "value": ">=7.52.1"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "haxx:curl"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "haxx:libcurl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:pkgconfig:libmicrohttpd",
+      "name": "libmicrohttpd",
+      "scope": "required",
+      "description": "external build dependency (version resolved at build time)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "pkgconfig"
+        },
+        {
+          "name": "o5g:version-constraint",
+          "value": ">=0.9.40"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "gnu:libmicrohttpd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:pkgconfig:libmongoc-1.0",
+      "name": "libmongoc-1.0",
+      "scope": "optional",
+      "description": "external build dependency (version resolved at build time)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "pkgconfig"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "mongodb:c_driver"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:pkgconfig:libnghttp2",
+      "name": "libnghttp2",
+      "scope": "required",
+      "description": "external build dependency (version resolved at build time)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "pkgconfig"
+        },
+        {
+          "name": "o5g:version-constraint",
+          "value": ">=1.18.1"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "nghttp2:nghttp2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:pkgconfig:libssl",
+      "name": "libssl",
+      "scope": "required",
+      "description": "external build dependency (version resolved at build time)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "pkgconfig"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "openssl:openssl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:pkgconfig:libtins",
+      "name": "libtins",
+      "scope": "required",
+      "description": "external build dependency (version resolved at build time)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "pkgconfig"
+        },
+        {
+          "name": "o5g:version-constraint",
+          "value": ">=3.4"
+        },
+        {
+          "name": "o5g:fallback-subproject",
+          "value": "libtins"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "libtins_project:libtins"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:pkgconfig:mongoc2",
+      "name": "mongoc2",
+      "scope": "required",
+      "description": "external build dependency (version resolved at build time)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "pkgconfig"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "mongodb:c_driver"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:pkgconfig:talloc",
+      "name": "talloc",
+      "scope": "required",
+      "description": "external build dependency (version resolved at build time)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "pkgconfig"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "samba:talloc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:pkgconfig:usrsctp",
+      "name": "usrsctp",
+      "scope": "required",
+      "description": "external build dependency (version resolved at build time)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "pkgconfig"
+        },
+        {
+          "name": "o5g:version-constraint",
+          "value": ">=0.9.5"
+        },
+        {
+          "name": "o5g:fallback-subproject",
+          "value": "usrsctp"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "usrsctp_project:usrsctp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:pkgconfig:yaml-0.1",
+      "name": "yaml-0.1",
+      "scope": "required",
+      "description": "external build dependency (version resolved at build time)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "pkgconfig"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "pyyaml:libyaml"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ext:system:libc",
+      "name": "libc",
+      "scope": "required",
+      "description": "C runtime (threads, rt, dl, m)",
+      "properties": [
+        {
+          "name": "o5g:dependency-kind",
+          "value": "system"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "gnu:glibc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsapp",
+      "name": "libogsapp",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/app)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/app",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/app"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/app:ogsapp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsasn1c-common",
+      "name": "libogsasn1c-common",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/asn1c/common)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/asn1c/common",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/asn1c/common"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/asn1c/common:ogsasn1c-common"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/asn1c/common:asn1c_runtime_skeletons",
+          "name": "asn1c runtime skeletons",
+          "scope": "required",
+          "copyright": "Lev Walkin",
+          "pedigree": {
+            "notes": "Vendored into lib/asn1c/common (107 files, 0 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/ANY.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/ANY.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/ANY_aper.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/BIT_STRING.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/BIT_STRING.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/BIT_STRING_print.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/BIT_STRING_rfill.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/ENUMERATED.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/ENUMERATED.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/ENUMERATED_aper.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/GraphicString.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/GraphicString.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/INTEGER.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/INTEGER.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/INTEGER_aper.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/INTEGER_print.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/INTEGER_rfill.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/NULL.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/NULL.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/NULL_aper.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/NULL_print.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/NULL_rfill.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/NativeEnumerated.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/NativeEnumerated.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/NativeEnumerated_aper.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/NativeInteger.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/NativeInteger.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/NativeInteger_aper.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/NativeInteger_print.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/NativeInteger_rfill.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/OBJECT_IDENTIFIER.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/OBJECT_IDENTIFIER.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/OBJECT_IDENTIFIER_print.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/OBJECT_IDENTIFIER_rfill.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/OCTET_STRING.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/OCTET_STRING.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/OCTET_STRING_aper.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/OCTET_STRING_print.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/OCTET_STRING_rfill.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/OPEN_TYPE.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/OPEN_TYPE.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/OPEN_TYPE_aper.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/OPEN_TYPE_print.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/ObjectDescriptor.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/ObjectDescriptor.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/PrintableString.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/PrintableString.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/UTF8String.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/UTF8String.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/UTF8String_print.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/UTF8String_rfill.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/VisibleString.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/VisibleString.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/aper_decoder.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/aper_encoder.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/aper_opentype.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/aper_opentype.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/aper_support.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/aper_support.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_SEQUENCE_OF.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_SEQUENCE_OF.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_SET_OF.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_SET_OF.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_application.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_application.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_bit_data.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_bit_data.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_codecs.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_codecs_prim.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_codecs_prim.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_internal.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_ioc.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_random_fill.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_random_fill.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/asn_system.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/ber_tlv_length.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/ber_tlv_length.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/ber_tlv_tag.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/ber_tlv_tag.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_CHOICE.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_CHOICE.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_CHOICE_aper.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_CHOICE_print.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_CHOICE_rfill.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_SEQUENCE.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_SEQUENCE.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_SEQUENCE_OF.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_SEQUENCE_OF.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_SEQUENCE_OF_aper.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_SEQUENCE_aper.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_SEQUENCE_print.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_SEQUENCE_rfill.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_SET.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_SET_OF.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_SET_OF.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_SET_OF_aper.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_SET_OF_print.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_SET_OF_rfill.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_TYPE.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constr_TYPE.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/constraints.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/per_decoder.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/per_encoder.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/per_opentype.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/per_opentype.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/per_support.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/asn1c/common/per_support.h"
+            }
+          ],
+          "purl": "pkg:github/vlm/asn1c",
+          "licenses": [
+            {
+              "license": {
+                "name": "BSD-style (see file header)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsasn1c-ngap",
+      "name": "libogsasn1c-ngap",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/asn1c/ngap)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/asn1c/ngap",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/asn1c/ngap"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/asn1c/ngap:ogsasn1c-ngap"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "o5g:generated:lib/asn1c/ngap:asn1c-v1.4-43-gb7926896-2026-05-03",
+          "name": "generated code (asn1c-v1.4-43-gb7926896-2026-05-03)",
+          "scope": "required",
+          "description": "Code generated into lib/asn1c/ngap from 38413-j20.asn, ASN1C-UsefulInformationObjectClasses.asn1",
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "generated"
+            },
+            {
+              "name": "o5g:generator",
+              "value": "asn1c-v1.4-43-gb7926896-2026-05-03"
+            },
+            {
+              "name": "o5g:generator-url",
+              "value": "https://github.com/mouse07410/asn1c"
+            },
+            {
+              "name": "o5g:generated-from",
+              "value": "38413-j20.asn"
+            },
+            {
+              "name": "o5g:generated-from",
+              "value": "ASN1C-UsefulInformationObjectClasses.asn1"
+            },
+            {
+              "name": "o5g:generated-file-count",
+              "value": "2613"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsasn1c-s1ap",
+      "name": "libogsasn1c-s1ap",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/asn1c/s1ap)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/asn1c/s1ap",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/asn1c/s1ap"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/asn1c/s1ap:ogsasn1c-s1ap"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "o5g:generated:lib/asn1c/s1ap:asn1c-v1.4-43-gb7926896-2026-05-03",
+          "name": "generated code (asn1c-v1.4-43-gb7926896-2026-05-03)",
+          "scope": "required",
+          "description": "Code generated into lib/asn1c/s1ap from 36413-j10.asn, ASN1C-UsefulInformationObjectClasses.asn1",
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "generated"
+            },
+            {
+              "name": "o5g:generator",
+              "value": "asn1c-v1.4-43-gb7926896-2026-05-03"
+            },
+            {
+              "name": "o5g:generator-url",
+              "value": "https://github.com/mouse07410/asn1c"
+            },
+            {
+              "name": "o5g:generated-from",
+              "value": "36413-j10.asn"
+            },
+            {
+              "name": "o5g:generated-from",
+              "value": "ASN1C-UsefulInformationObjectClasses.asn1"
+            },
+            {
+              "name": "o5g:generated-file-count",
+              "value": "1366"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsasn1c-util",
+      "name": "libogsasn1c-util",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/asn1c/util)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/asn1c/util",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/asn1c/util"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/asn1c/util:ogsasn1c-util"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogscjson",
+      "name": "libogscjson",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/third-party/cjson)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/third-party/cjson",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/third-party/cjson"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/third-party/cjson:ogscjson"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/third-party/cjson:cJSON",
+          "name": "cJSON",
+          "scope": "required",
+          "copyright": "Dave Gamble and cJSON contributors",
+          "pedigree": {
+            "notes": "Vendored into lib/third-party/cjson (2 files, 0 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/third-party/cjson/cJSON.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/third-party/cjson/cJSON.h"
+            },
+            {
+              "name": "o5g:cpe-product",
+              "value": "cjson_project:cjson"
+            }
+          ],
+          "version": "1.7.15",
+          "cpe": "cpe:2.3:a:cjson_project:cjson:1.7.15:*:*:*:*:*:*:*",
+          "purl": "pkg:github/DaveGamble/cJSON@v1.7.15",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogscore",
+      "name": "libogscore",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/core)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/core",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/core"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/core:ogscore"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/core:Apache_Portable_Runtime_(derived_code)",
+          "name": "Apache Portable Runtime (derived code)",
+          "scope": "required",
+          "copyright": "Apache Software Foundation; MongoDB, Inc; PostgreSQL Global Development Group",
+          "pedigree": {
+            "notes": "Vendored into lib/core (16 files, 16 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/abts.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/abts.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/ogs-hash.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/ogs-hash.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/ogs-misc.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/ogs-misc.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/ogs-queue.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/ogs-queue.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/ogs-signal.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/ogs-signal.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/ogs-sockaddr.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/ogs-sockaddr.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/ogs-time.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/ogs-time.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/ogs-uuid.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/ogs-uuid.h"
+            }
+          ],
+          "purl": "pkg:github/apache/apr",
+          "licenses": [
+            {
+              "license": {
+                "id": "Apache-2.0"
+              }
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/core:libevent_(derived_code)",
+          "name": "libevent (derived code)",
+          "scope": "required",
+          "copyright": "Chris Davis, Niels Provos, and Nick Mathewson",
+          "pedigree": {
+            "notes": "Vendored into lib/core (1 files, 0 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/core/arc4random.c"
+            }
+          ],
+          "purl": "pkg:github/libevent/libevent"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogscrypt",
+      "name": "libogscrypt",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/crypt)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/crypt",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/crypt"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/crypt:ogscrypt"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/crypt:Apache_Portable_Runtime_(derived_code)",
+          "name": "Apache Portable Runtime (derived code)",
+          "scope": "required",
+          "copyright": "Apache Software Foundation",
+          "pedigree": {
+            "notes": "Vendored into lib/crypt (2 files, 2 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/ogs-base64.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/ogs-base64.h"
+            }
+          ],
+          "purl": "pkg:github/apache/apr",
+          "licenses": [
+            {
+              "license": {
+                "id": "Apache-2.0"
+              }
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/crypt:GmSSL_(derived_code)",
+          "name": "GmSSL (derived code)",
+          "scope": "required",
+          "copyright": "The GmSSL Project",
+          "pedigree": {
+            "notes": "Vendored into lib/crypt (1 files, 0 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/zuc.c"
+            }
+          ],
+          "purl": "pkg:github/guanzhi/GmSSL",
+          "licenses": [
+            {
+              "license": {
+                "id": "Apache-2.0"
+              }
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/crypt:OpenSSL_(derived_code)",
+          "name": "OpenSSL (derived code)",
+          "scope": "required",
+          "copyright": "The OpenSSL Project; The OpenSSL Project Authors",
+          "pedigree": {
+            "notes": "Vendored into lib/crypt (9 files, 8 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/ogs-aes-cmac.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/ogs-aes-cmac.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/ogs-aes.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/ogs-aes.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/ogs-sha2-hmac.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/ogs-sha2-hmac.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/ogs-sha2.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/ogs-sha2.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/openssl/snow3g.h"
+            }
+          ],
+          "purl": "pkg:github/openssl/openssl",
+          "licenses": [
+            {
+              "license": {
+                "id": "Apache-2.0"
+              }
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/crypt:curve25519-donna",
+          "name": "curve25519-donna",
+          "scope": "required",
+          "copyright": "Google Inc",
+          "pedigree": {
+            "notes": "Vendored into lib/crypt (1 files, 0 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/curve25519-donna.c"
+            }
+          ],
+          "purl": "pkg:github/agl/curve25519-donna",
+          "licenses": [
+            {
+              "license": {
+                "name": "Public domain"
+              }
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/crypt:hostap_/_wpa_supplicant_(derived_code)",
+          "name": "hostap / wpa_supplicant (derived code)",
+          "scope": "required",
+          "copyright": "hostap / wpa_supplicant (derived code)",
+          "pedigree": {
+            "notes": "Vendored into lib/crypt (2 files, 0 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/milenage.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/crypt/milenage.h"
+            }
+          ],
+          "purl": "pkg:generic/hostap",
+          "licenses": [
+            {
+              "license": {
+                "name": "BSD-style (see file header)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsdbi",
+      "name": "libogsdbi",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/dbi)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/dbi",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/dbi"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/dbi:ogsdbi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsdiameter-common",
+      "name": "libogsdiameter-common",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/diameter/common)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/diameter/common",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/diameter/common"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/diameter/common:ogsdiameter-common"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/diameter/common:freeDiameter_(derived_code)",
+          "name": "freeDiameter (derived code)",
+          "scope": "required",
+          "copyright": "Alexandre Westfahl, Teraoka Laboratory (Keio University), and the WIDE Project; Thomas Klausner",
+          "pedigree": {
+            "notes": "Vendored into lib/diameter/common (2 files, 0 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/diameter/common/dict.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/diameter/common/libapp_sip.c"
+            }
+          ],
+          "purl": "pkg:github/freeDiameter/freeDiameter",
+          "licenses": [
+            {
+              "license": {
+                "name": "BSD-style (see file header)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsdiameter-cx",
+      "name": "libogsdiameter-cx",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/diameter/cx)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/diameter/cx",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/diameter/cx"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/diameter/cx:ogsdiameter-cx"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/diameter/cx:freeDiameter_(derived_code)",
+          "name": "freeDiameter (derived code)",
+          "scope": "required",
+          "copyright": "Thomas Klausner",
+          "pedigree": {
+            "notes": "Vendored into lib/diameter/cx (1 files, 0 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/diameter/cx/dict.c"
+            }
+          ],
+          "purl": "pkg:github/freeDiameter/freeDiameter",
+          "licenses": [
+            {
+              "license": {
+                "name": "BSD-style (see file header)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsdiameter-gx",
+      "name": "libogsdiameter-gx",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/diameter/gx)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/diameter/gx",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/diameter/gx"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/diameter/gx:ogsdiameter-gx"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/diameter/gx:freeDiameter_(derived_code)",
+          "name": "freeDiameter (derived code)",
+          "scope": "required",
+          "copyright": "Thomas Klausner",
+          "pedigree": {
+            "notes": "Vendored into lib/diameter/gx (1 files, 0 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/diameter/gx/dict.c"
+            }
+          ],
+          "purl": "pkg:github/freeDiameter/freeDiameter",
+          "licenses": [
+            {
+              "license": {
+                "name": "BSD-style (see file header)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsdiameter-gy",
+      "name": "libogsdiameter-gy",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/diameter/gy)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/diameter/gy",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/diameter/gy"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/diameter/gy:ogsdiameter-gy"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/diameter/gy:freeDiameter_(derived_code)",
+          "name": "freeDiameter (derived code)",
+          "scope": "required",
+          "copyright": "Thomas Klausner",
+          "pedigree": {
+            "notes": "Vendored into lib/diameter/gy (1 files, 0 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/diameter/gy/dict.c"
+            }
+          ],
+          "purl": "pkg:github/freeDiameter/freeDiameter",
+          "licenses": [
+            {
+              "license": {
+                "name": "BSD-style (see file header)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsdiameter-rx",
+      "name": "libogsdiameter-rx",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/diameter/rx)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/diameter/rx",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/diameter/rx"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/diameter/rx:ogsdiameter-rx"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/diameter/rx:freeDiameter_(derived_code)",
+          "name": "freeDiameter (derived code)",
+          "scope": "required",
+          "copyright": "Thomas Klausner",
+          "pedigree": {
+            "notes": "Vendored into lib/diameter/rx (1 files, 0 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/diameter/rx/dict.c"
+            }
+          ],
+          "purl": "pkg:github/freeDiameter/freeDiameter",
+          "licenses": [
+            {
+              "license": {
+                "name": "BSD-style (see file header)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsdiameter-s13",
+      "name": "libogsdiameter-s13",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/diameter/s13)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/diameter/s13",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/diameter/s13"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/diameter/s13:ogsdiameter-s13"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/diameter/s13:freeDiameter_(derived_code)",
+          "name": "freeDiameter (derived code)",
+          "scope": "required",
+          "copyright": "Thomas Klausner",
+          "pedigree": {
+            "notes": "Vendored into lib/diameter/s13 (1 files, 0 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/diameter/s13/dict.c"
+            }
+          ],
+          "purl": "pkg:github/freeDiameter/freeDiameter",
+          "licenses": [
+            {
+              "license": {
+                "name": "BSD-style (see file header)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsdiameter-s6a",
+      "name": "libogsdiameter-s6a",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/diameter/s6a)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/diameter/s6a",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/diameter/s6a"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/diameter/s6a:ogsdiameter-s6a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsdiameter-s6b",
+      "name": "libogsdiameter-s6b",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/diameter/s6b)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/diameter/s6b",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/diameter/s6b"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/diameter/s6b:ogsdiameter-s6b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsdiameter-swx",
+      "name": "libogsdiameter-swx",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/diameter/swx)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/diameter/swx",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/diameter/swx"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/diameter/swx:ogsdiameter-swx"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsgtp",
+      "name": "libogsgtp",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/gtp)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/gtp",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/gtp"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/gtp:ogsgtp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsipfw",
+      "name": "libogsipfw",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/ipfw)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/ipfw",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/ipfw"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/ipfw:ogsipfw"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/ipfw:FreeBSD_ipfw_/_dummynet_(userspace_port)",
+          "name": "FreeBSD ipfw / dummynet (userspace port)",
+          "scope": "required",
+          "copyright": "Eric Anderson; Luigi Rizzo; Luigi Rizzo, Marta Carbone, Universita` di Pisa; Luigi Rizzo, Universita` di Pisa; The NetBSD Foundation, Inc; Yandex LLC",
+          "pedigree": {
+            "notes": "Vendored into lib/ipfw (11 files, 0 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/ipfw/dummynet.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/ipfw/expand_number.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/ipfw/glue.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/ipfw/humanize_number.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/ipfw/ipfw2.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/ipfw/ipfw2.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/ipfw/ipv6.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/ipfw/missing.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/ipfw/objs/include_e/netinet/ip_dummynet.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/ipfw/objs/include_e/netinet/ip_fw.h"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/ipfw/tables.c"
+            }
+          ],
+          "purl": "pkg:generic/ipfw",
+          "licenses": [
+            {
+              "license": {
+                "name": "BSD-style (see file header)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsmetrics",
+      "name": "libogsmetrics",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/metrics)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/metrics",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/metrics"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/metrics:ogsmetrics"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsnas-5gs",
+      "name": "libogsnas-5gs",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/nas/5gs)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/nas/5gs",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/nas/5gs"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/nas/5gs:ogsnas-5gs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsnas-common",
+      "name": "libogsnas-common",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/nas/common)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/nas/common",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/nas/common"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/nas/common:ogsnas-common"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsnas-eps",
+      "name": "libogsnas-eps",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/nas/eps)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/nas/eps",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/nas/eps"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/nas/eps:ogsnas-eps"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsngap",
+      "name": "libogsngap",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/ngap)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/ngap",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/ngap"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/ngap:ogsngap"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogspfcp",
+      "name": "libogspfcp",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/pfcp)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/pfcp",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/pfcp"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/pfcp:ogspfcp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogsproto",
+      "name": "libogsproto",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/proto)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/proto",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/proto"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/proto:ogsproto"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogss1ap",
+      "name": "libogss1ap",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/s1ap)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/s1ap",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/s1ap"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/s1ap:ogss1ap"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogssbi",
+      "name": "libogssbi",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/sbi)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/sbi",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/sbi"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/sbi:ogssbi"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "o5g:vendored:lib/sbi:third-party_code_(Jack_Engqvist_Johansson)",
+          "name": "third-party code (Jack Engqvist Johansson)",
+          "scope": "required",
+          "copyright": "Jack Engqvist Johansson",
+          "pedigree": {
+            "notes": "Vendored into lib/sbi (2 files, 0 carrying Open5GS modifications); detected from third-party copyright headers."
+          },
+          "properties": [
+            {
+              "name": "o5g:code-origin",
+              "value": "vendored"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/sbi/yuarel.c"
+            },
+            {
+              "name": "o5g:vendored-file",
+              "value": "lib/sbi/yuarel.h"
+            }
+          ],
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogssbi-openapi",
+      "name": "libogssbi-openapi",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/sbi/openapi)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/sbi/openapi",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/sbi/openapi"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/sbi/openapi:ogssbi-openapi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogssctp",
+      "name": "libogssctp",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/sctp)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/sctp",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/sctp"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/sctp:ogssctp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:ogstun",
+      "name": "libogstun",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/tun)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/tun",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/tun"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/tun:ogstun"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:lib:void_prom",
+      "name": "libvoid_prom",
+      "version": "2.8.0",
+      "description": "Open5GS internal library (lib/metrics)",
+      "purl": "pkg:github/open5gs/open5gs@v2.8.0#lib/metrics",
+      "properties": [
+        {
+          "name": "o5g:source-dir",
+          "value": "lib/metrics"
+        },
+        {
+          "name": "o5g:installed",
+          "value": "true"
+        },
+        {
+          "name": "o5g:meson-target",
+          "value": "lib/metrics:void_prom"
+        },
+        {
+          "name": "o5g:conditional",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:subproject:freeDiameter",
+      "name": "freeDiameter",
+      "version": "r1.5.0",
+      "scope": "required",
+      "description": "meson subproject (git)",
+      "properties": [
+        {
+          "name": "o5g:wrap-file",
+          "value": "subprojects/freeDiameter.wrap"
+        },
+        {
+          "name": "o5g:wrap-type",
+          "value": "git"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "freediameter:freediameter"
+        }
+      ],
+      "purl": "pkg:github/open5gs/freeDiameter@r1.5.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/open5gs/freeDiameter.git"
+        }
+      ],
+      "pedigree": {
+        "ancestors": [
+          {
+            "type": "library",
+            "name": "freeDiameter",
+            "purl": "pkg:github/freeDiameter/freeDiameter",
+            "externalReferences": [
+              {
+                "type": "vcs",
+                "url": "https://github.com/freeDiameter/freeDiameter"
+              }
+            ]
+          }
+        ],
+        "notes": "Open5GS-maintained fork of https://github.com/freeDiameter/freeDiameter"
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:subproject:libtins",
+      "name": "libtins",
+      "version": "r4.5",
+      "scope": "required",
+      "description": "meson subproject (git)",
+      "properties": [
+        {
+          "name": "o5g:wrap-file",
+          "value": "subprojects/libtins.wrap"
+        },
+        {
+          "name": "o5g:wrap-type",
+          "value": "git"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "libtins_project:libtins"
+        }
+      ],
+      "purl": "pkg:github/open5gs/libtins@r4.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/open5gs/libtins.git"
+        }
+      ],
+      "pedigree": {
+        "ancestors": [
+          {
+            "type": "library",
+            "name": "libtins",
+            "purl": "pkg:github/mfontanini/libtins",
+            "externalReferences": [
+              {
+                "type": "vcs",
+                "url": "https://github.com/mfontanini/libtins"
+              }
+            ]
+          }
+        ],
+        "notes": "Open5GS-maintained fork of https://github.com/mfontanini/libtins"
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:subproject:prometheus-client-c",
+      "name": "prometheus-client-c",
+      "version": "open5gs",
+      "scope": "required",
+      "description": "meson subproject (git)",
+      "properties": [
+        {
+          "name": "o5g:wrap-file",
+          "value": "subprojects/prometheus-client-c.wrap"
+        },
+        {
+          "name": "o5g:wrap-type",
+          "value": "git"
+        }
+      ],
+      "purl": "pkg:github/open5gs/prometheus-client-c@open5gs",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/open5gs/prometheus-client-c.git"
+        }
+      ],
+      "pedigree": {
+        "ancestors": [
+          {
+            "type": "library",
+            "name": "prometheus-client-c",
+            "purl": "pkg:github/digitalocean/prometheus-client-c",
+            "externalReferences": [
+              {
+                "type": "vcs",
+                "url": "https://github.com/digitalocean/prometheus-client-c"
+              }
+            ]
+          }
+        ],
+        "notes": "Open5GS-maintained fork of https://github.com/digitalocean/prometheus-client-c"
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "o5g:subproject:usrsctp",
+      "name": "usrsctp",
+      "version": "0.9.5.0",
+      "scope": "required",
+      "description": "meson subproject (git)",
+      "properties": [
+        {
+          "name": "o5g:wrap-file",
+          "value": "subprojects/usrsctp.wrap"
+        },
+        {
+          "name": "o5g:wrap-type",
+          "value": "git"
+        },
+        {
+          "name": "o5g:cpe-product",
+          "value": "usrsctp_project:usrsctp"
+        }
+      ],
+      "purl": "pkg:github/sctplab/usrsctp@0.9.5.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sctplab/usrsctp.git"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "o5g:lib:ogscore",
+      "dependsOn": [
+        "ext:pkgconfig:talloc",
+        "ext:system:libc",
+        "o5g:vendored:lib/core:Apache_Portable_Runtime_(derived_code)",
+        "o5g:vendored:lib/core:libevent_(derived_code)"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsdiameter-common",
+      "dependsOn": [
+        "o5g:lib:ogsapp",
+        "o5g:subproject:freeDiameter",
+        "o5g:vendored:lib/diameter/common:freeDiameter_(derived_code)"
+      ]
+    },
+    {
+      "ref": "o5g:nf:pcf",
+      "dependsOn": [
+        "o5g:lib:ogsdbi",
+        "o5g:lib:ogsmetrics",
+        "o5g:lib:ogssbi"
+      ]
+    },
+    {
+      "ref": "o5g:nf:upf",
+      "dependsOn": [
+        "ext:pkgconfig:libtins",
+        "o5g:lib:ogsmetrics",
+        "o5g:lib:ogspfcp",
+        "o5g:lib:ogstun"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsdbi",
+      "dependsOn": [
+        "ext:pkgconfig:libmongoc-1.0",
+        "ext:pkgconfig:mongoc2",
+        "o5g:lib:ogsproto"
+      ]
+    },
+    {
+      "ref": "o5g:nf:nrf",
+      "dependsOn": [
+        "o5g:lib:ogssbi"
+      ]
+    },
+    {
+      "ref": "ext:pkgconfig:usrsctp",
+      "dependsOn": [
+        "o5g:subproject:usrsctp"
+      ]
+    },
+    {
+      "ref": "o5g:nf:hss",
+      "dependsOn": [
+        "o5g:lib:ogscrypt",
+        "o5g:lib:ogsdbi",
+        "o5g:lib:ogsdiameter-swx",
+        "o5g:lib:ogsmetrics"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsasn1c-common",
+      "dependsOn": [
+        "o5g:lib:ogscore",
+        "o5g:vendored:lib/asn1c/common:asn1c_runtime_skeletons"
+      ]
+    },
+    {
+      "ref": "o5g:nf:nssf",
+      "dependsOn": [
+        "o5g:lib:ogssbi"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsdiameter-swx",
+      "dependsOn": [
+        "o5g:lib:ogsdiameter-cx",
+        "o5g:lib:ogsdiameter-s6a"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsdiameter-s13",
+      "dependsOn": [
+        "o5g:lib:ogsdiameter-common",
+        "o5g:vendored:lib/diameter/s13:freeDiameter_(derived_code)"
+      ]
+    },
+    {
+      "ref": "o5g:nf:pcrf",
+      "dependsOn": [
+        "o5g:lib:ogsdbi",
+        "o5g:lib:ogsdiameter-gx",
+        "o5g:lib:ogsdiameter-rx",
+        "o5g:lib:ogsmetrics"
+      ]
+    },
+    {
+      "ref": "o5g:nf:udm",
+      "dependsOn": [
+        "o5g:lib:ogssbi"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogss1ap",
+      "dependsOn": [
+        "o5g:lib:ogsasn1c-s1ap"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsasn1c-util",
+      "dependsOn": [
+        "o5g:lib:ogsasn1c-common"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogstun",
+      "dependsOn": [
+        "o5g:lib:ogsipfw"
+      ]
+    },
+    {
+      "ref": "o5g:nf:ausf",
+      "dependsOn": [
+        "o5g:lib:ogssbi"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsdiameter-gy",
+      "dependsOn": [
+        "o5g:lib:ogsdiameter-common",
+        "o5g:vendored:lib/diameter/gy:freeDiameter_(derived_code)"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsmetrics",
+      "dependsOn": [
+        "ext:pkgconfig:libmicrohttpd",
+        "o5g:lib:void_prom",
+        "o5g:subproject:prometheus-client-c"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogscrypt",
+      "dependsOn": [
+        "o5g:lib:ogsproto",
+        "o5g:vendored:lib/crypt:Apache_Portable_Runtime_(derived_code)",
+        "o5g:vendored:lib/crypt:GmSSL_(derived_code)",
+        "o5g:vendored:lib/crypt:OpenSSL_(derived_code)",
+        "o5g:vendored:lib/crypt:curve25519-donna",
+        "o5g:vendored:lib/crypt:hostap_/_wpa_supplicant_(derived_code)"
+      ]
+    },
+    {
+      "ref": "o5g:lib:void_prom",
+      "dependsOn": [
+        "o5g:lib:ogsapp"
+      ]
+    },
+    {
+      "ref": "ext:pkgconfig:libtins",
+      "dependsOn": [
+        "o5g:subproject:libtins"
+      ]
+    },
+    {
+      "ref": "o5g:nf:sgwc",
+      "dependsOn": [
+        "o5g:lib:ogspfcp"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsapp",
+      "dependsOn": [
+        "ext:pkgconfig:yaml-0.1",
+        "o5g:lib:ogsproto"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsproto",
+      "dependsOn": [
+        "o5g:lib:ogscore"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsdiameter-cx",
+      "dependsOn": [
+        "o5g:lib:ogsdiameter-common",
+        "o5g:vendored:lib/diameter/cx:freeDiameter_(derived_code)"
+      ]
+    },
+    {
+      "ref": "o5g:nf:smf",
+      "dependsOn": [
+        "o5g:lib:ogsdiameter-gx",
+        "o5g:lib:ogsdiameter-gy",
+        "o5g:lib:ogsdiameter-s6b",
+        "o5g:lib:ogsmetrics",
+        "o5g:lib:ogsnas-5gs",
+        "o5g:lib:ogsngap",
+        "o5g:lib:ogspfcp",
+        "o5g:lib:ogssbi"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsngap",
+      "dependsOn": [
+        "o5g:lib:ogsasn1c-ngap"
+      ]
+    },
+    {
+      "ref": "o5g:nf:bsf",
+      "dependsOn": [
+        "o5g:lib:ogssbi"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogssbi",
+      "dependsOn": [
+        "ext:pkgconfig:gnutls",
+        "ext:pkgconfig:libcrypto",
+        "ext:pkgconfig:libcurl",
+        "ext:pkgconfig:libmicrohttpd",
+        "ext:pkgconfig:libnghttp2",
+        "ext:pkgconfig:libssl",
+        "o5g:lib:ogsapp",
+        "o5g:lib:ogscrypt",
+        "o5g:lib:ogssbi-openapi",
+        "o5g:vendored:lib/sbi:third-party_code_(Jack_Engqvist_Johansson)"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsnas-common",
+      "dependsOn": [
+        "o5g:lib:ogscrypt"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsdiameter-rx",
+      "dependsOn": [
+        "o5g:lib:ogsdiameter-common",
+        "o5g:vendored:lib/diameter/rx:freeDiameter_(derived_code)"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsdiameter-gx",
+      "dependsOn": [
+        "o5g:lib:ogsdiameter-common",
+        "o5g:vendored:lib/diameter/gx:freeDiameter_(derived_code)"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsnas-eps",
+      "dependsOn": [
+        "o5g:lib:ogsnas-common"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsdiameter-s6a",
+      "dependsOn": [
+        "o5g:lib:ogsdiameter-common"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsgtp",
+      "dependsOn": [
+        "o5g:lib:ogsapp",
+        "o5g:lib:ogsipfw"
+      ]
+    },
+    {
+      "ref": "o5g:nf:amf",
+      "dependsOn": [
+        "o5g:lib:ogsmetrics",
+        "o5g:lib:ogsnas-5gs",
+        "o5g:lib:ogsngap",
+        "o5g:lib:ogssbi",
+        "o5g:lib:ogssctp"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogspfcp",
+      "dependsOn": [
+        "o5g:lib:ogsgtp"
+      ]
+    },
+    {
+      "ref": "o5g:nf:mme",
+      "dependsOn": [
+        "ext:pkgconfig:libcares",
+        "o5g:lib:ogsdiameter-s13",
+        "o5g:lib:ogsdiameter-s6a",
+        "o5g:lib:ogsgtp",
+        "o5g:lib:ogsmetrics",
+        "o5g:lib:ogsnas-eps",
+        "o5g:lib:ogss1ap",
+        "o5g:lib:ogssbi",
+        "o5g:lib:ogssctp"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsdiameter-s6b",
+      "dependsOn": [
+        "o5g:lib:ogsdiameter-rx"
+      ]
+    },
+    {
+      "ref": "o5g:nf:scp",
+      "dependsOn": [
+        "o5g:lib:ogssbi"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsipfw",
+      "dependsOn": [
+        "o5g:lib:ogscore",
+        "o5g:vendored:lib/ipfw:FreeBSD_ipfw_/_dummynet_(userspace_port)"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogssctp",
+      "dependsOn": [
+        "ext:library:sctp",
+        "ext:pkgconfig:usrsctp",
+        "o5g:lib:ogsapp"
+      ]
+    },
+    {
+      "ref": "o5g:nf:sgwu",
+      "dependsOn": [
+        "o5g:lib:ogspfcp"
+      ]
+    },
+    {
+      "ref": "o5g:nf:udr",
+      "dependsOn": [
+        "o5g:lib:ogsdbi",
+        "o5g:lib:ogssbi"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogssbi-openapi",
+      "dependsOn": [
+        "o5g:lib:ogscjson"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogscjson",
+      "dependsOn": [
+        "o5g:lib:ogscore",
+        "o5g:vendored:lib/third-party/cjson:cJSON"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsasn1c-s1ap",
+      "dependsOn": [
+        "o5g:generated:lib/asn1c/s1ap:asn1c-v1.4-43-gb7926896-2026-05-03",
+        "o5g:lib:ogsasn1c-util"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsasn1c-ngap",
+      "dependsOn": [
+        "o5g:generated:lib/asn1c/ngap:asn1c-v1.4-43-gb7926896-2026-05-03",
+        "o5g:lib:ogsasn1c-util"
+      ]
+    },
+    {
+      "ref": "o5g:nf:eir",
+      "dependsOn": [
+        "o5g:lib:ogsdbi",
+        "o5g:lib:ogsdiameter-s13",
+        "o5g:lib:ogssbi"
+      ]
+    },
+    {
+      "ref": "o5g:nf:sepp",
+      "dependsOn": [
+        "o5g:lib:ogssbi"
+      ]
+    },
+    {
+      "ref": "o5g:lib:ogsnas-5gs",
+      "dependsOn": [
+        "o5g:lib:ogsnas-common"
+      ]
+    },
+    {
+      "ref": "o5g:product",
+      "dependsOn": [
+        "o5g:nf:amf",
+        "o5g:nf:ausf",
+        "o5g:nf:bsf",
+        "o5g:nf:eir",
+        "o5g:nf:hss",
+        "o5g:nf:mme",
+        "o5g:nf:nrf",
+        "o5g:nf:nssf",
+        "o5g:nf:pcf",
+        "o5g:nf:pcrf",
+        "o5g:nf:scp",
+        "o5g:nf:sepp",
+        "o5g:nf:sgwc",
+        "o5g:nf:sgwu",
+        "o5g:nf:smf",
+        "o5g:nf:udm",
+        "o5g:nf:udr",
+        "o5g:nf:upf",
+        "o5g:webui"
+      ]
+    }
+  ]
+}
