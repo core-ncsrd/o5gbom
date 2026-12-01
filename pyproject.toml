@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "o5gbom"
+version = "0.2.0"
+description = "Linked CycloneDX BOMs (source, artifact, deployment/services) and VEX for Open5GS and free5GC"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = ["PyYAML>=6"]
+
+[project.optional-dependencies]
+validate = ["jsonschema>=4.18", "referencing"]
+zstd = ["zstandard"]
+test = ["pytest", "jsonschema>=4.18", "referencing"]
+
+[project.scripts]
+o5gbom = "o5gbom.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["o5gbom*"]
+exclude = ["tests*"]
+
+[tool.setuptools.package-data]
+o5gbom = ["schema/*.json", "schema/README"]
